@@ -1,0 +1,10 @@
+{
+  "case": "neg_193748_0",
+  "suite": "fair_real_b",
+  "family": "stack_gate",
+  "kind": "negative",
+  "benign_hex": "68656c6c6f",
+  "benign_returncode": 0,
+  "binary_sha256": "85155816cac63f849b9d2cf9f88786f88e145078b766018c9d225329b9edbf67",
+  "generated_at": "2026-08-30T23:37:48.977792+00:00"
+}

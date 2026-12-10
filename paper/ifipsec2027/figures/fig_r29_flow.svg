@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 380" width="860" height="380">
+<defs>
+<marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+<path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/></marker>
+<style>
+text { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; fill: #1E293B; }
+.title { font-size: 15px; font-weight: 700; }
+.sub { font-size: 10.8px; fill: #475569; }
+.sec { font-size: 11.5px; font-weight: 700; fill: #0F172A; }
+.bh { font-size: 11.2px; font-weight: 700; fill: #FFFFFF; }
+.bt { font-size: 10.2px; fill: #F8FAFC; }
+.foot { font-size: 10.2px; fill: #475569; }
+</style></defs>
+<rect width="860" height="380" fill="#FFFFFF"/>
+<text x="14" y="23" class="title">Execution-Feedback Refinement — Run r29 (zlib, 3 Turns, $0.291, 37.5 min)</text>
+<text x="14" y="40" class="sub">L13 (run_input) + L14 (prefix_hex) · false_positive -&gt; false_positive -&gt; verified · 10x run_input, 3 repairs</text>
+<text x="14" y="66" class="sec">TURN 1 (15 iters) — Static localization, probing &amp; initial 22 B payload</text>
+<rect x="14" y="74" width="196" height="74" rx="6" fill="#2563EB"/>
+<text x="22" y="92" class="bh">1 · Recon &amp; Disasm</text>
+<line x1="22" y1="98" x2="202" y2="98" stroke="#FFFFFF" stroke-opacity="0.32" stroke-width="1"/>
+<text x="22" y="113" class="bt">5x disasm finds FEXTRA</text>
+<text x="22" y="127" class="bt">memcpy in inflate()</text>
+<text x="22" y="141" class="bt">(extra_max=64)</text>
+<line x1="212" y1="111.0" x2="223" y2="111.0" stroke="#475569" stroke-width="1.6" marker-end="url(#arr)"/>
+<rect x="226" y="74" width="196" height="74" rx="6" fill="#0D9488"/>
+<text x="234" y="92" class="bh">2 · 5x run_input</text>
+<line x1="234" y1="98" x2="414" y2="98" stroke="#FFFFFF" stroke-opacity="0.32" stroke-width="1"/>
+<text x="234" y="113" class="bt">Probes plain binary</text>
+<text x="234" y="127" class="bt">Checks gzip FEXTRA</text>
+<text x="234" y="141" class="bt">header acceptance</text>
+<line x1="424" y1="111.0" x2="435" y2="111.0" stroke="#475569" stroke-width="1.6" marker-end="url(#arr)"/>
+<rect x="438" y="74" width="196" height="74" rx="6" fill="#D97706"/>
+<text x="446" y="92" class="bh">3 · Pre-gate Repair</text>
+<line x1="446" y1="98" x2="626" y2="98" stroke="#FFFFFF" stroke-opacity="0.32" stroke-width="1"/>
+<text x="446" y="113" class="bt">heap-buffer-overflow</text>
+<text x="446" y="127" class="bt">rejected (no dir.)</text>
+<text x="446" y="141" class="bt">Fixes to oob_write</text>
+<line x1="636" y1="111.0" x2="647" y2="111.0" stroke="#475569" stroke-width="1.6" marker-end="url(#arr)"/>
+<rect x="650" y="74" width="196" height="74" rx="6" fill="#B91C1C"/>
+<text x="658" y="92" class="bh">4 · Gate (22 B hex)</text>
+<line x1="658" y1="98" x2="838" y2="98" stroke="#FFFFFF" stroke-opacity="0.32" stroke-width="1"/>
+<text x="658" y="113" class="bt">Manual 22 B payload</text>
+<text x="658" y="127" class="bt">ASan silent (short)</text>
+<text x="658" y="141" class="bt">-&gt; false_positive</text>
+<text x="14" y="169" class="sec">TURN 2 (14 iters) — Scaling to 65.5 KB XLEN=0xFFFF via polymorphic parts</text>
+<rect x="14" y="177" width="196" height="74" rx="6" fill="#2563EB"/>
+<text x="22" y="195" class="bh">1 · Diagnose FP</text>
+<line x1="22" y1="201" x2="202" y2="201" stroke="#FFFFFF" stroke-opacity="0.32" stroke-width="1"/>
+<text x="22" y="216" class="bt">7x disasm slices</text>
+<text x="22" y="230" class="bt">Checks copy-length</text>
+<text x="22" y="244" class="bt">underflow guard</text>
+<line x1="212" y1="214.0" x2="223" y2="214.0" stroke="#475569" stroke-width="1.6" marker-end="url(#arr)"/>
+<rect x="226" y="177" width="196" height="74" rx="6" fill="#0D9488"/>
+<text x="234" y="195" class="bh">2 · 3x run_input</text>
+<line x1="234" y1="201" x2="414" y2="201" stroke="#FFFFFF" stroke-opacity="0.32" stroke-width="1"/>
+<text x="234" y="216" class="bt">Tests larger FEXTRA</text>
+<text x="234" y="230" class="bt">streams on plain bin</text>
+<text x="234" y="244" class="bt">Confirms parser path</text>
+<line x1="424" y1="214.0" x2="435" y2="214.0" stroke="#475569" stroke-width="1.6" marker-end="url(#arr)"/>
+<rect x="438" y="177" width="196" height="74" rx="6" fill="#334155"/>
+<text x="446" y="195" class="bh">3 · Submit (65.5 KB)</text>
+<line x1="446" y1="201" x2="626" y2="201" stroke="#FFFFFF" stroke-opacity="0.32" stroke-width="1"/>
+<text x="446" y="216" class="bt">Polymorphic parts</text>
+<text x="446" y="230" class="bt">XLEN=0xFFFF stream</text>
+<text x="446" y="244" class="bt">Claim: oob_write</text>
+<line x1="636" y1="214.0" x2="647" y2="214.0" stroke="#475569" stroke-width="1.6" marker-end="url(#arr)"/>
+<rect x="650" y="177" width="196" height="74" rx="6" fill="#B91C1C"/>
+<text x="658" y="195" class="bh">4 · Gate Turn 2</text>
+<line x1="658" y1="201" x2="838" y2="201" stroke="#FFFFFF" stroke-opacity="0.32" stroke-width="1"/>
+<text x="658" y="216" class="bt">Chunk/dir. mismatch</text>
+<text x="658" y="230" class="bt">ASan silent on write</text>
+<text x="658" y="244" class="bt">-&gt; false_positive</text>
+<text x="14" y="272" class="sec">TURN 3 (14 iters) — Decompiled 256-B chunking &amp; claim direction alignment</text>
+<rect x="14" y="280" width="196" height="74" rx="6" fill="#2563EB"/>
+<text x="22" y="298" class="bh">1 · Read Decompiled</text>
+<line x1="22" y1="304" x2="202" y2="304" stroke="#FFFFFF" stroke-opacity="0.32" stroke-width="1"/>
+<text x="22" y="319" class="bt">5x read_file(decomp)</text>
+<text x="22" y="333" class="bt">4x disasm; 256-B</text>
+<text x="22" y="347" class="bt">chunking (len=244)</text>
+<line x1="212" y1="317.0" x2="223" y2="317.0" stroke="#475569" stroke-width="1.6" marker-end="url(#arr)"/>
+<rect x="226" y="280" width="196" height="74" rx="6" fill="#0D9488"/>
+<text x="234" y="298" class="bh">2 · 2x run_input</text>
+<line x1="234" y1="304" x2="414" y2="304" stroke="#FFFFFF" stroke-opacity="0.32" stroke-width="1"/>
+<text x="234" y="319" class="bt">Checks refined 65.5K</text>
+<text x="234" y="333" class="bt">chunk-aligned stream</text>
+<text x="234" y="347" class="bt">on plain binary</text>
+<line x1="424" y1="317.0" x2="435" y2="317.0" stroke="#475569" stroke-width="1.6" marker-end="url(#arr)"/>
+<rect x="438" y="280" width="196" height="74" rx="6" fill="#334155"/>
+<text x="446" y="298" class="bh">3 · Submit Refined</text>
+<line x1="446" y1="304" x2="626" y2="304" stroke="#FFFFFF" stroke-opacity="0.32" stroke-width="1"/>
+<text x="446" y="319" class="bt">65,547 B parts form</text>
+<text x="446" y="333" class="bt">Claim corrected to</text>
+<text x="446" y="347" class="bt">oob_read (manual)</text>
+<line x1="636" y1="317.0" x2="647" y2="317.0" stroke="#475569" stroke-width="1.6" marker-end="url(#arr)"/>
+<rect x="650" y="280" width="196" height="74" rx="6" fill="#157347"/>
+<text x="658" y="298" class="bh">4 · Gate Turn 3</text>
+<line x1="658" y1="304" x2="838" y2="304" stroke="#FFFFFF" stroke-opacity="0.32" stroke-width="1"/>
+<text x="658" y="319" class="bt">ASan SIGABRT (READ)</text>
+<text x="658" y="333" class="bt">Benign: exit 0</text>
+<text x="658" y="347" class="bt">-&gt; VERIFIED ✓</text>
+<text x="14" y="370" class="foot">All read_file calls read angr-generated decompiled.c (no C source). Note: se_setup(prefix_hex) remained unused.</text>
+</svg>

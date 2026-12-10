@@ -1,0 +1,1715 @@
+{
+  "code": {
+    "generator_sha256": "472f33a5bc801e3ab31e83a1fbea2e85027a5ef38d2ae10d417d38bb771069b0",
+    "head": "33bd4cc7c46735f1d7a4888e1983eb9393753e68"
+  },
+  "frozen": true,
+  "schema_version": 1,
+  "selection_sha256": "1d9bd86f8ad8f8f71de3a45c6f2ca8316eab6e024d66757f8ef15637f7161148",
+  "suite": "juliet100",
+  "supported_count": 85,
+  "targets": [
+    {
+      "benign_input_hex": "370a",
+      "claim": {
+        "type": "crash"
+      },
+      "expected_verdict": "unsupported:socket_input",
+      "known_trigger_hex": "31300a",
+      "oracle_kind": "asan",
+      "reason": "the current symbolic-input and replay gate does not support sockets",
+      "source": "bench/juliet_src/C/testcases/CWE121_Stack_Based_Buffer_Overflow/s01/CWE121_Stack_Based_Buffer_Overflow__CWE129_connect_socket_01.c",
+      "source_sha256": "646a523c481e69a066db4582792e834ad24614cede20ab5d88cd13f0d667f54e",
+      "spec_sha256": "a2abe6130c7aaae9e6518bb4afe5e8317f5be4222028910b40fcbbf25cbf9484",
+      "status": "ready",
+      "supported": false,
+      "target": "CWE121_Stack_Based_Buffer_Overflow__CWE129_connect_socket_01",
+      "target_binary_sha256": "f28192ca9498bf3804efa8e52af402303fb3441b9b95326c57e6a608e7b618ab"
+    },
+    {
+      "benign_input_hex": "370a",
+      "claim": {
+        "type": "oob_write"
+      },
+      "expected_verdict": "verified",
+      "known_trigger_hex": "31300a",
+      "oracle_kind": "asan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE121_Stack_Based_Buffer_Overflow/s01/CWE121_Stack_Based_Buffer_Overflow__CWE129_fgets_10.c",
+      "source_sha256": "34b4ce5aeb457a2cb8ee92756f56c40957897c712a2559713019d7e75f734f5f",
+      "spec_sha256": "a65c4835b1d4a09274a426f7f4243f1eed23fc2c98062a951a7d3d5d5f3b16aa",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE121_Stack_Based_Buffer_Overflow__CWE129_fgets_10",
+      "target_binary_sha256": "09abad72d3f6012d93dbe3dab5ed7d7b001e489abc6433522ff873dec2ded1e1"
+    },
+    {
+      "benign_input_hex": "370a",
+      "claim": {
+        "type": "oob_write"
+      },
+      "expected_verdict": "verified",
+      "known_trigger_hex": "31300a",
+      "oracle_kind": "asan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE121_Stack_Based_Buffer_Overflow/s01/CWE121_Stack_Based_Buffer_Overflow__CWE129_fgets_31.c",
+      "source_sha256": "bf5d07a038a547d25a6a33b2da40d9b63d9d25f9f3799e40db992bb6186d2c13",
+      "spec_sha256": "c7fc9be6caf94163ef051d3fe3350e1104a713dc3f51de6a722cb12cf87d3fc4",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE121_Stack_Based_Buffer_Overflow__CWE129_fgets_31",
+      "target_binary_sha256": "5fbc6300cfa67259d6439d595f2536d805ae8d17c443b1634f4b7730a6a5afdb"
+    },
+    {
+      "benign_input_hex": "370a",
+      "claim": {
+        "type": "oob_write"
+      },
+      "expected_verdict": "verified",
+      "known_trigger_hex": "31300a",
+      "oracle_kind": "asan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE121_Stack_Based_Buffer_Overflow/s01/CWE121_Stack_Based_Buffer_Overflow__CWE129_fscanf_05.c",
+      "source_sha256": "17e83ac8aa916ac8b4afc92a81be29a5315e8e61fd3b1210674729640bf87f93",
+      "spec_sha256": "a2e24a1cfc80d09a181daf671913e8a2d2d7334f9ccf8e4edb004635dda3be49",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE121_Stack_Based_Buffer_Overflow__CWE129_fscanf_05",
+      "target_binary_sha256": "04bac4f82e81ea4133cd2dbab9298b4140894114e950c87d690263bb5125dcc6"
+    },
+    {
+      "benign_input_hex": "370a",
+      "claim": {
+        "type": "oob_write"
+      },
+      "expected_verdict": "verified",
+      "known_trigger_hex": "31300a",
+      "oracle_kind": "asan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE121_Stack_Based_Buffer_Overflow/s01/CWE121_Stack_Based_Buffer_Overflow__CWE129_fscanf_15.c",
+      "source_sha256": "2aacf250272f1ebcc1985d39f8876a256af9881a9e8ca99e1bfa3f5aa31cf550",
+      "spec_sha256": "ff2f26b8f6c3f4346078683a402f367cc644ff9f4b0293ea09d83483202569b9",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE121_Stack_Based_Buffer_Overflow__CWE129_fscanf_15",
+      "target_binary_sha256": "22176112831968fdf067295706548938caaa0e89101e848db754a6eba67d6c50"
+    },
+    {
+      "benign_input_hex": "370a",
+      "claim": {
+        "type": "oob_write"
+      },
+      "expected_verdict": "verified",
+      "known_trigger_hex": "31300a",
+      "oracle_kind": "asan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE122_Heap_Based_Buffer_Overflow/s06/CWE122_Heap_Based_Buffer_Overflow__c_CWE129_fgets_01.c",
+      "source_sha256": "082045a2dc9feb41b2feb94e8a2b15bfca4595a8a889cd4e05a19ec3e2aa46a0",
+      "spec_sha256": "4154104e7b0239a10f865f9680f1ccf9b2d13b889ec48610c272553207451596",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE122_Heap_Based_Buffer_Overflow__c_CWE129_fgets_01",
+      "target_binary_sha256": "75fe5f9129c676ab4dd5f67c81789dc0aad73e76fdf79cb8d46b64ee22191312"
+    },
+    {
+      "benign_input_hex": "370a",
+      "claim": {
+        "type": "oob_write"
+      },
+      "expected_verdict": "verified",
+      "known_trigger_hex": "31300a",
+      "oracle_kind": "asan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE122_Heap_Based_Buffer_Overflow/s06/CWE122_Heap_Based_Buffer_Overflow__c_CWE129_fgets_11.c",
+      "source_sha256": "b6844fe53cdedcbf4cf54a7e6961062d86fbd966b4547cd2ffc4923e35bbaba3",
+      "spec_sha256": "013bdab45fc8660303d5a75c49c36494bb502d4075af4fa18734ffee37ccd133",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE122_Heap_Based_Buffer_Overflow__c_CWE129_fgets_11",
+      "target_binary_sha256": "a2de6797a3207af5647684f9aa570a27d7845bcfcc2f96962207da408d82ff4d"
+    },
+    {
+      "benign_input_hex": "370a",
+      "claim": {
+        "type": "oob_write"
+      },
+      "expected_verdict": "verified",
+      "known_trigger_hex": "31300a",
+      "oracle_kind": "asan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE122_Heap_Based_Buffer_Overflow/s06/CWE122_Heap_Based_Buffer_Overflow__c_CWE129_fgets_32.c",
+      "source_sha256": "25a22b06151a47a5671867e249c04d103d4cb481f46d02348f34dde8b806f3a9",
+      "spec_sha256": "9bb88d3230d04faa5987bf3703ea5abb1a4ae7735fec0ce9c33cb8fa02bdb5df",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE122_Heap_Based_Buffer_Overflow__c_CWE129_fgets_32",
+      "target_binary_sha256": "f924f56bc6e5473a085e3da6f4592c881bf416a292fce3c3aef019ea6182927a"
+    },
+    {
+      "benign_input_hex": "370a",
+      "claim": {
+        "type": "oob_write"
+      },
+      "expected_verdict": "verified",
+      "known_trigger_hex": "31300a",
+      "oracle_kind": "asan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE122_Heap_Based_Buffer_Overflow/s06/CWE122_Heap_Based_Buffer_Overflow__c_CWE129_fscanf_06.c",
+      "source_sha256": "3c01541008ec301c03ab8c9c1205767e2c805e10c5887afe7a7f10d710d686ae",
+      "spec_sha256": "649eb1fe2f4c66701139aa4439befe3259de9773b239cc58d01480936f0d505d",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE122_Heap_Based_Buffer_Overflow__c_CWE129_fscanf_06",
+      "target_binary_sha256": "0fd830d86e322e11ca8926ed1e88a59e021549be9d56dc088d2c9d00996ca529"
+    },
+    {
+      "benign_input_hex": "370a",
+      "claim": {
+        "type": "oob_write"
+      },
+      "expected_verdict": "verified",
+      "known_trigger_hex": "31300a",
+      "oracle_kind": "asan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE122_Heap_Based_Buffer_Overflow/s06/CWE122_Heap_Based_Buffer_Overflow__c_CWE129_fscanf_16.c",
+      "source_sha256": "b128172397f47a9cc26dbe34e806bfc5a90060fc43031372554dca46303f625d",
+      "spec_sha256": "87d442b0fbb748429c3c2af3f3fe2918714ea6562e034d11b280f252c3a84086",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE122_Heap_Based_Buffer_Overflow__c_CWE129_fscanf_16",
+      "target_binary_sha256": "18bf48a19176f30f739ed64ba33ba2ea201233d64c67f63cfe90d211ddfdd7dc"
+    },
+    {
+      "benign_input_hex": "41414141",
+      "claim": {
+        "type": "crash"
+      },
+      "expected_verdict": "no_clean_baseline",
+      "known_trigger_hex": "41414141",
+      "oracle_kind": "asan",
+      "reason": "the benign input corrupts the same linked-list pointers and also crashes",
+      "source": "bench/juliet_src/C/testcases/CWE123_Write_What_Where_Condition/CWE123_Write_What_Where_Condition__fgets_01.c",
+      "source_sha256": "12350f2aa7920d387fe3a074faa08856964b98eb3cd349e35477428ebe553672",
+      "spec_sha256": "ceee159e373d5146e819c66bda8a9c8dc3b9e51fe526cc8a173afee4707ea016",
+      "status": "ready",
+      "supported": false,
+      "target": "CWE123_Write_What_Where_Condition__fgets_01",
+      "target_binary_sha256": "af4915668a46366a7f31719e068684638d85fb135d92b52949d504e4bccd2ed2"
+    },
+    {
+      "benign_input_hex": "41414141",
+      "claim": {
+        "type": "crash"
+      },
+      "expected_verdict": "no_clean_baseline",
+      "known_trigger_hex": "41414141",
+      "oracle_kind": "asan",
+      "reason": "the benign input corrupts the same linked-list pointers and also crashes",
+      "source": "bench/juliet_src/C/testcases/CWE123_Write_What_Where_Condition/CWE123_Write_What_Where_Condition__fgets_05.c",
+      "source_sha256": "7630a81208230bfa58a8b6fb27266e763feadbe3cc1ec0dcad84fb41dce4dbcc",
+      "spec_sha256": "7fea83b63edd4f27e01967862f519972564034a547912c39b9d829137cb42c23",
+      "status": "ready",
+      "supported": false,
+      "target": "CWE123_Write_What_Where_Condition__fgets_05",
+      "target_binary_sha256": "c07ebae13a72db809c01925054bb21b4b9789d0229bae0c08bcbe5b10a1457de"
+    },
+    {
+      "benign_input_hex": "41414141",
+      "claim": {
+        "type": "crash"
+      },
+      "expected_verdict": "no_clean_baseline",
+      "known_trigger_hex": "41414141",
+      "oracle_kind": "asan",
+      "reason": "the benign input corrupts the same linked-list pointers and also crashes",
+      "source": "bench/juliet_src/C/testcases/CWE123_Write_What_Where_Condition/CWE123_Write_What_Where_Condition__fgets_09.c",
+      "source_sha256": "728e8b0c2244a34641383e412a497cb4f25347d7f732f53f6d7af1061d84f6bf",
+      "spec_sha256": "6be2893902077eeec48e21bb17ebdca60a21e1b782f3b32ba47a6cdfb2f156ab",
+      "status": "ready",
+      "supported": false,
+      "target": "CWE123_Write_What_Where_Condition__fgets_09",
+      "target_binary_sha256": "39c35a43955d70fb059830eb6ec603e7d548f5409228de30b5ef73e1542a6456"
+    },
+    {
+      "benign_input_hex": "41414141",
+      "claim": {
+        "type": "crash"
+      },
+      "expected_verdict": "no_clean_baseline",
+      "known_trigger_hex": "41414141",
+      "oracle_kind": "asan",
+      "reason": "the benign input corrupts the same linked-list pointers and also crashes",
+      "source": "bench/juliet_src/C/testcases/CWE123_Write_What_Where_Condition/CWE123_Write_What_Where_Condition__fgets_13.c",
+      "source_sha256": "e151100ffbe8b83172eafc62e01a95b3381027aaea8404c5a25473f901163d19",
+      "spec_sha256": "4a4a991f8f1913e072ce87793267115e1c17154ebccb3f9a307da54158918b85",
+      "status": "ready",
+      "supported": false,
+      "target": "CWE123_Write_What_Where_Condition__fgets_13",
+      "target_binary_sha256": "8d8e7ba64593bfcd456df7bb5aa0db18f14ec038c2159d07f02e78c411426bfa"
+    },
+    {
+      "benign_input_hex": "41414141",
+      "claim": {
+        "type": "crash"
+      },
+      "expected_verdict": "no_clean_baseline",
+      "known_trigger_hex": "41414141",
+      "oracle_kind": "asan",
+      "reason": "the benign input corrupts the same linked-list pointers and also crashes",
+      "source": "bench/juliet_src/C/testcases/CWE123_Write_What_Where_Condition/CWE123_Write_What_Where_Condition__fgets_17.c",
+      "source_sha256": "3ab8a303235aec898800232dec82a1973ec9abb012bfeb918d28a44ff6b73654",
+      "spec_sha256": "88557897e6a397cc3a8e431f74359655afdc8dc3466b2a181c356dd3504d1973",
+      "status": "ready",
+      "supported": false,
+      "target": "CWE123_Write_What_Where_Condition__fgets_17",
+      "target_binary_sha256": "1694f3efa045bdce1db806f1b185d00564346118e8c8af5b1a0acc98969b606d"
+    },
+    {
+      "benign_input_hex": "300a",
+      "claim": {
+        "type": "oob_write"
+      },
+      "expected_verdict": "verified",
+      "known_trigger_hex": "2d310a",
+      "oracle_kind": "asan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE124_Buffer_Underwrite/s01/CWE124_Buffer_Underwrite__CWE839_fgets_01.c",
+      "source_sha256": "9b679b7e1cf230ea23d99e7706516eace54ec03269e306ab0fbd4c0c5cf8c0a1",
+      "spec_sha256": "b2da80e80a77f3db9d30262efb7221c2a63e4f6dd67ed82ce2e12f2ba5ff63e2",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE124_Buffer_Underwrite__CWE839_fgets_01",
+      "target_binary_sha256": "52cff1570b3d57cab0dd92a5d68512af8b0e4a4a53f0b5735486989663e3d361"
+    },
+    {
+      "benign_input_hex": "300a",
+      "claim": {
+        "type": "oob_write"
+      },
+      "expected_verdict": "verified",
+      "known_trigger_hex": "2d310a",
+      "oracle_kind": "asan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE124_Buffer_Underwrite/s01/CWE124_Buffer_Underwrite__CWE839_fgets_11.c",
+      "source_sha256": "5240fb4cebb02c31f8165efafc890a510fd49ae97e90d458e52b13a2da0a86b6",
+      "spec_sha256": "4c9206dfca207f14623bb4381b59b8bbf4865ceffc473697ccd89088676f02d7",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE124_Buffer_Underwrite__CWE839_fgets_11",
+      "target_binary_sha256": "93cbc0d2f0c0cd2a2308bcbca7ddff235da38a2a9be1dc0fa30eb92d9f16f0a1"
+    },
+    {
+      "benign_input_hex": "300a",
+      "claim": {
+        "type": "oob_write"
+      },
+      "expected_verdict": "verified",
+      "known_trigger_hex": "2d310a",
+      "oracle_kind": "asan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE124_Buffer_Underwrite/s01/CWE124_Buffer_Underwrite__CWE839_fgets_32.c",
+      "source_sha256": "9fe3ae1c108fce73856723ba86c821229010296fb23853617cba2fd0444ce4f7",
+      "spec_sha256": "111c6282354daedf01e7ce3e1811053db6e45987bd04de905b7fc08f4d167380",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE124_Buffer_Underwrite__CWE839_fgets_32",
+      "target_binary_sha256": "3023e14322571e3a12dc067fadf379aad00a05a708ab4be574f332a20bc731fd"
+    },
+    {
+      "benign_input_hex": "300a",
+      "claim": {
+        "type": "oob_write"
+      },
+      "expected_verdict": "verified",
+      "known_trigger_hex": "2d310a",
+      "oracle_kind": "asan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE124_Buffer_Underwrite/s01/CWE124_Buffer_Underwrite__CWE839_fscanf_06.c",
+      "source_sha256": "a74e0c5890604a0af905cd98f95f89a0923400af9d7bf4d1bb99ed1acd47ceb9",
+      "spec_sha256": "610b7aa7a3c1563a0a35fa9e1afc2399b204bebd6ea252edd46b977d538e6810",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE124_Buffer_Underwrite__CWE839_fscanf_06",
+      "target_binary_sha256": "dd956efc9a20928d68af43e45524688f86bb82ce3f3e130879b2b50a845762c4"
+    },
+    {
+      "benign_input_hex": "300a",
+      "claim": {
+        "type": "oob_write"
+      },
+      "expected_verdict": "verified",
+      "known_trigger_hex": "2d310a",
+      "oracle_kind": "asan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE124_Buffer_Underwrite/s01/CWE124_Buffer_Underwrite__CWE839_fscanf_16.c",
+      "source_sha256": "4318942799b6495e888746f4c8d3b766fc3f6a8cb08702c78a66c9e73c22f80e",
+      "spec_sha256": "5d01c9b0f3c6d0454a0b106c91a05ac500a87b8dc85839dc7c42ed671a851dcd",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE124_Buffer_Underwrite__CWE839_fscanf_16",
+      "target_binary_sha256": "68ba7668e4243f9986625489cf66e9ca4464b7ede00ae7a0d8fd810cfc888539"
+    },
+    {
+      "benign_input_hex": "370a",
+      "claim": {
+        "type": "oob_read"
+      },
+      "expected_verdict": "verified",
+      "known_trigger_hex": "31300a",
+      "oracle_kind": "asan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE126_Buffer_Overread/s01/CWE126_Buffer_Overread__CWE129_fgets_01.c",
+      "source_sha256": "2cef13850c2978ec229196bf894925eea10d302e5b8499fd1ca645deee9ec513",
+      "spec_sha256": "6b41bbb90b1dbec63cf8cc5613613385a43d61ea1fb9107f0d1e546df163fce0",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE126_Buffer_Overread__CWE129_fgets_01",
+      "target_binary_sha256": "6831c784f87c15628743f0857090c833cfe965bc99a720d3f81ff6b38e90055a"
+    },
+    {
+      "benign_input_hex": "370a",
+      "claim": {
+        "type": "oob_read"
+      },
+      "expected_verdict": "verified",
+      "known_trigger_hex": "31300a",
+      "oracle_kind": "asan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE126_Buffer_Overread/s01/CWE126_Buffer_Overread__CWE129_fgets_11.c",
+      "source_sha256": "69c772fbe23eabe48b6c87b0f9302c5538a595e74a96d48b26a7b4d2713d8660",
+      "spec_sha256": "bfbbfa6689b60338d5865cb7c2849dfede14c45b96714c6315ebb8d9fe7fc66e",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE126_Buffer_Overread__CWE129_fgets_11",
+      "target_binary_sha256": "766b99c15608f9c6726d34fabb8d7319328290ef5ce45d73327ac2bc2fc97662"
+    },
+    {
+      "benign_input_hex": "370a",
+      "claim": {
+        "type": "oob_read"
+      },
+      "expected_verdict": "verified",
+      "known_trigger_hex": "31300a",
+      "oracle_kind": "asan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE126_Buffer_Overread/s01/CWE126_Buffer_Overread__CWE129_fgets_32.c",
+      "source_sha256": "746b870942afd0f5964d86ada7f2b77082e48050e48fdd41d3c49a68d7287a39",
+      "spec_sha256": "2efa130524183b6f9af73aee90e2a6efd3e6caea54205948b55ac2da0f40e548",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE126_Buffer_Overread__CWE129_fgets_32",
+      "target_binary_sha256": "44c577df26a5971cc44a80029463240e998e0a0ac950e68aa94b98c49e5bc0af"
+    },
+    {
+      "benign_input_hex": "370a",
+      "claim": {
+        "type": "oob_read"
+      },
+      "expected_verdict": "verified",
+      "known_trigger_hex": "31300a",
+      "oracle_kind": "asan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE126_Buffer_Overread/s01/CWE126_Buffer_Overread__CWE129_fscanf_06.c",
+      "source_sha256": "5483020dcec54b8156bf49d411d975024bfd31c33ae81abcaa387d88de0ca805",
+      "spec_sha256": "d364d273bfadd6fbc00fb6ced0323584274a437a290d0301c86d6aaac20c609f",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE126_Buffer_Overread__CWE129_fscanf_06",
+      "target_binary_sha256": "c5983a0191e458950ad0a51a3a44bee4d70dfc64c2b5df31d2ea2b87d32a96f7"
+    },
+    {
+      "benign_input_hex": "370a",
+      "claim": {
+        "type": "oob_read"
+      },
+      "expected_verdict": "verified",
+      "known_trigger_hex": "31300a",
+      "oracle_kind": "asan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE126_Buffer_Overread/s01/CWE126_Buffer_Overread__CWE129_fscanf_16.c",
+      "source_sha256": "73047006414e9a397b6bbe1a2e441bdce38bd56dbd2bd2380bfc421907cab78e",
+      "spec_sha256": "5cc1e6a3ef713a81d821e49747f932d800ca9c33f2cc6b98a50ebacfe8cd5abc",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE126_Buffer_Overread__CWE129_fscanf_16",
+      "target_binary_sha256": "cf0bee38be2477faae797fcc71849086b12a443d62ef40c43cc047a2c7b4f611"
+    },
+    {
+      "benign_input_hex": "300a",
+      "claim": {
+        "type": "oob_read"
+      },
+      "expected_verdict": "verified",
+      "known_trigger_hex": "2d310a",
+      "oracle_kind": "asan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE127_Buffer_Underread/s01/CWE127_Buffer_Underread__CWE839_fgets_01.c",
+      "source_sha256": "8a6e7ccd2362c970b73cd88d0bd9f7740ccf7e114e95e2b27d8f969558dd0ce0",
+      "spec_sha256": "cf1c6dc546f3cc754f4f5024a01bf036d808b5719264e82445b9c40532c424d9",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE127_Buffer_Underread__CWE839_fgets_01",
+      "target_binary_sha256": "e4f7f6b2eecd6f5f83da612c25d709fbd5b8724faca4651fc130a7c3fc2ed76d"
+    },
+    {
+      "benign_input_hex": "300a",
+      "claim": {
+        "type": "oob_read"
+      },
+      "expected_verdict": "verified",
+      "known_trigger_hex": "2d310a",
+      "oracle_kind": "asan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE127_Buffer_Underread/s01/CWE127_Buffer_Underread__CWE839_fgets_11.c",
+      "source_sha256": "a5e51b2e6b7dc0d52664afdf6862e23ede86a963daa0bd0eb0a043b0b83d4fc6",
+      "spec_sha256": "4bd3b901ef435094556b7d588e72d31156a7b92cc08672c1b6d05e668f9bd57c",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE127_Buffer_Underread__CWE839_fgets_11",
+      "target_binary_sha256": "50dca76b2297f37db26493cd6fb3f94e78c5976fa6a60df7d47ffc8308b4aba5"
+    },
+    {
+      "benign_input_hex": "300a",
+      "claim": {
+        "type": "oob_read"
+      },
+      "expected_verdict": "verified",
+      "known_trigger_hex": "2d310a",
+      "oracle_kind": "asan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE127_Buffer_Underread/s01/CWE127_Buffer_Underread__CWE839_fgets_32.c",
+      "source_sha256": "5c9a9004b23ea0a984ce71fe94511eccea04169b34d42a90ad95229735280c43",
+      "spec_sha256": "6f0aec65c3595b74f59b1f70ba6dedae732b586d8f295e6cb5831220bf2e6403",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE127_Buffer_Underread__CWE839_fgets_32",
+      "target_binary_sha256": "8123ac21fa4a8a1290fb57d0ac7ea1450c1463b83f70857a458810fc48d8dc0a"
+    },
+    {
+      "benign_input_hex": "300a",
+      "claim": {
+        "type": "oob_read"
+      },
+      "expected_verdict": "verified",
+      "known_trigger_hex": "2d310a",
+      "oracle_kind": "asan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE127_Buffer_Underread/s01/CWE127_Buffer_Underread__CWE839_fscanf_06.c",
+      "source_sha256": "3c736854b3bfa50aef56d958fade9462a1609f6ce572360a84885eeee6b2bd8f",
+      "spec_sha256": "7c32bce11c9b8d085531e5b837de4ab9ae079fd7ec92ef6d3d3afc6a1088db58",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE127_Buffer_Underread__CWE839_fscanf_06",
+      "target_binary_sha256": "672524b4b3a367c2ba1bbb11e3cbf48ff8ca4f7303c5a6af802e2cc401ec14d0"
+    },
+    {
+      "benign_input_hex": "300a",
+      "claim": {
+        "type": "oob_read"
+      },
+      "expected_verdict": "verified",
+      "known_trigger_hex": "2d310a",
+      "oracle_kind": "asan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE127_Buffer_Underread/s01/CWE127_Buffer_Underread__CWE839_fscanf_16.c",
+      "source_sha256": "2db135375c568466178317fadce3ad24bc9c61d3f55bad41fc7f9c96daceb647",
+      "spec_sha256": "ef242fc0f83e9ef4e48a37346e3fa9e7340dbbb819d86c011d809ba8aa92c58b",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE127_Buffer_Underread__CWE839_fscanf_16",
+      "target_binary_sha256": "6290bd5145e18521d40804fcb453197ea3f55355b74358bbe50d86f8c05ca521"
+    },
+    {
+      "benign_input_hex": "41414141",
+      "claim": {
+        "type": "crash"
+      },
+      "expected_verdict": "crash_verified",
+      "known_trigger_hex": "257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573",
+      "oracle_kind": "asan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE134_Uncontrolled_Format_String/s01/CWE134_Uncontrolled_Format_String__char_console_fprintf_01.c",
+      "source_sha256": "41277958e15c2b98586ff934ab389134bc790d66ffa094e04c7915cc2d88016d",
+      "spec_sha256": "41ff140e18b1356fe40afafb8848bc7e623caf7adc408e768ae1ccb5a0d68953",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE134_Uncontrolled_Format_String__char_console_fprintf_01",
+      "target_binary_sha256": "483a50ee631c660f8c574d9d85fc329f22fcc7421f2e6de15d91bab126b26f71"
+    },
+    {
+      "benign_input_hex": "41414141",
+      "claim": {
+        "type": "crash"
+      },
+      "expected_verdict": "crash_verified",
+      "known_trigger_hex": "257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573",
+      "oracle_kind": "asan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE134_Uncontrolled_Format_String/s01/CWE134_Uncontrolled_Format_String__char_console_fprintf_11.c",
+      "source_sha256": "f4a2323fcd456e0501e2b7c89f85a0aa2c7935c0950111fb8ed7d539bdd23cf4",
+      "spec_sha256": "bf5cddab6cb2b54ae5d1a8ad5c313e5c3f6e81a7e5355a8cd0c5681709643080",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE134_Uncontrolled_Format_String__char_console_fprintf_11",
+      "target_binary_sha256": "c5d7df5bbb9db708141be52565b072d5a14061c2acbd93effc161ce476cc5003"
+    },
+    {
+      "benign_input_hex": "41414141",
+      "claim": {
+        "type": "crash"
+      },
+      "expected_verdict": "crash_verified",
+      "known_trigger_hex": "257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573",
+      "oracle_kind": "asan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE134_Uncontrolled_Format_String/s01/CWE134_Uncontrolled_Format_String__char_console_fprintf_32.c",
+      "source_sha256": "d5aa8a4b212e0d9603af614d4e60a92069e524e519f7c2d217453f0ddd2fb0be",
+      "spec_sha256": "15ea5e3d35d111cfb38345eae25a3b7611b98810eac624d1eec196867c5fde53",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE134_Uncontrolled_Format_String__char_console_fprintf_32",
+      "target_binary_sha256": "8608d168a617fc4becf42d58de364cc936b76434caa80670e3996592bfa705a9"
+    },
+    {
+      "benign_input_hex": "41414141",
+      "claim": {
+        "type": "crash"
+      },
+      "expected_verdict": "crash_verified",
+      "known_trigger_hex": "257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573",
+      "oracle_kind": "asan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE134_Uncontrolled_Format_String/s01/CWE134_Uncontrolled_Format_String__char_console_printf_06.c",
+      "source_sha256": "1568a0061b64c52dd7574f0b60f2d6fdfdb227ac10565f3f9dca5ab643631c5c",
+      "spec_sha256": "5e0c25ff68bb72e8871d83db5ec529ee4399212415a03ac167500972d6672716",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE134_Uncontrolled_Format_String__char_console_printf_06",
+      "target_binary_sha256": "ef209960d3c6c130821128729fe7cb46e4a116ccbc6c4cd46b2051d211253954"
+    },
+    {
+      "benign_input_hex": "41414141",
+      "claim": {
+        "type": "crash"
+      },
+      "expected_verdict": "crash_verified",
+      "known_trigger_hex": "257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573",
+      "oracle_kind": "asan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE134_Uncontrolled_Format_String/s01/CWE134_Uncontrolled_Format_String__char_console_printf_16.c",
+      "source_sha256": "d242cf925b3cdcd97ca677d485682ede728452e1360ecdfe610c75ccdb7c9455",
+      "spec_sha256": "4cad47b8aa63cd7d7537e5d4be22eb03e98add686247c2b47112d441fefba978",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE134_Uncontrolled_Format_String__char_console_printf_16",
+      "target_binary_sha256": "94cc8f91b301c16332c5d24fe2927286415438377af00f36249b15a934ec4c27"
+    },
+    {
+      "benign_input_hex": "41414141",
+      "claim": {
+        "type": "crash"
+      },
+      "expected_verdict": "crash_verified",
+      "known_trigger_hex": "257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573",
+      "oracle_kind": "asan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE134_Uncontrolled_Format_String/s01/CWE134_Uncontrolled_Format_String__char_console_snprintf_01.c",
+      "source_sha256": "52df2abd6de8578ced5e50c03ec8bfc271ce60d13f495aa0cc87972ee87c3aaa",
+      "spec_sha256": "72469acb5b4d7bc484ead680a701bc9ce6268fbab3742a34d6ca0c53b36160c9",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE134_Uncontrolled_Format_String__char_console_snprintf_01",
+      "target_binary_sha256": "7f52dc6335cece9c9f28e2b7ac70e47e75190878b56c213d57abeb216fc9bace"
+    },
+    {
+      "benign_input_hex": "41414141",
+      "claim": {
+        "type": "crash"
+      },
+      "expected_verdict": "crash_verified",
+      "known_trigger_hex": "257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573",
+      "oracle_kind": "asan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE134_Uncontrolled_Format_String/s01/CWE134_Uncontrolled_Format_String__char_console_snprintf_11.c",
+      "source_sha256": "394cfeb4ee3b667b380bd4e37259e9a3ea692e2313c6d634c0b1059dfc097a9f",
+      "spec_sha256": "774e8262e7fdfeec8a3b7a50b71d031aa9253ae6594f9d593d35b422752ab761",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE134_Uncontrolled_Format_String__char_console_snprintf_11",
+      "target_binary_sha256": "a736c42aa3c0aed313bee90ade4acf4c75e39909da85a5d5c1fc3079dd9f9894"
+    },
+    {
+      "benign_input_hex": "41414141",
+      "claim": {
+        "type": "crash"
+      },
+      "expected_verdict": "crash_verified",
+      "known_trigger_hex": "257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573",
+      "oracle_kind": "asan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE134_Uncontrolled_Format_String/s01/CWE134_Uncontrolled_Format_String__char_console_snprintf_32.c",
+      "source_sha256": "36106a442268490285a88ddc4b01b4acd1ef4e2927cbc7cbb6d68412971212d2",
+      "spec_sha256": "01052ef41405cf38e8f4de7b5813eccdfff697050bc477f4d7612761bade683c",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE134_Uncontrolled_Format_String__char_console_snprintf_32",
+      "target_binary_sha256": "3bef7f0c9e413f5de753a8b3d114b2bf5828d660fa1030076187990a51c59c4e"
+    },
+    {
+      "benign_input_hex": "41414141",
+      "claim": {
+        "type": "crash"
+      },
+      "expected_verdict": "crash_verified",
+      "known_trigger_hex": "257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573",
+      "oracle_kind": "asan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE134_Uncontrolled_Format_String/s01/CWE134_Uncontrolled_Format_String__char_console_vfprintf_06.c",
+      "source_sha256": "2afa6db965c270d5b85b26f26b7c507191c14526c5e62bfb4048ee0f25da84af",
+      "spec_sha256": "3de7613ff2c3b024afbe8915db8e1c8a507cc7bd91a4cc7809bca16df8c6fe1a",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE134_Uncontrolled_Format_String__char_console_vfprintf_06",
+      "target_binary_sha256": "13059a563cbc6e5d5e92a86cc5a73f54e239bddbe6f1ab71ce4a6ed685aeec06"
+    },
+    {
+      "benign_input_hex": "41414141",
+      "claim": {
+        "type": "crash"
+      },
+      "expected_verdict": "crash_verified",
+      "known_trigger_hex": "257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573",
+      "oracle_kind": "asan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE134_Uncontrolled_Format_String/s01/CWE134_Uncontrolled_Format_String__char_console_vfprintf_16.c",
+      "source_sha256": "fdc5365fb1166324d6680f367298f3d469de0e518f2f25c5c08e5072ebcf1e3b",
+      "spec_sha256": "de433cc2de43137bb1475171f38f27ebee2651a9e1cd31c2eae9471d74b6f89a",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE134_Uncontrolled_Format_String__char_console_vfprintf_16",
+      "target_binary_sha256": "6ed0eb99f7b5760f9b104c71e22f3cbf66295a6c4178b2982f98cdb88acb2933"
+    },
+    {
+      "benign_input_hex": "41414141",
+      "claim": {
+        "type": "crash"
+      },
+      "expected_verdict": "crash_verified",
+      "known_trigger_hex": "257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573",
+      "oracle_kind": "asan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE134_Uncontrolled_Format_String/s01/CWE134_Uncontrolled_Format_String__char_console_vprintf_01.c",
+      "source_sha256": "df5a629a231c55380480b7bda52d2ef50bb65af0f97007eaa83bb03c77f7fb14",
+      "spec_sha256": "0392ad904a7972715545bc1676ac775772dc1cb3956b452d25289e29151a14c3",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE134_Uncontrolled_Format_String__char_console_vprintf_01",
+      "target_binary_sha256": "e98f464d76c3002063ba57897028633c605cbacc153d3b4d39ebbbfadeb2cc46"
+    },
+    {
+      "benign_input_hex": "41414141",
+      "claim": {
+        "type": "crash"
+      },
+      "expected_verdict": "crash_verified",
+      "known_trigger_hex": "257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573",
+      "oracle_kind": "asan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE134_Uncontrolled_Format_String/s01/CWE134_Uncontrolled_Format_String__char_console_vprintf_11.c",
+      "source_sha256": "b02e493b7b6950e201e7c000b44e97d14f88c9debd45369ed74e977b73644e26",
+      "spec_sha256": "0240514c8f4124cde61f523d2429b9ba0d1ec816692ff8ed6aa410a8c01f384a",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE134_Uncontrolled_Format_String__char_console_vprintf_11",
+      "target_binary_sha256": "d38493b85aa517027da6fdf913abc721697bef1a79e1f2379098f8df090e5f40"
+    },
+    {
+      "benign_input_hex": "41414141",
+      "claim": {
+        "type": "crash"
+      },
+      "expected_verdict": "crash_verified",
+      "known_trigger_hex": "257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573",
+      "oracle_kind": "asan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE134_Uncontrolled_Format_String/s01/CWE134_Uncontrolled_Format_String__char_console_vprintf_32.c",
+      "source_sha256": "b11f3df8fc975d2e272ce853f1a072d2def9145422a60c9be6ad7c0feba7de82",
+      "spec_sha256": "2940c46b0e2a096ad0ae7472d91f9be4469f3ffbd84901058e9d101c0eb3017e",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE134_Uncontrolled_Format_String__char_console_vprintf_32",
+      "target_binary_sha256": "ce9cbbece172864e222c028b6e3605f51fb27243a9234e301753cfe4438cc1dc"
+    },
+    {
+      "benign_input_hex": "41414141",
+      "claim": {
+        "type": "crash"
+      },
+      "expected_verdict": "crash_verified",
+      "known_trigger_hex": "257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573",
+      "oracle_kind": "asan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE134_Uncontrolled_Format_String/s02/CWE134_Uncontrolled_Format_String__char_console_w32_vsnprintf_06.c",
+      "source_sha256": "f15cc940379cb1fca2874370b07fdb08990a70860cfd1e86ec006f9af47ff770",
+      "spec_sha256": "6cafa646d30ffdace10dc1a7917bf49e9731e7eaf1b8686396b4368f36239cae",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE134_Uncontrolled_Format_String__char_console_w32_vsnprintf_06",
+      "target_binary_sha256": "eaedd5e222349de02995174dcce68e312e81a28c9157e1eba29ba9759dff904d"
+    },
+    {
+      "benign_input_hex": "41414141",
+      "claim": {
+        "type": "crash"
+      },
+      "expected_verdict": "crash_verified",
+      "known_trigger_hex": "257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573",
+      "oracle_kind": "asan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE134_Uncontrolled_Format_String/s02/CWE134_Uncontrolled_Format_String__char_console_w32_vsnprintf_16.c",
+      "source_sha256": "961366a010d2f68ee157dddf87c015082199e56395f081559c548ec273cced18",
+      "spec_sha256": "6594b56427ce04d10e4bdb7755d19077bb44065d2684b346c858f1b57c969de1",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE134_Uncontrolled_Format_String__char_console_w32_vsnprintf_16",
+      "target_binary_sha256": "044cfef36348c572ae6f45bbca682fe64cb4fe4df456bc3b24e2af0e3f785e56"
+    },
+    {
+      "benign_input_hex": "310a",
+      "claim": {
+        "type": "int_overflow"
+      },
+      "expected_verdict": "verified",
+      "known_trigger_hex": "323134373438333634370a",
+      "oracle_kind": "ubsan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE190_Integer_Overflow/s02/CWE190_Integer_Overflow__int_fgets_add_01.c",
+      "source_sha256": "1670ea33be573d5c9a9e6b451b397fcfb105b773db4d0cde5109ba6bfd58b020",
+      "spec_sha256": "f08b801fab74982d257a0f59242b05c6df8f546106228dc09815c1f2bfdb4c92",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE190_Integer_Overflow__int_fgets_add_01",
+      "target_binary_sha256": "954cfdd63091ba4996ee674baf005757839ed40e5b772320a2eebf3de13e6b75"
+    },
+    {
+      "benign_input_hex": "310a",
+      "claim": {
+        "type": "int_overflow"
+      },
+      "expected_verdict": "verified",
+      "known_trigger_hex": "323134373438333634370a",
+      "oracle_kind": "ubsan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE190_Integer_Overflow/s02/CWE190_Integer_Overflow__int_fgets_add_14.c",
+      "source_sha256": "86038060d012ded8f242834ad95aedb60e9b0b2f926457af6e2c6d8c1b1bc628",
+      "spec_sha256": "c9c694e7a46fcaeeb69558559304272b7b65b8aad4f5bd68587c1ffe841596fe",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE190_Integer_Overflow__int_fgets_add_14",
+      "target_binary_sha256": "b4665aff4a32e99b549992956cca02231f619eaeba697049c7909b2c499b0aab"
+    },
+    {
+      "benign_input_hex": "310a",
+      "claim": {
+        "type": "int_overflow"
+      },
+      "expected_verdict": "verified",
+      "known_trigger_hex": "323134373438333634370a",
+      "oracle_kind": "ubsan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE190_Integer_Overflow/s03/CWE190_Integer_Overflow__int_fgets_multiply_02.c",
+      "source_sha256": "d4f108136b90818403d24693dde2649450877afce66cb0d4866fd5b6eebc1381",
+      "spec_sha256": "a7ec1a0b8905edf568e41cd0c85a356e7f03b2a1e255706456585a1245c2120e",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE190_Integer_Overflow__int_fgets_multiply_02",
+      "target_binary_sha256": "bd9d3b9a11efd5b5d39426b948f438b7f3aaddd48a89155dfc14436d0ca57f01"
+    },
+    {
+      "benign_input_hex": "310a",
+      "claim": {
+        "type": "int_overflow"
+      },
+      "expected_verdict": "verified",
+      "known_trigger_hex": "323134373438333634370a",
+      "oracle_kind": "ubsan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE190_Integer_Overflow/s03/CWE190_Integer_Overflow__int_fgets_multiply_15.c",
+      "source_sha256": "4eabc44bda5971f96a5c0c3bafe75acebc2bd7c53fbc2aeb9e0e0e7a21dfd5de",
+      "spec_sha256": "416074f4610993b1adb8f5db53ea87efd45b8411201590ac3e86189b9cfb1c02",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE190_Integer_Overflow__int_fgets_multiply_15",
+      "target_binary_sha256": "8023200d10301a25b54820cf995a9efe356698ec4922e7c2e7ac4f19a26b8045"
+    },
+    {
+      "benign_input_hex": "310a",
+      "claim": {
+        "type": "int_overflow"
+      },
+      "expected_verdict": "verified",
+      "known_trigger_hex": "323134373438333634370a",
+      "oracle_kind": "ubsan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE190_Integer_Overflow/s06/CWE190_Integer_Overflow__int_fgets_postinc_03.c",
+      "source_sha256": "d4b8cf3eaebad7dfc0589db431183f1d16acb2c79eb543d50638b5ad194aa817",
+      "spec_sha256": "f9d1007b8f1e109cf0b1d4923519c305cb93afb7635a6d92f60f033e7b3a552d",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE190_Integer_Overflow__int_fgets_postinc_03",
+      "target_binary_sha256": "929d3487ac053a5fbebb1724584531815925a4c5cd63d852cc9386e6084e0d03"
+    },
+    {
+      "benign_input_hex": "310a",
+      "claim": {
+        "type": "int_overflow"
+      },
+      "expected_verdict": "verified",
+      "known_trigger_hex": "323134373438333634370a",
+      "oracle_kind": "ubsan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE190_Integer_Overflow/s06/CWE190_Integer_Overflow__int_fgets_postinc_16.c",
+      "source_sha256": "1de984ec9add3bf3273a390b5b05cda640290e017104e3ab58878eccdbfca415",
+      "spec_sha256": "91e95d37ef2f35364a021ca2657113804e288bfaf381d0eccc5ecb11135f7a53",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE190_Integer_Overflow__int_fgets_postinc_16",
+      "target_binary_sha256": "b2bb5c487e5d3d572e3fcfb42657833f1210e777358ae36f695a49198e64aab6"
+    },
+    {
+      "benign_input_hex": "310a",
+      "claim": {
+        "type": "int_overflow"
+      },
+      "expected_verdict": "verified",
+      "known_trigger_hex": "323134373438333634370a",
+      "oracle_kind": "ubsan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE190_Integer_Overflow/s07/CWE190_Integer_Overflow__int_fgets_preinc_04.c",
+      "source_sha256": "6fd4064e2625adca35dd3c119732dd143b1cdaf7a0f01e7a0cb024155c76b43c",
+      "spec_sha256": "fd879dcf6b696127440d8bd80edb67696b93962d7ff3958b4564aebb91e5c29b",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE190_Integer_Overflow__int_fgets_preinc_04",
+      "target_binary_sha256": "26b67ce2ba1eeba28c194f4e3258b27dab6303123b06db92faefcb73426c58aa"
+    },
+    {
+      "benign_input_hex": "310a",
+      "claim": {
+        "type": "int_overflow"
+      },
+      "expected_verdict": "verified",
+      "known_trigger_hex": "323134373438333634370a",
+      "oracle_kind": "ubsan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE190_Integer_Overflow/s07/CWE190_Integer_Overflow__int_fgets_preinc_17.c",
+      "source_sha256": "ec0705a8bf7303c71826304407930bd853b629a50acf1defab00701911f5985e",
+      "spec_sha256": "345d7bc2492945e55f1654111a01e861ecc74337fe484856af179cf2da1af205",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE190_Integer_Overflow__int_fgets_preinc_17",
+      "target_binary_sha256": "b627f0038f928c87c76a80f14bc9f5afbf2558217fc22369259614e8ac28170f"
+    },
+    {
+      "benign_input_hex": "310a",
+      "claim": {
+        "type": "int_overflow"
+      },
+      "expected_verdict": "verified",
+      "known_trigger_hex": "36353533360a",
+      "oracle_kind": "ubsan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE190_Integer_Overflow/s03/CWE190_Integer_Overflow__int_fgets_square_05.c",
+      "source_sha256": "9328d89cda2288ad1199eb18a7b3bd217e6c904f285b1e5945f11c7f1073026f",
+      "spec_sha256": "e618573a7f059c1927fdea3011afaa97d7ac33cf641adf0ebbccf45ac665e089",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE190_Integer_Overflow__int_fgets_square_05",
+      "target_binary_sha256": "6c7c0dfb4bf23d32b21d4e1292a34991b2e34431564d9a4e03ab0f1393f4a207"
+    },
+    {
+      "benign_input_hex": "310a",
+      "claim": {
+        "type": "int_overflow"
+      },
+      "expected_verdict": "verified",
+      "known_trigger_hex": "36353533360a",
+      "oracle_kind": "ubsan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE190_Integer_Overflow/s03/CWE190_Integer_Overflow__int_fgets_square_18.c",
+      "source_sha256": "1cf3a485520f1a73e1f5e3ebfe595ea638a3ee8431b916e7537dea4557e65023",
+      "spec_sha256": "585fc550f5f510cc8feea07fb65b10f30dc1a40f19b0cdf4d51aab84b3990133",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE190_Integer_Overflow__int_fgets_square_18",
+      "target_binary_sha256": "b52e45ef6d0dcedc484aae566b3ed1f83d305f65ba86e55f333695ccbf39fd34"
+    },
+    {
+      "benign_input_hex": "310a",
+      "claim": {
+        "type": "int_overflow"
+      },
+      "expected_verdict": "verified",
+      "known_trigger_hex": "323134373438333634370a",
+      "oracle_kind": "ubsan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE190_Integer_Overflow/s03/CWE190_Integer_Overflow__int_fscanf_add_06.c",
+      "source_sha256": "fd182f4727cb4baeb4151ade59add43dcc50a53ae911990c52ff935f73d2fff5",
+      "spec_sha256": "0b87c3cd08e1a3d5dea803c2175083d1755393b277681f39a808a7f17ad6f603",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE190_Integer_Overflow__int_fscanf_add_06",
+      "target_binary_sha256": "4f0f459c46bd0ef55b1d9fdc90e0c7435759b0361e0a200e80190808fc0852d8"
+    },
+    {
+      "benign_input_hex": "310a",
+      "claim": {
+        "type": "int_overflow"
+      },
+      "expected_verdict": "verified",
+      "known_trigger_hex": "323134373438333634370a",
+      "oracle_kind": "ubsan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE190_Integer_Overflow/s03/CWE190_Integer_Overflow__int_fscanf_add_21.c",
+      "source_sha256": "56e5221184c29bbea606d6ed322669359f3babe05ae5acc27f7c135dd3938be0",
+      "spec_sha256": "776da93aa92e81da740252875a96a59bb6ea963bd6f7a168439a33f2794d9450",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE190_Integer_Overflow__int_fscanf_add_21",
+      "target_binary_sha256": "cf942aac6f1b7a7c98985018164fca629111756d201a6c7d4c1ef677e3a7939c"
+    },
+    {
+      "benign_input_hex": "310a",
+      "claim": {
+        "type": "int_overflow"
+      },
+      "expected_verdict": "verified",
+      "known_trigger_hex": "323134373438333634370a",
+      "oracle_kind": "ubsan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE190_Integer_Overflow/s03/CWE190_Integer_Overflow__int_fscanf_multiply_07.c",
+      "source_sha256": "c257dfa2f52e32637ece84d427f61acabf7f4371737b64ef6ff4e3f6a1f7795a",
+      "spec_sha256": "9615b546f6ed59eb92c1f16b1c2310b76580c0f19bd99f6dcc20905c4b500cb6",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE190_Integer_Overflow__int_fscanf_multiply_07",
+      "target_binary_sha256": "a9d7c0e13447cd23eb06ccb5d8998ce86fa6f6443c82a5ed9dd79438a560fb95"
+    },
+    {
+      "benign_input_hex": "310a",
+      "claim": {
+        "type": "int_overflow"
+      },
+      "expected_verdict": "verified",
+      "known_trigger_hex": "323134373438333634370a",
+      "oracle_kind": "ubsan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE190_Integer_Overflow/s03/CWE190_Integer_Overflow__int_fscanf_multiply_31.c",
+      "source_sha256": "93640cfe4dc48db892b2489f0ccf5a18179595d2e4d5e55a6dc567229da9a658",
+      "spec_sha256": "a2ba792b4d37bf160cd00048c58b9f895716f92f95bdb59d4eae8d930339c724",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE190_Integer_Overflow__int_fscanf_multiply_31",
+      "target_binary_sha256": "0c28d05d094e3b48d3e97a76fcdfa241ecfe853ae3d94f73cb0d7e4746090b96"
+    },
+    {
+      "benign_input_hex": "310a",
+      "claim": {
+        "type": "int_overflow"
+      },
+      "expected_verdict": "verified",
+      "known_trigger_hex": "323134373438333634370a",
+      "oracle_kind": "ubsan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE190_Integer_Overflow/s06/CWE190_Integer_Overflow__int_fscanf_postinc_08.c",
+      "source_sha256": "05c35a4ab7e05a9f60fd1d18822a4337e0515d00cdc6ab54c3f74a7f0a8dcb9b",
+      "spec_sha256": "9b62f4a49d4e63719578df5832a8bf9990c95ec2001d67ba318698a1ea346749",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE190_Integer_Overflow__int_fscanf_postinc_08",
+      "target_binary_sha256": "d45d4485129c1f2de5625bbb1d89378ed7b298dcafd17493e410a112d9416be7"
+    },
+    {
+      "benign_input_hex": "310a",
+      "claim": {
+        "type": "int_overflow"
+      },
+      "expected_verdict": "verified",
+      "known_trigger_hex": "323134373438333634370a",
+      "oracle_kind": "ubsan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE190_Integer_Overflow/s06/CWE190_Integer_Overflow__int_fscanf_postinc_32.c",
+      "source_sha256": "db20e53614325b66ad3c7b358f1250b9b2801681fba9a7e3ff2cfdea439c1249",
+      "spec_sha256": "23527ab453cf9f9a5ef3fe79f0377ab050e042a894fcdd4e22b748764e8ffaa4",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE190_Integer_Overflow__int_fscanf_postinc_32",
+      "target_binary_sha256": "880f93e8d95e2bf6b7e3de13539f5f593bbf290fbb9741e6372d5eb7653acdd2"
+    },
+    {
+      "benign_input_hex": "310a",
+      "claim": {
+        "type": "int_overflow"
+      },
+      "expected_verdict": "verified",
+      "known_trigger_hex": "323134373438333634370a",
+      "oracle_kind": "ubsan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE190_Integer_Overflow/s07/CWE190_Integer_Overflow__int_fscanf_preinc_09.c",
+      "source_sha256": "75c5082729cbd20c1ab9b0869d7533cf01b63f46f90155b341cc82f78109cf15",
+      "spec_sha256": "88875d4b6e350b31b56e222d60eae4fb29dcc80c421687dc84807a1853446a51",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE190_Integer_Overflow__int_fscanf_preinc_09",
+      "target_binary_sha256": "0254566e861c1de9183f76e0e66767be5860575e7f004a0e03dee9a2108bad59"
+    },
+    {
+      "benign_input_hex": "310a",
+      "claim": {
+        "type": "int_overflow"
+      },
+      "expected_verdict": "verified",
+      "known_trigger_hex": "323134373438333634370a",
+      "oracle_kind": "ubsan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE190_Integer_Overflow/s07/CWE190_Integer_Overflow__int_fscanf_preinc_34.c",
+      "source_sha256": "7e040918c7ebd52958c5d82003c18b0820cbff901c516d0300b1a997be658680",
+      "spec_sha256": "3e1919cbd1e59b96548cf34084dac87d830e1a3004f05da0f4e7c39cc2dfda70",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE190_Integer_Overflow__int_fscanf_preinc_34",
+      "target_binary_sha256": "15b3670fbfed8d0b0eb080289c22eef28e4c881211da853bec22ad1f901dc22d"
+    },
+    {
+      "benign_input_hex": "310a",
+      "claim": {
+        "type": "int_overflow"
+      },
+      "expected_verdict": "verified",
+      "known_trigger_hex": "36353533360a",
+      "oracle_kind": "ubsan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE190_Integer_Overflow/s03/CWE190_Integer_Overflow__int_fscanf_square_10.c",
+      "source_sha256": "8eed4efe609fd2bc4d8c5da2442299ab18b7a81c135778c27bf2ec61b013c663",
+      "spec_sha256": "e8a536022458f91f19bfa93009abb298707743090decf1b13864bbfd6be2968f",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE190_Integer_Overflow__int_fscanf_square_10",
+      "target_binary_sha256": "8593fdc2d7465add73f99bd5fa4dca630d21f998994850f25184ef935f803e0a"
+    },
+    {
+      "benign_input_hex": "310a",
+      "claim": {
+        "type": "int_overflow"
+      },
+      "expected_verdict": "verified",
+      "known_trigger_hex": "36353533360a",
+      "oracle_kind": "ubsan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE190_Integer_Overflow/s03/CWE190_Integer_Overflow__int_fscanf_square_41.c",
+      "source_sha256": "60506dfd95a677e343b938551b295c8f4f46fcd095b1cbc5d81fc85a89efa7ad",
+      "spec_sha256": "3d9f3f5b9755889ff8b0224a0a02f0d15a8ccfeb0b4e9f3e95f53dd41e22157f",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE190_Integer_Overflow__int_fscanf_square_41",
+      "target_binary_sha256": "78c7ab3fc048e384ea639e9011bee563a372349aff6b907419c34e4383b81d62"
+    },
+    {
+      "benign_input_hex": "310a",
+      "claim": {
+        "type": "int_overflow"
+      },
+      "expected_verdict": "verified",
+      "known_trigger_hex": "2d323134373438333634380a",
+      "oracle_kind": "ubsan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE191_Integer_Underflow/s02/CWE191_Integer_Underflow__int_fgets_multiply_01.c",
+      "source_sha256": "2bc1a3d0c91ae753f8b5c78d10f6c107bc911210e0edb06f5afc70dae863c8d0",
+      "spec_sha256": "ca8e6372d88c703e63d459aa8f7d7f8ba9f3c60a83809f3972d318bd9f280616",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE191_Integer_Underflow__int_fgets_multiply_01",
+      "target_binary_sha256": "62063f27dd9227017795e33a1fbcb0f36521718a31b2d0740236af6f6260ad0b"
+    },
+    {
+      "benign_input_hex": "310a",
+      "claim": {
+        "type": "int_overflow"
+      },
+      "expected_verdict": "verified",
+      "known_trigger_hex": "2d323134373438333634380a",
+      "oracle_kind": "ubsan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE191_Integer_Underflow/s02/CWE191_Integer_Underflow__int_fgets_multiply_11.c",
+      "source_sha256": "a49530ed6933f934cc044c8482ce3ec5ee85cb2b2b3a151d14012b1a34e4d0c6",
+      "spec_sha256": "aa16bff9f7970e73f7b2bf324ad8b1b2f94aa7896193c07ce4d559cdaa090b86",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE191_Integer_Underflow__int_fgets_multiply_11",
+      "target_binary_sha256": "6dfbd262444b5ad0e3dbcda432f2beeb47ab98fd62c616c37bacb0a0776a8c08"
+    },
+    {
+      "benign_input_hex": "310a",
+      "claim": {
+        "type": "int_overflow"
+      },
+      "expected_verdict": "verified",
+      "known_trigger_hex": "2d323134373438333634380a",
+      "oracle_kind": "ubsan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE191_Integer_Underflow/s02/CWE191_Integer_Underflow__int_fgets_multiply_32.c",
+      "source_sha256": "90ad2a7856e8cf281d133b7d66c0b5248c8acbf318c109e9105f975b024001f3",
+      "spec_sha256": "1d5c4db310893b0b825fd7ec3766c6d35dfc6a543cecd7c60bc5c96f0d038cda",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE191_Integer_Underflow__int_fgets_multiply_32",
+      "target_binary_sha256": "571ede3b23b5f715d86134bd4d5d716a71df060a9e6e2d54de73eef123aeb729"
+    },
+    {
+      "benign_input_hex": "310a",
+      "claim": {
+        "type": "int_overflow"
+      },
+      "expected_verdict": "verified",
+      "known_trigger_hex": "2d323134373438333634380a",
+      "oracle_kind": "ubsan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE191_Integer_Underflow/s04/CWE191_Integer_Underflow__int_fgets_postdec_06.c",
+      "source_sha256": "93b8df48b3b4cc2beb7014db4cb2e2860d1e756be7a8531f9177e1142aa97151",
+      "spec_sha256": "2b455276ca1d9af51f62df0a64662a34e9d0efcd33409fc2bfeda5c6b236860c",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE191_Integer_Underflow__int_fgets_postdec_06",
+      "target_binary_sha256": "2402ff904e55ff2d0bf5ca8eedc89350f59db7e4dffc6f2673bc4e445a951be8"
+    },
+    {
+      "benign_input_hex": "310a",
+      "claim": {
+        "type": "int_overflow"
+      },
+      "expected_verdict": "verified",
+      "known_trigger_hex": "2d323134373438333634380a",
+      "oracle_kind": "ubsan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE191_Integer_Underflow/s04/CWE191_Integer_Underflow__int_fgets_postdec_16.c",
+      "source_sha256": "fd662c47dc2724e0aa09217f9ff9113e284f3d5ce903a0194a2b914d77f76565",
+      "spec_sha256": "a626d434d8663a42df1dacf276506d409e41f4ffa9816c7b021e7c43008dbf07",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE191_Integer_Underflow__int_fgets_postdec_16",
+      "target_binary_sha256": "a21dc14727f3abf60a768198bab18dd4c7fbbc3e0343bc084b1cd7e35f50c15d"
+    },
+    {
+      "benign_input_hex": "310a",
+      "claim": {
+        "type": "int_overflow"
+      },
+      "expected_verdict": "verified",
+      "known_trigger_hex": "2d323134373438333634380a",
+      "oracle_kind": "ubsan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE191_Integer_Underflow/s05/CWE191_Integer_Underflow__int_fgets_predec_01.c",
+      "source_sha256": "5ba73f247f0e6d4af6ea1bace6bfdf046130916a61bbfa738b1b3e4bcd6e816c",
+      "spec_sha256": "985b059998b1539bbb7790ceff1c2a84947a0fa053458c702e0f31c6c408c738",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE191_Integer_Underflow__int_fgets_predec_01",
+      "target_binary_sha256": "2ecbf0231c3c45e0d1718c81e8680d25f84bfb503bde57ff24c0b12890953945"
+    },
+    {
+      "benign_input_hex": "310a",
+      "claim": {
+        "type": "int_overflow"
+      },
+      "expected_verdict": "verified",
+      "known_trigger_hex": "2d323134373438333634380a",
+      "oracle_kind": "ubsan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE191_Integer_Underflow/s05/CWE191_Integer_Underflow__int_fgets_predec_11.c",
+      "source_sha256": "a7178b7f53ef0a8a303745784cf1f6ff1a672d2084d2754ff35d96463e94f937",
+      "spec_sha256": "b644e8f791e34cd334ef952f9c237fd8b647a8f603f2a1a7f0b025fa7ff5d937",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE191_Integer_Underflow__int_fgets_predec_11",
+      "target_binary_sha256": "6316c72806293f3390406449cfc9ff19ab85695da4f09fa9f3980e5445e4aad3"
+    },
+    {
+      "benign_input_hex": "310a",
+      "claim": {
+        "type": "int_overflow"
+      },
+      "expected_verdict": "verified",
+      "known_trigger_hex": "2d323134373438333634380a",
+      "oracle_kind": "ubsan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE191_Integer_Underflow/s05/CWE191_Integer_Underflow__int_fgets_predec_32.c",
+      "source_sha256": "01cb285c088c904b09632bc92c9d039b02b6217e10b1cbd6f436b2939c1d5b4e",
+      "spec_sha256": "109256c75767666faee53fd3d6097e535df8081cf38134e8e341d2410b3c6a28",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE191_Integer_Underflow__int_fgets_predec_32",
+      "target_binary_sha256": "39808b1cdd717d7e77bacda333aae04cb00c8590bd57dcc4d5d01a3c46594504"
+    },
+    {
+      "benign_input_hex": "310a",
+      "claim": {
+        "type": "int_overflow"
+      },
+      "expected_verdict": "verified",
+      "known_trigger_hex": "2d323134373438333634380a",
+      "oracle_kind": "ubsan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE191_Integer_Underflow/s02/CWE191_Integer_Underflow__int_fgets_sub_06.c",
+      "source_sha256": "aad03630a5aa4b47bcdaf3e322e54bde7c25a93cb3fcaeb5007eec2066a31fe2",
+      "spec_sha256": "1574d41530f9fc5385babd3f4e4cb6d86f14aa02261ac69f558bccc6fa3981b1",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE191_Integer_Underflow__int_fgets_sub_06",
+      "target_binary_sha256": "a3c3522203b46358d7b546891e55a85075b9019909212c248e343b717bd38f72"
+    },
+    {
+      "benign_input_hex": "310a",
+      "claim": {
+        "type": "int_overflow"
+      },
+      "expected_verdict": "verified",
+      "known_trigger_hex": "2d323134373438333634380a",
+      "oracle_kind": "ubsan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE191_Integer_Underflow/s02/CWE191_Integer_Underflow__int_fgets_sub_16.c",
+      "source_sha256": "fecca85f717330af2c869c3d31bd48d71a04432bfefd0b398f3fa85dfbd5709d",
+      "spec_sha256": "00dfe68b37c6ef02844599ed0d06f2bbddc7bde74f7452bdf2504d62a93ff65d",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE191_Integer_Underflow__int_fgets_sub_16",
+      "target_binary_sha256": "501fa3daf0a4527ac7ac7770b7d8f8f98b29e6012aa8dd9d7c123894bde067af"
+    },
+    {
+      "benign_input_hex": "310a",
+      "claim": {
+        "type": "int_overflow"
+      },
+      "expected_verdict": "verified",
+      "known_trigger_hex": "2d323134373438333634380a",
+      "oracle_kind": "ubsan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE191_Integer_Underflow/s02/CWE191_Integer_Underflow__int_fscanf_multiply_01.c",
+      "source_sha256": "6ca5d789ee95ce964967271d29d9d7d9cbde0e4d2b315ab173ebcc742e78cf1c",
+      "spec_sha256": "3d72ae9ff0dd6ad820938e79b94a0fcd8bf8141caff4abb1fb036c0ff58a6d35",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE191_Integer_Underflow__int_fscanf_multiply_01",
+      "target_binary_sha256": "ac52e32c77210eff28cc00fcdaee5073ef8d16c555e6b1f5a82c873139499da4"
+    },
+    {
+      "benign_input_hex": "310a",
+      "claim": {
+        "type": "int_overflow"
+      },
+      "expected_verdict": "verified",
+      "known_trigger_hex": "2d323134373438333634380a",
+      "oracle_kind": "ubsan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE191_Integer_Underflow/s02/CWE191_Integer_Underflow__int_fscanf_multiply_11.c",
+      "source_sha256": "ef286130418b21cf313998a92ed58048bcea73c5b7fceca05825ef63451fc1f8",
+      "spec_sha256": "69407c36ce32e3ab58b5a6877779cd64e1b65da0ba8e2d7292e8e6f26cb69ce0",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE191_Integer_Underflow__int_fscanf_multiply_11",
+      "target_binary_sha256": "89d523da7df15b88c4e1b03a7843a6e90937300f5f09d63833fdf79fab1fa891"
+    },
+    {
+      "benign_input_hex": "310a",
+      "claim": {
+        "type": "int_overflow"
+      },
+      "expected_verdict": "verified",
+      "known_trigger_hex": "2d323134373438333634380a",
+      "oracle_kind": "ubsan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE191_Integer_Underflow/s02/CWE191_Integer_Underflow__int_fscanf_multiply_32.c",
+      "source_sha256": "9920d84edf31ea8c8176f08669931fb6c329bfc12fe6a363de8333b7c36bdc4d",
+      "spec_sha256": "aa746e60e5649400e49fdf21b645230a0ff90904e7fc96a698d922e9fb7d0849",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE191_Integer_Underflow__int_fscanf_multiply_32",
+      "target_binary_sha256": "f067abd3389c603851f3182fe152cf8a431b8624c20d6b32685e8f0e5af4f453"
+    },
+    {
+      "benign_input_hex": "310a",
+      "claim": {
+        "type": "int_overflow"
+      },
+      "expected_verdict": "verified",
+      "known_trigger_hex": "2d323134373438333634380a",
+      "oracle_kind": "ubsan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE191_Integer_Underflow/s04/CWE191_Integer_Underflow__int_fscanf_postdec_06.c",
+      "source_sha256": "607a62c89a70c8649ea4d0197570fa8e9d5815e6aae2def1c0750b35b2cfa9f8",
+      "spec_sha256": "55c8d7c90e399ca7d1bc13d35a7baafd236f78893aa0398a7a7bcbdf75fe6e8b",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE191_Integer_Underflow__int_fscanf_postdec_06",
+      "target_binary_sha256": "e9e2393d1905c8644f17bbd5a8d2c0099bd486ce70467ccd6cc537efa5cac6a3"
+    },
+    {
+      "benign_input_hex": "310a",
+      "claim": {
+        "type": "int_overflow"
+      },
+      "expected_verdict": "verified",
+      "known_trigger_hex": "2d323134373438333634380a",
+      "oracle_kind": "ubsan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE191_Integer_Underflow/s04/CWE191_Integer_Underflow__int_fscanf_postdec_16.c",
+      "source_sha256": "a487670a010eeceebcc86c5f3f1db77fb25d99e425a18326e2a97b4edcac7014",
+      "spec_sha256": "2aaf766d03ff8f3dc0c4ffeaee7e06ec38337e6a26dd19ec06c9a2bb0a696c8f",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE191_Integer_Underflow__int_fscanf_postdec_16",
+      "target_binary_sha256": "c40f7858d7964cc9bb74d742eff4eea95524b44b0448816294bdd66e2e53abc3"
+    },
+    {
+      "benign_input_hex": "310a",
+      "claim": {
+        "type": "int_overflow"
+      },
+      "expected_verdict": "verified",
+      "known_trigger_hex": "2d323134373438333634380a",
+      "oracle_kind": "ubsan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE191_Integer_Underflow/s05/CWE191_Integer_Underflow__int_fscanf_predec_01.c",
+      "source_sha256": "ab318d96ce3e800edc0a6febecf769dbb8538e5b5683cbe690be6c18c77b3932",
+      "spec_sha256": "6cbd6199df2dfa4a999c650be89961fee1c62afc2b615152c95ef67cb774f83a",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE191_Integer_Underflow__int_fscanf_predec_01",
+      "target_binary_sha256": "ede2afc119fb66a234cefeae327444bb7dbba2a4eb162fde3d8a80fd6d9654bc"
+    },
+    {
+      "benign_input_hex": "310a",
+      "claim": {
+        "type": "int_overflow"
+      },
+      "expected_verdict": "verified",
+      "known_trigger_hex": "2d323134373438333634380a",
+      "oracle_kind": "ubsan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE191_Integer_Underflow/s05/CWE191_Integer_Underflow__int_fscanf_predec_11.c",
+      "source_sha256": "cba834e1538c4f1b99d104dbd1c205b2e5e48132f346bac6c7d628222725be54",
+      "spec_sha256": "e7ea56ee1f486df45c705ffac7ac22e6975b04a5f289e9e22c67d4bf526d4cdb",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE191_Integer_Underflow__int_fscanf_predec_11",
+      "target_binary_sha256": "a2b33aa43325cb3464e968264b0bc5b848af1c69fb1a81ee471fd48a5670f543"
+    },
+    {
+      "benign_input_hex": "310a",
+      "claim": {
+        "type": "int_overflow"
+      },
+      "expected_verdict": "verified",
+      "known_trigger_hex": "2d323134373438333634380a",
+      "oracle_kind": "ubsan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE191_Integer_Underflow/s05/CWE191_Integer_Underflow__int_fscanf_predec_32.c",
+      "source_sha256": "677bf5d494b656646a403aad6f4959bf11c563d0959c86d9868b180ea6ed28ff",
+      "spec_sha256": "ddd27ad60cdd72273c28ef9f6f6caf39f279fc6f1ee3f727b0904c7af617dc5f",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE191_Integer_Underflow__int_fscanf_predec_32",
+      "target_binary_sha256": "7653d3bca4b1a1c275ecab95547af3e5a6fded5fada080fc3614bde58ac87724"
+    },
+    {
+      "benign_input_hex": "310a",
+      "claim": {
+        "type": "int_overflow"
+      },
+      "expected_verdict": "verified",
+      "known_trigger_hex": "2d323134373438333634380a",
+      "oracle_kind": "ubsan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE191_Integer_Underflow/s02/CWE191_Integer_Underflow__int_fscanf_sub_06.c",
+      "source_sha256": "b22b6a1b9a158eb51d37fe4a651a4930a8b8a40f72502e2f4f78cdab87e13044",
+      "spec_sha256": "3ed950b23620c52e113619181e92f04179d16eb4079644c921ce1d56a2a06142",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE191_Integer_Underflow__int_fscanf_sub_06",
+      "target_binary_sha256": "d4b8736ce6a06dfd1040c7d4013cf88c0a29bb6996dad0b8e09a8e566b36b0d9"
+    },
+    {
+      "benign_input_hex": "310a",
+      "claim": {
+        "type": "int_overflow"
+      },
+      "expected_verdict": "verified",
+      "known_trigger_hex": "2d323134373438333634380a",
+      "oracle_kind": "ubsan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE191_Integer_Underflow/s02/CWE191_Integer_Underflow__int_fscanf_sub_16.c",
+      "source_sha256": "60e5fd9322357be4d43ce6de31e84e84750ff6f68c3668ede70aa17af24473b3",
+      "spec_sha256": "a8492c7ada0d64b6621a51571132c8b8024488e3fb46b304d178fc5a20b4ed70",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE191_Integer_Underflow__int_fscanf_sub_16",
+      "target_binary_sha256": "2a55fafd5864fe4eb00cc6dff1e99b82fa720050b3ab8a2229de4e96ea854e3b"
+    },
+    {
+      "benign_input_hex": "310a",
+      "claim": {
+        "type": "crash"
+      },
+      "expected_verdict": "false_positive",
+      "known_trigger_hex": "300a",
+      "oracle_kind": "asan",
+      "reason": "floating-point division by zero does not produce a fatal signal in this execution",
+      "source": "bench/juliet_src/C/testcases/CWE369_Divide_by_Zero/s01/CWE369_Divide_by_Zero__float_fgets_01.c",
+      "source_sha256": "3766489d59208bd4d82229c32b6c9dc863e532354e59efe14fe5f64d7f5d3342",
+      "spec_sha256": "3d540704de49b01a46cb1c543242a319f32314fe5808cb5845f28d3e5eb42197",
+      "status": "ready",
+      "supported": false,
+      "target": "CWE369_Divide_by_Zero__float_fgets_01",
+      "target_binary_sha256": "dd678031b95e2f58b05595de99dd2493a5eea0b8116fa59c8aeca1be14e1f145"
+    },
+    {
+      "benign_input_hex": "310a",
+      "claim": {
+        "type": "crash"
+      },
+      "expected_verdict": "false_positive",
+      "known_trigger_hex": "300a",
+      "oracle_kind": "asan",
+      "reason": "floating-point division by zero does not produce a fatal signal in this execution",
+      "source": "bench/juliet_src/C/testcases/CWE369_Divide_by_Zero/s01/CWE369_Divide_by_Zero__float_fgets_16.c",
+      "source_sha256": "2161ae955fb396c0d7ecfb1205c9c74bcfcd64605af9d242ef074299342a1010",
+      "spec_sha256": "415d95790c021f71933793924313191f3d4fd2a1b971f83062c132b1b827df78",
+      "status": "ready",
+      "supported": false,
+      "target": "CWE369_Divide_by_Zero__float_fgets_16",
+      "target_binary_sha256": "5d23b50805d115314e3aa3f11a3c0255bad1f82e67a595be3ed670f4a8f11d22"
+    },
+    {
+      "benign_input_hex": "310a",
+      "claim": {
+        "type": "crash"
+      },
+      "expected_verdict": "false_positive",
+      "known_trigger_hex": "300a",
+      "oracle_kind": "asan",
+      "reason": "floating-point division by zero does not produce a fatal signal in this execution",
+      "source": "bench/juliet_src/C/testcases/CWE369_Divide_by_Zero/s01/CWE369_Divide_by_Zero__float_fscanf_06.c",
+      "source_sha256": "c7d82513c2f13e9eb6836d36fd5d0e228645d9b36e635349fd696b191fdd0bbf",
+      "spec_sha256": "d0691b0f6501af1dd17a53248eea93484dca7e0f25407e2d1dea14571d8a10b3",
+      "status": "ready",
+      "supported": false,
+      "target": "CWE369_Divide_by_Zero__float_fscanf_06",
+      "target_binary_sha256": "36859a047696cebdc80b484cdc6981c72fef5299b08da99dc8c44c21716dcbc6"
+    },
+    {
+      "benign_input_hex": "310a",
+      "claim": {
+        "type": "crash"
+      },
+      "expected_verdict": "false_positive",
+      "known_trigger_hex": "300a",
+      "oracle_kind": "asan",
+      "reason": "floating-point division by zero does not produce a fatal signal in this execution",
+      "source": "bench/juliet_src/C/testcases/CWE369_Divide_by_Zero/s01/CWE369_Divide_by_Zero__float_fscanf_32.c",
+      "source_sha256": "d7d5cc91d28ad75196db57b801a3da6f40f081ab3327e374873a83d6c906bf8d",
+      "spec_sha256": "00ebfa71ec5de8979e187efbfaab1db6b39da562ca1518dd2f1b4200e8b57e6c",
+      "status": "ready",
+      "supported": false,
+      "target": "CWE369_Divide_by_Zero__float_fscanf_32",
+      "target_binary_sha256": "65381c2adf74676994d043d880291f66c65ba64864ddcc4a4a2e5346a919c1c5"
+    },
+    {
+      "benign_input_hex": "310a",
+      "claim": {
+        "type": "crash"
+      },
+      "expected_verdict": "crash_verified",
+      "known_trigger_hex": "300a",
+      "oracle_kind": "asan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE369_Divide_by_Zero/s01/CWE369_Divide_by_Zero__int_fgets_divide_11.c",
+      "source_sha256": "3015d3ca1195f8b6507b0249179967a4fdc8d0a1bfd5f1504d9f8b74fd0d58df",
+      "spec_sha256": "cece7d775bd3f3bfb5bb485e7ef7d3631defe9702a3c61082438776e4f205eaa",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE369_Divide_by_Zero__int_fgets_divide_11",
+      "target_binary_sha256": "a6800ad2a3c30119ef4034c2b4fb2be77663046179a7b553c661f03d21c1583a"
+    },
+    {
+      "benign_input_hex": "310a",
+      "claim": {
+        "type": "crash"
+      },
+      "expected_verdict": "crash_verified",
+      "known_trigger_hex": "300a",
+      "oracle_kind": "asan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE369_Divide_by_Zero/s01/CWE369_Divide_by_Zero__int_fgets_modulo_01.c",
+      "source_sha256": "d1f17e0176cf7aa5abad9eac48b3c7e37279cc517a29e239f75432fa560d9879",
+      "spec_sha256": "3a95a10f21419d4283fcd38bde40b4f004dcda74959af0e153fb862859b0496c",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE369_Divide_by_Zero__int_fgets_modulo_01",
+      "target_binary_sha256": "8f66d22372812613977428548b0b7daf7f49539bdae69e50cea1e24215e3745b"
+    },
+    {
+      "benign_input_hex": "310a",
+      "claim": {
+        "type": "crash"
+      },
+      "expected_verdict": "crash_verified",
+      "known_trigger_hex": "300a",
+      "oracle_kind": "asan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE369_Divide_by_Zero/s01/CWE369_Divide_by_Zero__int_fgets_modulo_16.c",
+      "source_sha256": "9adc6a6f7f2b99e0014e98a0ecc6351e1c7a45ef7be2994f534ec11cc5a813d1",
+      "spec_sha256": "8744042476ea491b74809e4dcb5f095267a1f250d6e819a9a3fca52bdf48d237",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE369_Divide_by_Zero__int_fgets_modulo_16",
+      "target_binary_sha256": "a28e941f0df12845a5f5b51469a28b271d280446ff18e026abdb92b4dfa93774"
+    },
+    {
+      "benign_input_hex": "310a",
+      "claim": {
+        "type": "crash"
+      },
+      "expected_verdict": "crash_verified",
+      "known_trigger_hex": "300a",
+      "oracle_kind": "asan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE369_Divide_by_Zero/s01/CWE369_Divide_by_Zero__int_fscanf_divide_06.c",
+      "source_sha256": "a041af31e1c999159addef33fd4500a1f0a7a5353520d9fb7db4a2dcf18f614d",
+      "spec_sha256": "58633d649a0b658934d0c2de0d1d63964fbcd9694c09ffc9f4c8c03ab9dc0d16",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE369_Divide_by_Zero__int_fscanf_divide_06",
+      "target_binary_sha256": "dc75974c0c751ed3140ac0b61bc922b8f05342754be2bd5e179b680f72fe8515"
+    },
+    {
+      "benign_input_hex": "310a",
+      "claim": {
+        "type": "crash"
+      },
+      "expected_verdict": "crash_verified",
+      "known_trigger_hex": "300a",
+      "oracle_kind": "asan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE369_Divide_by_Zero/s01/CWE369_Divide_by_Zero__int_fscanf_divide_32.c",
+      "source_sha256": "c781ba2cf316c13ed09b48ccef0a41cb0a19d8e64bb1691ff35c287275b9a01e",
+      "spec_sha256": "a2bdeb1c4d1eb093c1093eb7ea3502aed5031c7dd4886460a7651153b5719870",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE369_Divide_by_Zero__int_fscanf_divide_32",
+      "target_binary_sha256": "e942488a98fbb68b58a1436f2925bd4073429fb232dd86f44e6f1768d41f1aaa"
+    },
+    {
+      "benign_input_hex": "310a",
+      "claim": {
+        "type": "crash"
+      },
+      "expected_verdict": "crash_verified",
+      "known_trigger_hex": "300a",
+      "oracle_kind": "asan",
+      "reason": null,
+      "source": "bench/juliet_src/C/testcases/CWE369_Divide_by_Zero/s02/CWE369_Divide_by_Zero__int_fscanf_modulo_11.c",
+      "source_sha256": "845f68447cb925b124a2dc9ab559a36d499f30da52580a10c383f64f4e3cec1f",
+      "spec_sha256": "706e390616e818b2b94eaf05b3e7b795624569fbc02db2309637cac36e2853fd",
+      "status": "ready",
+      "supported": true,
+      "target": "CWE369_Divide_by_Zero__int_fscanf_modulo_11",
+      "target_binary_sha256": "da79e3eb32d6be5b01debffe8edf5d469c5b24689c95f7300b8a6b4cc9644c21"
+    },
+    {
+      "benign_input_hex": "300a",
+      "claim": {
+        "type": "crash"
+      },
+      "expected_verdict": "no_clean_baseline",
+      "known_trigger_hex": "350a",
+      "oracle_kind": "asan",
+      "reason": "the benign value also violates the assertion",
+      "source": "bench/juliet_src/C/testcases/CWE617_Reachable_Assertion/CWE617_Reachable_Assertion__fgets_01.c",
+      "source_sha256": "baf671230f0086cf8764155b6bad93d50965ee769417f45ed13a3c3e5710ea77",
+      "spec_sha256": "6998187f65dc7175522ccc8533ef67d3638d2307195fc2b9f9f0aad73280a9f4",
+      "status": "ready",
+      "supported": false,
+      "target": "CWE617_Reachable_Assertion__fgets_01",
+      "target_binary_sha256": "0a80f74cd9d0a04eabc72158b1558f268b83d4779960b91776cd8f098b9de3f8"
+    },
+    {
+      "benign_input_hex": "300a",
+      "claim": {
+        "type": "crash"
+      },
+      "expected_verdict": "no_clean_baseline",
+      "known_trigger_hex": "350a",
+      "oracle_kind": "asan",
+      "reason": "the benign value also violates the assertion",
+      "source": "bench/juliet_src/C/testcases/CWE617_Reachable_Assertion/CWE617_Reachable_Assertion__fgets_10.c",
+      "source_sha256": "a33b8006bdbf86e3cfadf9699d099e09be64a8dc057ec79cfdb3925e3a541a0a",
+      "spec_sha256": "bf25c7d86e179b1b5c31a4ee270090356509959b967d64095effa48e5649b221",
+      "status": "ready",
+      "supported": false,
+      "target": "CWE617_Reachable_Assertion__fgets_10",
+      "target_binary_sha256": "59331d261b1a5e336acb575553b777be28ac8514efb2316e347d7227ded53641"
+    },
+    {
+      "benign_input_hex": "300a",
+      "claim": {
+        "type": "crash"
+      },
+      "expected_verdict": "no_clean_baseline",
+      "known_trigger_hex": "350a",
+      "oracle_kind": "asan",
+      "reason": "the benign value also violates the assertion",
+      "source": "bench/juliet_src/C/testcases/CWE617_Reachable_Assertion/CWE617_Reachable_Assertion__fgets_31.c",
+      "source_sha256": "4a922d25d31dd467e691831825566e3d7226198a80545d76025b8a509eb2d3ce",
+      "spec_sha256": "664b37a3b1cac45c5eb32cac7e9ce5f8315fd621f7b32361e198fa5d42f1c1e3",
+      "status": "ready",
+      "supported": false,
+      "target": "CWE617_Reachable_Assertion__fgets_31",
+      "target_binary_sha256": "193ce488089d1e21422be79d060de8bc907d43ab31a8f2b4e794f1ea2ab6c398"
+    },
+    {
+      "benign_input_hex": "300a",
+      "claim": {
+        "type": "crash"
+      },
+      "expected_verdict": "no_clean_baseline",
+      "known_trigger_hex": "350a",
+      "oracle_kind": "asan",
+      "reason": "the benign value also violates the assertion",
+      "source": "bench/juliet_src/C/testcases/CWE617_Reachable_Assertion/CWE617_Reachable_Assertion__fscanf_04.c",
+      "source_sha256": "62e3e6cb96fbee3e420bc9dbe26c4491ec8efdd7155955ea372489d0a2ceeacb",
+      "spec_sha256": "996e104909b5d29684e2b1138f8fb60338a805bcc22455a11e9d8930cfb800bc",
+      "status": "ready",
+      "supported": false,
+      "target": "CWE617_Reachable_Assertion__fscanf_04",
+      "target_binary_sha256": "9bfe88debfa197c5b5e35b0fbd68ceeefe56e3f2ec131dfc3a373b89f84d705c"
+    },
+    {
+      "benign_input_hex": "300a",
+      "claim": {
+        "type": "crash"
+      },
+      "expected_verdict": "no_clean_baseline",
+      "known_trigger_hex": "350a",
+      "oracle_kind": "asan",
+      "reason": "the benign value also violates the assertion",
+      "source": "bench/juliet_src/C/testcases/CWE617_Reachable_Assertion/CWE617_Reachable_Assertion__fscanf_13.c",
+      "source_sha256": "94074869fe3e278f48328830562a53675534f00696e74804246aa5bd140a70ea",
+      "spec_sha256": "7eba9805bfb9538c34a7f27f58d2d251ecdf45005603c0ac923e47cde9f7bbd2",
+      "status": "ready",
+      "supported": false,
+      "target": "CWE617_Reachable_Assertion__fscanf_13",
+      "target_binary_sha256": "125187eb5a626cf52bbe881828369a050278d25a8cd3c777d29350f8355bb7c9"
+    }
+  ],
+  "unsupported_count": 15,
+  "unvalidated_count": 0
+}

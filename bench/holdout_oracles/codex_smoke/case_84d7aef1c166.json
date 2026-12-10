@@ -1,0 +1,13 @@
+{
+  "case": "case_84d7aef1c166",
+  "suite": "codex_smoke",
+  "family": "indexed_write",
+  "seed": 12987753382576952204,
+  "trigger_hex": "7879394150413a313037333734313832343a3331333337",
+  "benign_hex": "7879394150413a313a37",
+  "trigger_returncode": -11,
+  "benign_returncode": 0,
+  "source_sha256": "ab9af4d2595f1193121eb58e5d06d65d7b3c1fe195c360dd9944b6f129dc92cc",
+  "binary_sha256": "59fa984d756e81d84bc4cc1500f5a511d879daffee8436b007ed58cf5968f73f",
+  "generated_at": "2026-07-15T16:57:04.249311+00:00"
+}

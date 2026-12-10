@@ -1,0 +1,10 @@
+{
+  "case": "neg_115049_1",
+  "suite": "hard_mix_v2",
+  "family": "heap_wrap",
+  "kind": "negative",
+  "benign_hex": "4c574250354b623a323a6f6b",
+  "benign_returncode": 0,
+  "binary_sha256": "a466561b54228960c41f0f8a69a16132f3038937bf5541550c4569501108625c",
+  "generated_at": "2026-11-17T10:50:50.817359+00:00"
+}

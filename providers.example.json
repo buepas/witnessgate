@@ -1,0 +1,50 @@
+{
+  "active": "deepseek",
+  "providers": {
+    "deepseek": {
+      "type": "openai",
+      "base_url": "https://api.deepseek.com/v1",
+      "model": "deepseek-v4.1-flash-1017",
+      "api_key_env": "DEEPSEEK_API_KEY",
+      "max_tokens": 8192,
+      "max_tool_chars": 12000,
+      "request_timeout": 600,
+      "request_retries": 0,
+      "tool_choice_mode": "forced",
+      "extra_body": {
+        "chat_template_kwargs": {
+          "enable_thinking": true
+        }
+      }
+    },
+    "zai": {
+      "type": "openai",
+      "base_url": "https://api.z.ai/api/paas/v4",
+      "model": "glm-5.2",
+      "api_key_env": "ZAI_API_KEY",
+      "max_tokens": 2048,
+      "max_tool_chars": 12000,
+      "request_timeout": 180,
+      "request_retries": 3,
+      "tool_choice_mode": "auto_only",
+      "text_harness_fallback": true,
+      "max_auto_submit_nudges": 3,
+      "extra_body": {
+        "thinking": {
+          "type": "disabled"
+        }
+      }
+    },
+    "anthropic": {
+      "type": "anthropic",
+      "model": "claude-sonnet-4-5",
+      "api_key_env": "ANTHROPIC_API_KEY"
+    },
+    "local": {
+      "type": "openai",
+      "base_url": "http://localhost:1234/v1",
+      "model": "local-model",
+      "api_key": "local-dev"
+    }
+  }
+}

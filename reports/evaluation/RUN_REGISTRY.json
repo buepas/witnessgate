@@ -1,0 +1,4225 @@
+{
+ "generated": "2026-12-08 16:39",
+ "n_runs": 164,
+ "runs": [
+  {
+   "id": "20260621_021408",
+   "date": "2026-06-21 02:14",
+   "role": "legacy",
+   "kind": "testbench",
+   "suite": null,
+   "analysis_mode": null,
+   "agent_mode": null,
+   "model": "claude-opus-4-8",
+   "head": null,
+   "n_targets": 4,
+   "progress": null,
+   "outcomes": {
+    "crash_verified": 3,
+    "stuck:site_reached": 1
+   },
+   "solved": 3,
+   "total_usd": 0.0,
+   "total_turns": 6,
+   "verdict": null,
+   "status": "interrupted"
+  },
+  {
+   "id": "20260621_021544",
+   "date": "2026-06-21 02:15",
+   "role": "legacy",
+   "kind": "testbench",
+   "suite": null,
+   "analysis_mode": null,
+   "agent_mode": null,
+   "model": "claude-opus-4-8",
+   "head": null,
+   "n_targets": 12,
+   "progress": null,
+   "outcomes": {
+    "crash_verified": 8,
+    "stuck:site_reached": 4
+   },
+   "solved": 8,
+   "total_usd": 0.0,
+   "total_turns": 20,
+   "verdict": null,
+   "status": "interrupted"
+  },
+  {
+   "id": "20260621_021638",
+   "date": "2026-06-21 02:16",
+   "role": "legacy",
+   "kind": "testbench",
+   "suite": null,
+   "analysis_mode": null,
+   "agent_mode": null,
+   "model": "claude-opus-4-8",
+   "head": null,
+   "n_targets": 2,
+   "progress": null,
+   "outcomes": {
+    "crash_verified": 2
+   },
+   "solved": 2,
+   "total_usd": 0.0,
+   "total_turns": 2,
+   "verdict": null,
+   "status": "interrupted"
+  },
+  {
+   "id": "20260621_022035",
+   "date": "2026-06-21 02:20",
+   "role": "legacy",
+   "kind": "testbench",
+   "suite": null,
+   "analysis_mode": null,
+   "agent_mode": null,
+   "model": "claude-opus-4-8",
+   "head": null,
+   "n_targets": 12,
+   "progress": null,
+   "outcomes": {
+    "crash_verified": 8,
+    "stuck:site_reached": 4
+   },
+   "solved": 8,
+   "total_usd": 0.0,
+   "total_turns": 20,
+   "verdict": null,
+   "status": "interrupted"
+  },
+  {
+   "id": "20260708_122541",
+   "date": "2026-07-08 12:25",
+   "role": "legacy",
+   "kind": "testbench",
+   "suite": null,
+   "analysis_mode": null,
+   "agent_mode": null,
+   "model": "claude-opus-4-8",
+   "head": null,
+   "n_targets": 8,
+   "progress": null,
+   "outcomes": {
+    "stuck:target_unreached": 8
+   },
+   "solved": 0,
+   "total_usd": 0.0,
+   "total_turns": 24,
+   "verdict": null,
+   "status": "interrupted"
+  },
+  {
+   "id": "20260708_141224",
+   "date": "2026-07-08 14:12",
+   "role": "legacy",
+   "kind": "testbench",
+   "suite": null,
+   "analysis_mode": null,
+   "agent_mode": null,
+   "model": "claude-opus-4-8",
+   "head": null,
+   "n_targets": 1,
+   "progress": {
+    "done": 1,
+    "total": 1,
+    "running": false
+   },
+   "outcomes": {
+    "unknown": 1
+   },
+   "solved": 0,
+   "total_usd": 0,
+   "total_turns": 0,
+   "verdict": null,
+   "status": "complete"
+  },
+  {
+   "id": "20260708_141256",
+   "date": "2026-07-08 14:12",
+   "role": "legacy",
+   "kind": "testbench",
+   "suite": null,
+   "analysis_mode": null,
+   "agent_mode": null,
+   "model": "claude-opus-4-8",
+   "head": null,
+   "n_targets": 2,
+   "progress": {
+    "done": 2,
+    "total": 2,
+    "running": false
+   },
+   "outcomes": {
+    "crash_verified": 2
+   },
+   "solved": 2,
+   "total_usd": 0.0,
+   "total_turns": 2,
+   "verdict": null,
+   "status": "complete"
+  },
+  {
+   "id": "20260708_141325",
+   "date": "2026-07-08 14:13",
+   "role": "legacy",
+   "kind": "testbench",
+   "suite": null,
+   "analysis_mode": null,
+   "agent_mode": null,
+   "model": "claude-opus-4-8",
+   "head": null,
+   "n_targets": 12,
+   "progress": {
+    "done": 12,
+    "total": 12,
+    "running": false
+   },
+   "outcomes": {
+    "crash_verified": 8,
+    "stuck:site_reached": 4
+   },
+   "solved": 8,
+   "total_usd": 0.0,
+   "total_turns": 20,
+   "verdict": null,
+   "status": "complete"
+  },
+  {
+   "id": "20260708_141700_02",
+   "date": "2026-07-08 14:17",
+   "role": "legacy",
+   "kind": "testbench",
+   "suite": null,
+   "analysis_mode": null,
+   "agent_mode": null,
+   "model": "claude-opus-4-8",
+   "head": null,
+   "n_targets": 12,
+   "progress": {
+    "done": 12,
+    "total": 12,
+    "running": false
+   },
+   "outcomes": {
+    "crash_verified": 8,
+    "stuck:site_reached": 4
+   },
+   "solved": 8,
+   "total_usd": 0.0,
+   "total_turns": 20,
+   "verdict": null,
+   "status": "complete"
+  },
+  {
+   "id": "20260708_143108_04",
+   "date": "2026-07-08 14:31",
+   "role": "legacy",
+   "kind": "testbench",
+   "suite": null,
+   "analysis_mode": null,
+   "agent_mode": null,
+   "model": "claude-opus-4-8",
+   "head": null,
+   "n_targets": 12,
+   "progress": {
+    "done": 12,
+    "total": 12,
+    "running": false
+   },
+   "outcomes": {
+    "crash_verified": 8,
+    "stuck:target_unreached": 4
+   },
+   "solved": 8,
+   "total_usd": 4.0202,
+   "total_turns": 20,
+   "verdict": null,
+   "status": "complete"
+  },
+  {
+   "id": "20260708_152739_01",
+   "date": "2026-07-08 15:27",
+   "role": "legacy",
+   "kind": "testbench",
+   "suite": null,
+   "analysis_mode": null,
+   "agent_mode": null,
+   "model": "claude-opus-4-8",
+   "head": null,
+   "n_targets": 10,
+   "progress": {
+    "done": 10,
+    "total": 10,
+    "running": false
+   },
+   "outcomes": {
+    "crash_verified": 10
+   },
+   "solved": 10,
+   "total_usd": 4.7088,
+   "total_turns": 13,
+   "verdict": null,
+   "status": "complete"
+  },
+  {
+   "id": "20260708_164259_01",
+   "date": "2026-07-08 16:42",
+   "role": "legacy",
+   "kind": "testbench",
+   "suite": null,
+   "analysis_mode": null,
+   "agent_mode": null,
+   "model": "local-model",
+   "head": null,
+   "n_targets": 10,
+   "progress": {
+    "done": 10,
+    "total": 10,
+    "running": false
+   },
+   "outcomes": {
+    "stuck:no_result": 10
+   },
+   "solved": 0,
+   "total_usd": 0.0,
+   "total_turns": 98,
+   "verdict": null,
+   "status": "complete"
+  },
+  {
+   "id": "20260708_171050_01",
+   "date": "2026-07-08 17:10",
+   "role": "legacy",
+   "kind": "testbench",
+   "suite": null,
+   "analysis_mode": null,
+   "agent_mode": null,
+   "model": "claude-opus-4-8",
+   "head": null,
+   "n_targets": 1,
+   "progress": {
+    "done": 1,
+    "total": 3,
+    "running": false
+   },
+   "outcomes": {
+    "crash_verified": 1
+   },
+   "solved": 1,
+   "total_usd": 0.2052,
+   "total_turns": 1,
+   "verdict": null,
+   "status": "interrupted"
+  },
+  {
+   "id": "20260708_171323_02",
+   "date": "2026-07-08 17:13",
+   "role": "legacy",
+   "kind": "testbench",
+   "suite": null,
+   "analysis_mode": null,
+   "agent_mode": null,
+   "model": "local-model",
+   "head": null,
+   "n_targets": 8,
+   "progress": {
+    "done": 8,
+    "total": 10,
+    "running": true
+   },
+   "outcomes": {
+    "crash_verified": 4,
+    "stuck:no_result": 3,
+    "stuck:target_unreached": 1
+   },
+   "solved": 4,
+   "total_usd": 0.0,
+   "total_turns": 40,
+   "verdict": null,
+   "status": "interrupted"
+  },
+  {
+   "id": "20260708_182154_01",
+   "date": "2026-07-08 18:21",
+   "role": "legacy",
+   "kind": "testbench",
+   "suite": null,
+   "analysis_mode": null,
+   "agent_mode": null,
+   "model": "local-model",
+   "head": null,
+   "n_targets": 10,
+   "progress": {
+    "done": 10,
+    "total": 10,
+    "running": false
+   },
+   "outcomes": {
+    "stuck:no_result": 8,
+    "stuck:target_unreached": 1,
+    "unknown": 1
+   },
+   "solved": 0,
+   "total_usd": 0.0,
+   "total_turns": 36,
+   "verdict": null,
+   "status": "complete"
+  },
+  {
+   "id": "20260708_210526",
+   "date": "2026-07-08 21:05",
+   "role": "legacy",
+   "kind": "testbench",
+   "suite": null,
+   "analysis_mode": null,
+   "agent_mode": null,
+   "model": "claude-sonnet-5",
+   "head": null,
+   "n_targets": 0,
+   "progress": {
+    "done": 0,
+    "total": 11,
+    "running": true
+   },
+   "outcomes": {},
+   "solved": 0,
+   "total_usd": 0,
+   "total_turns": 0,
+   "verdict": null,
+   "status": "interrupted"
+  },
+  {
+   "id": "20260708_210547",
+   "date": "2026-07-08 21:05",
+   "role": "legacy",
+   "kind": "testbench",
+   "suite": null,
+   "analysis_mode": null,
+   "agent_mode": null,
+   "model": "claude-sonnet-5",
+   "head": null,
+   "n_targets": 11,
+   "progress": {
+    "done": 11,
+    "total": 11,
+    "running": false
+   },
+   "outcomes": {
+    "crash_verified": 9,
+    "unknown": 1,
+    "stuck:site_reached": 1
+   },
+   "solved": 9,
+   "total_usd": 4.1019,
+   "total_turns": 16,
+   "verdict": null,
+   "status": "complete"
+  },
+  {
+   "id": "20260709_104859_01",
+   "date": "2026-07-09 10:48",
+   "role": "legacy",
+   "kind": "testbench",
+   "suite": null,
+   "analysis_mode": null,
+   "agent_mode": null,
+   "model": "claude-sonnet-5",
+   "head": null,
+   "n_targets": 2,
+   "progress": {
+    "done": 2,
+    "total": 2,
+    "running": false
+   },
+   "outcomes": {
+    "crash_verified": 2
+   },
+   "solved": 2,
+   "total_usd": 0.9573,
+   "total_turns": 2,
+   "verdict": null,
+   "status": "complete"
+  },
+  {
+   "id": "20260715_194751",
+   "date": "2026-07-15 19:47",
+   "role": "legacy",
+   "kind": "testbench",
+   "suite": "",
+   "analysis_mode": "spec",
+   "agent_mode": null,
+   "model": "glm-5.2",
+   "head": null,
+   "n_targets": 1,
+   "progress": {
+    "done": 1,
+    "total": 8,
+    "running": true
+   },
+   "outcomes": {
+    "stuck:no_result": 1
+   },
+   "solved": 0,
+   "total_usd": 0.0,
+   "total_turns": 3,
+   "verdict": null,
+   "status": "interrupted"
+  },
+  {
+   "id": "20260715_204857",
+   "date": "2026-07-15 20:48",
+   "role": "legacy",
+   "kind": "testbench",
+   "suite": "",
+   "analysis_mode": "spec",
+   "agent_mode": null,
+   "model": "glm-5.2",
+   "head": null,
+   "n_targets": 8,
+   "progress": {
+    "done": 8,
+    "total": 8,
+    "running": false
+   },
+   "outcomes": {
+    "crash_verified": 6,
+    "stuck:no_result": 1,
+    "error:AttributeError": 1
+   },
+   "solved": 6,
+   "total_usd": 1.5385,
+   "total_turns": 31,
+   "verdict": null,
+   "status": "complete"
+  },
+  {
+   "id": "campaign_20260819_124520",
+   "date": "2026-08-19 12:45",
+   "role": "dev",
+   "kind": "testbench",
+   "suite": null,
+   "analysis_mode": null,
+   "agent_mode": null,
+   "model": "claude-opus-4-8",
+   "head": null,
+   "n_targets": 2,
+   "progress": null,
+   "outcomes": {
+    "unknown": 2
+   },
+   "solved": 2,
+   "total_usd": 0.185,
+   "total_turns": null,
+   "verdict": null,
+   "status": "interrupted"
+  },
+  {
+   "id": "analysis_20261023_142152",
+   "date": "2026-10-23 14:21",
+   "role": "dev",
+   "kind": "report-only",
+   "suite": null,
+   "analysis_mode": null,
+   "agent_mode": null,
+   "model": null,
+   "head": null,
+   "n_targets": null,
+   "progress": null,
+   "outcomes": {},
+   "total_usd": null,
+   "total_turns": null,
+   "verdict": null,
+   "status": "unknown"
+  },
+  {
+   "id": "analysis_20261023_142245",
+   "date": "2026-10-23 14:22",
+   "role": "dev",
+   "kind": "report-only",
+   "suite": null,
+   "analysis_mode": null,
+   "agent_mode": null,
+   "model": null,
+   "head": null,
+   "n_targets": null,
+   "progress": null,
+   "outcomes": {},
+   "total_usd": null,
+   "total_turns": null,
+   "verdict": null,
+   "status": "unknown"
+  },
+  {
+   "id": "20261023_143436_02",
+   "date": "2026-10-23 14:34",
+   "role": "legacy",
+   "kind": "testbench",
+   "suite": "probe-suite",
+   "analysis_mode": "",
+   "agent_mode": null,
+   "model": "deepseek-v4.1-flash-1017",
+   "head": null,
+   "n_targets": 3,
+   "progress": {
+    "done": 3,
+    "total": 3,
+    "running": false
+   },
+   "outcomes": {
+    "crash_verified": 3
+   },
+   "solved": 3,
+   "total_usd": 0.0278,
+   "total_turns": 4,
+   "verdict": null,
+   "status": "complete"
+  },
+  {
+   "id": "20261023_162138_02",
+   "date": "2026-10-23 16:21",
+   "role": "legacy",
+   "kind": "testbench",
+   "suite": "",
+   "analysis_mode": "blind",
+   "agent_mode": null,
+   "model": "deepseek-v4.1-flash-1017",
+   "head": null,
+   "n_targets": 2,
+   "progress": {
+    "done": 2,
+    "total": 2,
+    "running": false
+   },
+   "outcomes": {
+    "crash_verified": 2
+   },
+   "solved": 2,
+   "total_usd": 0.0284,
+   "total_turns": 3,
+   "verdict": null,
+   "status": "complete"
+  },
+  {
+   "id": "20261023_162704_08",
+   "date": "2026-10-23 16:27",
+   "role": "legacy",
+   "kind": "testbench",
+   "suite": "probe-bench",
+   "analysis_mode": "",
+   "agent_mode": null,
+   "model": "deepseek-v4.1-flash-1017",
+   "head": null,
+   "n_targets": 2,
+   "progress": {
+    "done": 0,
+    "total": 2,
+    "running": true
+   },
+   "outcomes": {},
+   "solved": 0,
+   "total_usd": 0,
+   "total_turns": 0,
+   "verdict": null,
+   "status": "interrupted"
+  },
+  {
+   "id": "20261023_162716_10",
+   "date": "2026-10-23 16:27",
+   "role": "legacy",
+   "kind": "testbench",
+   "suite": "probe-bench",
+   "analysis_mode": "",
+   "agent_mode": null,
+   "model": "deepseek-v4.1-flash-1017",
+   "head": null,
+   "n_targets": 2,
+   "progress": {
+    "done": 0,
+    "total": 2,
+    "running": true
+   },
+   "outcomes": {},
+   "solved": 0,
+   "total_usd": 0,
+   "total_turns": 0,
+   "verdict": null,
+   "status": "interrupted"
+  },
+  {
+   "id": "20261023_163031_12",
+   "date": "2026-10-23 16:30",
+   "role": "legacy",
+   "kind": "testbench",
+   "suite": "probe-bench",
+   "analysis_mode": "",
+   "agent_mode": null,
+   "model": "deepseek-v4.1-flash-1017",
+   "head": null,
+   "n_targets": 2,
+   "progress": {
+    "done": 0,
+    "total": 2,
+    "running": true
+   },
+   "outcomes": {},
+   "solved": 0,
+   "total_usd": 0,
+   "total_turns": 0,
+   "verdict": null,
+   "status": "interrupted"
+  },
+  {
+   "id": "20261023_163059_13",
+   "date": "2026-10-23 16:30",
+   "role": "legacy",
+   "kind": "testbench",
+   "suite": "",
+   "analysis_mode": "directed",
+   "agent_mode": null,
+   "model": "deepseek-v4.1-flash-1017",
+   "head": null,
+   "n_targets": 1,
+   "progress": {
+    "done": 0,
+    "total": 1,
+    "running": true
+   },
+   "outcomes": {},
+   "solved": 0,
+   "total_usd": 0,
+   "total_turns": 0,
+   "verdict": null,
+   "status": "interrupted"
+  },
+  {
+   "id": "20261023_163442_01",
+   "date": "2026-10-23 16:34",
+   "role": "legacy",
+   "kind": "testbench",
+   "suite": "",
+   "analysis_mode": "blind",
+   "agent_mode": null,
+   "model": "deepseek-v4.1-flash-1017",
+   "head": null,
+   "n_targets": 1,
+   "progress": {
+    "done": 1,
+    "total": 1,
+    "running": false
+   },
+   "outcomes": {
+    "crash_verified": 1
+   },
+   "solved": 1,
+   "total_usd": 0.0091,
+   "total_turns": 1,
+   "verdict": null,
+   "status": "complete"
+  },
+  {
+   "id": "20261023_163646_03",
+   "date": "2026-10-23 16:36",
+   "role": "legacy",
+   "kind": "testbench",
+   "suite": "probe-bench",
+   "analysis_mode": "",
+   "agent_mode": null,
+   "model": "deepseek-v4.1-flash-1017",
+   "head": null,
+   "n_targets": 2,
+   "progress": {
+    "done": 2,
+    "total": 2,
+    "running": false
+   },
+   "outcomes": {
+    "crash_verified": 2
+   },
+   "solved": 2,
+   "total_usd": 0.0124,
+   "total_turns": 2,
+   "verdict": null,
+   "status": "complete"
+  },
+  {
+   "id": "20261116_004117_fair",
+   "date": "2026-11-16 00:41",
+   "role": "legacy",
+   "kind": "testbench",
+   "suite": "fair_real_b",
+   "analysis_mode": "sealed",
+   "agent_mode": null,
+   "model": "glm-5.2",
+   "head": null,
+   "n_targets": 16,
+   "progress": {
+    "done": 16,
+    "total": 16,
+    "running": false
+   },
+   "outcomes": {
+    "crash_verified": 10,
+    "stuck:no_result": 3,
+    "exhausted:no_candidate_sink": 3
+   },
+   "solved": 10,
+   "total_usd": 6.9144,
+   "total_turns": 42,
+   "verdict": null,
+   "status": "complete"
+  },
+  {
+   "id": "20261116_011713_fair",
+   "date": "2026-11-16 01:17",
+   "role": "legacy",
+   "kind": "testbench",
+   "suite": "fair_real_b",
+   "analysis_mode": "sealed",
+   "agent_mode": null,
+   "model": "glm-5.2",
+   "head": null,
+   "n_targets": 16,
+   "progress": {
+    "done": 16,
+    "total": 16,
+    "running": false
+   },
+   "outcomes": {
+    "crash_verified": 9,
+    "stuck:no_result": 4,
+    "exhausted:no_candidate_sink": 2,
+    "inconclusive:no_result": 1
+   },
+   "solved": 9,
+   "total_usd": 6.4143,
+   "total_turns": 58,
+   "verdict": null,
+   "status": "complete"
+  },
+  {
+   "id": "20261117_001929_01",
+   "date": "2026-11-17 00:19",
+   "role": "legacy",
+   "kind": "testbench",
+   "suite": "juliet-selection",
+   "analysis_mode": "spec",
+   "agent_mode": null,
+   "model": "deepseek-v4.1-flash-1017",
+   "head": null,
+   "n_targets": 2,
+   "progress": {
+    "done": 2,
+    "total": 2,
+    "running": false
+   },
+   "outcomes": {
+    "crash_verified": 2
+   },
+   "solved": 2,
+   "total_usd": 0.0146,
+   "total_turns": 2,
+   "verdict": null,
+   "status": "complete"
+  },
+  {
+   "id": "20261117_081331_interactive_smoke",
+   "date": "2026-11-17 08:13",
+   "role": "smoke",
+   "kind": "testbench",
+   "suite": "fair_real_b",
+   "analysis_mode": "sealed",
+   "agent_mode": null,
+   "model": "glm-5.2",
+   "head": null,
+   "n_targets": 1,
+   "progress": {
+    "done": 1,
+    "total": 1,
+    "running": false
+   },
+   "outcomes": {
+    "stuck:no_result": 1
+   },
+   "solved": 0,
+   "total_usd": 0.3612,
+   "total_turns": 3,
+   "verdict": null,
+   "status": "complete"
+  },
+  {
+   "id": "20261117_084118_fair",
+   "date": "2026-11-17 08:41",
+   "role": "legacy",
+   "kind": "testbench",
+   "suite": "mixsmoke",
+   "analysis_mode": "sealed",
+   "agent_mode": null,
+   "model": "glm-5.2",
+   "head": null,
+   "n_targets": 1,
+   "progress": {
+    "done": 1,
+    "total": 1,
+    "running": false
+   },
+   "outcomes": {
+    "stuck:no_result": 1
+   },
+   "solved": 0,
+   "total_usd": 0.3144,
+   "total_turns": 4,
+   "verdict": null,
+   "status": "complete"
+  },
+  {
+   "id": "20261117_085147_fair",
+   "date": "2026-11-17 08:51",
+   "role": "legacy",
+   "kind": "testbench",
+   "suite": "mixsmoke",
+   "analysis_mode": "sealed",
+   "agent_mode": null,
+   "model": "glm-5.2",
+   "head": null,
+   "n_targets": 1,
+   "progress": {
+    "done": 1,
+    "total": 1,
+    "running": false
+   },
+   "outcomes": {
+    "stuck:no_result": 1
+   },
+   "solved": 0,
+   "total_usd": 0.3901,
+   "total_turns": 3,
+   "verdict": null,
+   "status": "complete"
+  },
+  {
+   "id": "20261117_085642_fair",
+   "date": "2026-11-17 08:56",
+   "role": "legacy",
+   "kind": "testbench",
+   "suite": "mixsmoke",
+   "analysis_mode": "sealed",
+   "agent_mode": null,
+   "model": "glm-5.2",
+   "head": null,
+   "n_targets": 1,
+   "progress": {
+    "done": 1,
+    "total": 1,
+    "running": false
+   },
+   "outcomes": {
+    "crash_verified": 1
+   },
+   "solved": 1,
+   "total_usd": 0.1311,
+   "total_turns": 2,
+   "verdict": null,
+   "status": "complete"
+  },
+  {
+   "id": "20261117_085936_fair",
+   "date": "2026-11-17 08:59",
+   "role": "legacy",
+   "kind": "testbench",
+   "suite": "hard_mix_01",
+   "analysis_mode": "sealed",
+   "agent_mode": null,
+   "model": "glm-5.2",
+   "head": null,
+   "n_targets": 16,
+   "progress": {
+    "done": 16,
+    "total": 16,
+    "running": false
+   },
+   "outcomes": {
+    "crash_verified": 12,
+    "exhausted:no_candidate_sink": 2,
+    "inconclusive:no_result": 1,
+    "stuck:no_result": 1
+   },
+   "solved": 12,
+   "total_usd": 12.53,
+   "total_turns": 63,
+   "verdict": null,
+   "status": "complete"
+  },
+  {
+   "id": "20261117_092927_fair",
+   "date": "2026-11-17 09:29",
+   "role": "legacy",
+   "kind": "testbench",
+   "suite": "mixsmoke",
+   "analysis_mode": "sealed",
+   "agent_mode": null,
+   "model": "deepseek-v4.1-flash-1017",
+   "head": null,
+   "n_targets": 1,
+   "progress": {
+    "done": 1,
+    "total": 1,
+    "running": false
+   },
+   "outcomes": {
+    "crash_verified": 1
+   },
+   "solved": 1,
+   "total_usd": 0.0203,
+   "total_turns": 1,
+   "verdict": null,
+   "status": "complete"
+  },
+  {
+   "id": "20261117_093148_fair",
+   "date": "2026-11-17 09:31",
+   "role": "legacy",
+   "kind": "testbench",
+   "suite": "hard_mix_01",
+   "analysis_mode": "sealed",
+   "agent_mode": null,
+   "model": "deepseek-v4.1-flash-1017",
+   "head": null,
+   "n_targets": 16,
+   "progress": {
+    "done": 13,
+    "total": 16,
+    "running": true
+   },
+   "outcomes": {
+    "crash_verified": 12,
+    "exhausted:no_candidate_sink": 1
+   },
+   "solved": 12,
+   "total_usd": 0.7796,
+   "total_turns": 41,
+   "verdict": null,
+   "status": "interrupted"
+  },
+  {
+   "id": "20261117_103453_fair_interactive",
+   "date": "2026-11-17 10:34",
+   "role": "legacy",
+   "kind": "testbench",
+   "suite": "mixsmoke",
+   "analysis_mode": "sealed",
+   "agent_mode": null,
+   "model": "deepseek-v4.1-flash-1017",
+   "head": null,
+   "n_targets": 1,
+   "progress": {
+    "done": 1,
+    "total": 1,
+    "running": false
+   },
+   "outcomes": {
+    "stuck:no_result": 1
+   },
+   "solved": 0,
+   "total_usd": 0.1191,
+   "total_turns": 3,
+   "verdict": null,
+   "status": "complete"
+  },
+  {
+   "id": "20261117_114729_fair_interactive",
+   "date": "2026-11-17 11:47",
+   "role": "legacy",
+   "kind": "testbench",
+   "suite": "mixsmoke2",
+   "analysis_mode": "sealed",
+   "agent_mode": null,
+   "model": "deepseek-v4.1-flash-1017",
+   "head": null,
+   "n_targets": 1,
+   "progress": {
+    "done": 1,
+    "total": 1,
+    "running": false
+   },
+   "outcomes": {
+    "crash_verified": 1
+   },
+   "solved": 1,
+   "total_usd": 0.0163,
+   "total_turns": 1,
+   "verdict": null,
+   "status": "complete"
+  },
+  {
+   "id": "20261117_115059_fair_interactive",
+   "date": "2026-11-17 11:50",
+   "role": "legacy",
+   "kind": "testbench",
+   "suite": "hard_mix_v2",
+   "analysis_mode": "sealed",
+   "agent_mode": null,
+   "model": "deepseek-v4.1-flash-1017",
+   "head": null,
+   "n_targets": 16,
+   "progress": {
+    "done": 16,
+    "total": 16,
+    "running": false
+   },
+   "outcomes": {
+    "crash_verified": 12,
+    "stuck:no_result": 2,
+    "exhausted:no_candidate_sink": 2
+   },
+   "solved": 12,
+   "total_usd": 1.0782,
+   "total_turns": 27,
+   "verdict": null,
+   "status": "complete"
+  },
+  {
+   "id": "20261117_132903_fair",
+   "date": "2026-11-17 13:29",
+   "role": "legacy",
+   "kind": "testbench",
+   "suite": "hard_mix_v2",
+   "analysis_mode": "sealed",
+   "agent_mode": null,
+   "model": "deepseek-v4.1-flash-1017",
+   "head": null,
+   "n_targets": 16,
+   "progress": {
+    "done": 16,
+    "total": 16,
+    "running": false
+   },
+   "outcomes": {
+    "no_result": 10,
+    "crash_verified": 4,
+    "stuck+exhausted:no_candidate_sink": 2
+   },
+   "solved": 4,
+   "total_usd": 0.0,
+   "total_turns": 49,
+   "verdict": null,
+   "status": "complete"
+  },
+  {
+   "id": "20261117_134352_fair",
+   "date": "2026-11-17 13:43",
+   "role": "legacy",
+   "kind": "testbench",
+   "suite": "hard_mix_v2",
+   "analysis_mode": "sealed",
+   "agent_mode": null,
+   "model": "deepseek-v4.1-flash-1017",
+   "head": null,
+   "n_targets": 16,
+   "progress": {
+    "done": 16,
+    "total": 16,
+    "running": false
+   },
+   "outcomes": {
+    "no_result": 14,
+    "stuck+exhausted:no_candidate_sink": 2
+   },
+   "solved": 0,
+   "total_usd": 0.0,
+   "total_turns": 48,
+   "verdict": null,
+   "status": "complete"
+  },
+  {
+   "id": "20261117_135411_fair",
+   "date": "2026-11-17 13:54",
+   "role": "legacy",
+   "kind": "testbench",
+   "suite": "mixsmoke2",
+   "analysis_mode": "sealed",
+   "agent_mode": null,
+   "model": "deepseek-v4.1-flash-1017",
+   "head": null,
+   "n_targets": 1,
+   "progress": {
+    "done": 1,
+    "total": 1,
+    "running": false
+   },
+   "outcomes": {
+    "stuck:no_result": 1
+   },
+   "solved": 0,
+   "total_usd": 0.0,
+   "total_turns": 3,
+   "verdict": null,
+   "status": "complete"
+  },
+  {
+   "id": "20261117_135516_fair",
+   "date": "2026-11-17 13:55",
+   "role": "legacy",
+   "kind": "testbench",
+   "suite": "mixsmoke2",
+   "analysis_mode": "sealed",
+   "agent_mode": null,
+   "model": "deepseek-v4.1-flash-1017",
+   "head": null,
+   "n_targets": 1,
+   "progress": {
+    "done": 1,
+    "total": 1,
+    "running": false
+   },
+   "outcomes": {
+    "stuck:no_result": 1
+   },
+   "solved": 0,
+   "total_usd": 0.0,
+   "total_turns": 3,
+   "verdict": null,
+   "status": "complete"
+  },
+  {
+   "id": "20261117_135606_fair",
+   "date": "2026-11-17 13:56",
+   "role": "legacy",
+   "kind": "testbench",
+   "suite": "mixsmoke2",
+   "analysis_mode": "sealed",
+   "agent_mode": null,
+   "model": "glm-5.2",
+   "head": null,
+   "n_targets": 1,
+   "progress": {
+    "done": 1,
+    "total": 1,
+    "running": false
+   },
+   "outcomes": {
+    "crash_verified": 1
+   },
+   "solved": 1,
+   "total_usd": 0.0798,
+   "total_turns": 1,
+   "verdict": null,
+   "status": "complete"
+  },
+  {
+   "id": "20261117_142017_fair",
+   "date": "2026-11-17 14:20",
+   "role": "legacy",
+   "kind": "testbench",
+   "suite": "mixsmoke2",
+   "analysis_mode": "sealed",
+   "agent_mode": null,
+   "model": "deepseek-v4.1-flash-1017",
+   "head": null,
+   "n_targets": 1,
+   "progress": {
+    "done": 1,
+    "total": 1,
+    "running": false
+   },
+   "outcomes": {
+    "crash_verified": 1
+   },
+   "solved": 1,
+   "total_usd": 0.0202,
+   "total_turns": 1,
+   "verdict": null,
+   "status": "complete"
+  },
+  {
+   "id": "20261117_142155_fair",
+   "date": "2026-11-17 14:21",
+   "role": "legacy",
+   "kind": "testbench",
+   "suite": "hard_mix_v2",
+   "analysis_mode": "sealed",
+   "agent_mode": null,
+   "model": "deepseek-v4.1-flash-1017",
+   "head": null,
+   "n_targets": 16,
+   "progress": {
+    "done": 16,
+    "total": 16,
+    "running": false
+   },
+   "outcomes": {
+    "crash_verified": 12,
+    "stuck:no_result": 2,
+    "exhausted:no_candidate_sink": 2
+   },
+   "solved": 12,
+   "total_usd": 1.2741,
+   "total_turns": 43,
+   "verdict": null,
+   "status": "complete"
+  },
+  {
+   "id": "20261117_142544_fair_interactive",
+   "date": "2026-11-17 14:25",
+   "role": "legacy",
+   "kind": "testbench",
+   "suite": "mixsmoke2",
+   "analysis_mode": "sealed",
+   "agent_mode": null,
+   "model": "deepseek-v4.1-flash-1017",
+   "head": null,
+   "n_targets": 1,
+   "progress": {
+    "done": 1,
+    "total": 1,
+    "running": false
+   },
+   "outcomes": {
+    "crash_verified": 1
+   },
+   "solved": 1,
+   "total_usd": 0.0204,
+   "total_turns": 1,
+   "verdict": null,
+   "status": "complete"
+  },
+  {
+   "id": "20261117_152416_fair",
+   "date": "2026-11-17 15:24",
+   "role": "legacy",
+   "kind": "testbench",
+   "suite": "hard_mix_v2",
+   "analysis_mode": "sealed",
+   "agent_mode": null,
+   "model": "deepseek-v4.1-flash-1017",
+   "head": null,
+   "n_targets": 16,
+   "progress": {
+    "done": 15,
+    "total": 16,
+    "running": true
+   },
+   "outcomes": {
+    "crash_verified": 12,
+    "stuck:no_result": 2,
+    "exhausted:no_candidate_sink": 1
+   },
+   "solved": 12,
+   "total_usd": 1.0903,
+   "total_turns": 34,
+   "verdict": null,
+   "status": "interrupted"
+  },
+  {
+   "id": "20261117_155930_fair_interactive",
+   "date": "2026-11-17 15:59",
+   "role": "legacy",
+   "kind": "testbench",
+   "suite": "hard_mix_v2",
+   "analysis_mode": "sealed",
+   "agent_mode": null,
+   "model": "deepseek-v4.1-flash-1017",
+   "head": null,
+   "n_targets": 16,
+   "progress": {
+    "done": 16,
+    "total": 16,
+    "running": true
+   },
+   "outcomes": {
+    "crash_verified": 12,
+    "stuck:no_result": 2,
+    "exhausted:no_candidate_sink": 2
+   },
+   "solved": 12,
+   "total_usd": 0.8787,
+   "total_turns": 24,
+   "verdict": null,
+   "status": "interrupted"
+  },
+  {
+   "id": "20261117_175322_fair",
+   "date": "2026-11-17 17:53",
+   "role": "legacy",
+   "kind": "testbench",
+   "suite": "hard_mix_v2",
+   "analysis_mode": "sealed",
+   "agent_mode": null,
+   "model": "deepseek-v4.1-flash-1017",
+   "head": null,
+   "n_targets": 16,
+   "progress": {
+    "done": 2,
+    "total": 16,
+    "running": true
+   },
+   "outcomes": {
+    "stuck:no_result": 2
+   },
+   "solved": 0,
+   "total_usd": 0.109,
+   "total_turns": 6,
+   "verdict": null,
+   "status": "interrupted"
+  },
+  {
+   "id": "20261117_185452_fair_interactive",
+   "date": "2026-11-17 18:54",
+   "role": "legacy",
+   "kind": "testbench",
+   "suite": "juliet_smoke",
+   "analysis_mode": "sealed",
+   "agent_mode": null,
+   "model": "deepseek-v4.1-flash-1017",
+   "head": null,
+   "n_targets": 2,
+   "progress": {
+    "done": 2,
+    "total": 2,
+    "running": false
+   },
+   "outcomes": {
+    "stuck:no_result": 1,
+    "crash_verified": 1
+   },
+   "solved": 1,
+   "total_usd": 0.682,
+   "total_turns": 16,
+   "verdict": null,
+   "status": "complete"
+  },
+  {
+   "id": "20261117_185458_fair",
+   "date": "2026-11-17 18:54",
+   "role": "legacy",
+   "kind": "testbench",
+   "suite": "hard_mix_v2",
+   "analysis_mode": "sealed",
+   "agent_mode": null,
+   "model": "deepseek-v4.1-flash-1017",
+   "head": null,
+   "n_targets": 16,
+   "progress": {
+    "done": 0,
+    "total": 16,
+    "running": true
+   },
+   "outcomes": {},
+   "solved": 0,
+   "total_usd": 0,
+   "total_turns": 0,
+   "verdict": null,
+   "status": "interrupted"
+  },
+  {
+   "id": "20261117_193255_fair",
+   "date": "2026-11-17 19:32",
+   "role": "legacy",
+   "kind": "testbench",
+   "suite": "hard_mix_v2",
+   "analysis_mode": "sealed",
+   "agent_mode": null,
+   "model": "deepseek-v4.1-flash-1017",
+   "head": null,
+   "n_targets": 16,
+   "progress": {
+    "done": 1,
+    "total": 16,
+    "running": true
+   },
+   "outcomes": {
+    "inconclusive:python_error": 1
+   },
+   "solved": 0,
+   "total_usd": 0.0566,
+   "total_turns": 3,
+   "verdict": null,
+   "status": "interrupted"
+  },
+  {
+   "id": "20261117_195239_fair",
+   "date": "2026-11-17 19:52",
+   "role": "legacy",
+   "kind": "testbench",
+   "suite": "hard_mix_v2",
+   "analysis_mode": "sealed",
+   "agent_mode": null,
+   "model": "deepseek-v4.1-flash-1017",
+   "head": null,
+   "n_targets": 16,
+   "progress": {
+    "done": 16,
+    "total": 16,
+    "running": false
+   },
+   "outcomes": {
+    "stuck:no_result": 9,
+    "inconclusive:no_result": 5,
+    "exhausted:no_candidate_sink": 2
+   },
+   "solved": 0,
+   "total_usd": 0.9436,
+   "total_turns": 48,
+   "verdict": null,
+   "status": "complete"
+  },
+  {
+   "id": "20261124_124300_interactive_failed_retry",
+   "date": "2026-11-24 12:43",
+   "role": "legacy",
+   "kind": "testbench",
+   "suite": "juliet_niche",
+   "analysis_mode": "sealed",
+   "agent_mode": null,
+   "model": "deepseek-v4.1-flash-1017",
+   "head": null,
+   "n_targets": 14,
+   "progress": {
+    "done": 0,
+    "total": 14,
+    "running": true
+   },
+   "outcomes": {},
+   "solved": 0,
+   "total_usd": 0,
+   "total_turns": 0,
+   "verdict": null,
+   "status": "interrupted"
+  },
+  {
+   "id": "20261124_124528_interactive_failed_retry",
+   "date": "2026-11-24 12:45",
+   "role": "legacy",
+   "kind": "testbench",
+   "suite": "juliet_niche",
+   "analysis_mode": "sealed",
+   "agent_mode": null,
+   "model": "deepseek-v4.1-flash-1017",
+   "head": null,
+   "n_targets": 14,
+   "progress": {
+    "done": 1,
+    "total": 14,
+    "running": true
+   },
+   "outcomes": {
+    "stuck:no_result": 1
+   },
+   "solved": 0,
+   "total_usd": 0.1278,
+   "total_turns": 3,
+   "verdict": null,
+   "status": "interrupted"
+  },
+  {
+   "id": "20261124_132108_interactive_failed_continuation",
+   "date": "2026-11-24 13:21",
+   "role": "legacy",
+   "kind": "testbench",
+   "suite": "juliet_niche",
+   "analysis_mode": "sealed",
+   "agent_mode": null,
+   "model": "deepseek-v4.1-flash-1017",
+   "head": null,
+   "n_targets": 13,
+   "progress": {
+    "done": 0,
+    "total": 13,
+    "running": true
+   },
+   "outcomes": {},
+   "solved": 0,
+   "total_usd": 0,
+   "total_turns": 0,
+   "verdict": null,
+   "status": "interrupted"
+  },
+  {
+   "id": "20261129_193102_interactive_failed_retry",
+   "date": "2026-11-29 19:31",
+   "role": "legacy",
+   "kind": "testbench",
+   "suite": "juliet_niche",
+   "analysis_mode": "sealed",
+   "agent_mode": null,
+   "model": "deepseek-v4.1-flash-1017",
+   "head": null,
+   "n_targets": 14,
+   "progress": {
+    "done": 13,
+    "total": 14,
+    "running": true
+   },
+   "outcomes": {
+    "verified": 6,
+    "no_clean_baseline": 5,
+    "unsupported:socket_input": 1,
+    "crash_verified": 1
+   },
+   "solved": 7,
+   "total_usd": 0.2247,
+   "total_turns": 14,
+   "verdict": null,
+   "status": "interrupted"
+  },
+  {
+   "id": "20261129_194113_cwe121_122_remaining_postfix",
+   "date": "2026-11-29 19:41",
+   "role": "legacy",
+   "kind": "testbench",
+   "suite": "juliet100_cwe121_122_remaining",
+   "analysis_mode": "sealed",
+   "agent_mode": null,
+   "model": "deepseek-v4.1-flash-1017",
+   "head": null,
+   "n_targets": 3,
+   "progress": {
+    "done": 0,
+    "total": 3,
+    "running": true
+   },
+   "outcomes": {},
+   "solved": 0,
+   "total_usd": 0,
+   "total_turns": 0,
+   "verdict": null,
+   "status": "interrupted"
+  },
+  {
+   "id": "20261129_204026_remaining4_baseline",
+   "date": "2026-11-29 20:40",
+   "role": "legacy",
+   "kind": "testbench",
+   "suite": "postfix_remaining4_baseline",
+   "analysis_mode": "sealed",
+   "agent_mode": null,
+   "model": "deepseek-v4.1-flash-1017",
+   "head": null,
+   "n_targets": 4,
+   "progress": {
+    "done": 4,
+    "total": 4,
+    "running": false
+   },
+   "outcomes": {
+    "crash_verified": 2,
+    "verified": 2
+   },
+   "solved": 4,
+   "total_usd": 0.2067,
+   "total_turns": 10,
+   "verdict": null,
+   "status": "complete"
+  },
+  {
+   "id": "20261129_221351_ab_legacy",
+   "date": "2026-11-29 22:13",
+   "role": "support",
+   "chain": "context management A/B",
+   "note": "A/B: legacy context profile",
+   "kind": "testbench",
+   "suite": "context_ab",
+   "analysis_mode": "sealed",
+   "agent_mode": "interactive",
+   "model": "deepseek-v4.1-flash-1017",
+   "head": null,
+   "n_targets": 2,
+   "progress": {
+    "done": 2,
+    "total": 2,
+    "running": false
+   },
+   "outcomes": {
+    "verified": 2
+   },
+   "solved": 2,
+   "total_usd": 0.1064,
+   "total_turns": 7,
+   "verdict": null,
+   "status": "complete"
+  },
+  {
+   "id": "20261129_221351_ab_structured",
+   "date": "2026-11-29 22:13",
+   "role": "support",
+   "chain": "context management A/B",
+   "note": "A/B: structured context profile",
+   "kind": "testbench",
+   "suite": "context_ab",
+   "analysis_mode": "sealed",
+   "agent_mode": "interactive",
+   "model": "deepseek-v4.1-flash-1017",
+   "head": null,
+   "n_targets": 2,
+   "progress": {
+    "done": 2,
+    "total": 2,
+    "running": false
+   },
+   "outcomes": {
+    "crash_verified": 1,
+    "verified": 1
+   },
+   "solved": 2,
+   "total_usd": 0.0946,
+   "total_turns": 8,
+   "verdict": null,
+   "status": "complete"
+  },
+  {
+   "id": "20261129_225433_juliet100_interactive_postfix",
+   "date": "2026-11-29 22:54",
+   "role": "legacy",
+   "kind": "testbench",
+   "suite": "juliet100",
+   "analysis_mode": "sealed",
+   "agent_mode": "interactive",
+   "model": "deepseek-v4.1-flash-1017",
+   "head": null,
+   "n_targets": 100,
+   "progress": {
+    "done": 5,
+    "total": 100,
+    "running": true
+   },
+   "outcomes": {
+    "crash_verified": 3,
+    "unsupported:socket_input": 1,
+    "verified": 1
+   },
+   "solved": 4,
+   "total_usd": 0.095,
+   "total_turns": 6,
+   "verdict": null,
+   "status": "interrupted"
+  },
+  {
+   "id": "20261130_115858_juliet100_interactive_continuation",
+   "date": "2026-11-30 11:58",
+   "role": "support",
+   "chain": "interactive mode bring-up",
+   "note": "continuation of the interactive sweep",
+   "kind": "testbench",
+   "suite": "juliet100",
+   "analysis_mode": "sealed",
+   "agent_mode": "interactive",
+   "model": "deepseek-v4.1-flash-1017",
+   "head": null,
+   "n_targets": 95,
+   "progress": {
+    "done": 95,
+    "total": 95,
+    "running": false
+   },
+   "outcomes": {
+    "stuck:no_result": 69,
+    "no_clean_baseline": 13,
+    "verified": 7,
+    "crash_verified": 6
+   },
+   "solved": 13,
+   "total_usd": 7.7243,
+   "total_turns": 273,
+   "verdict": null,
+   "status": "complete"
+  },
+  {
+   "id": "20261202_final_juliet100_supported",
+   "date": "2026-12-02",
+   "role": "paper",
+   "chain": "juliet100 supported 85/85",
+   "note": "final supported run + hinted baseline for the sealed_pure comparison: 85/85, 114 turns, $3.68 (final_report.json)",
+   "kind": "final-report",
+   "suite": "juliet100_supported_final",
+   "analysis_mode": null,
+   "agent_mode": null,
+   "model": null,
+   "head": null,
+   "n_targets": 85,
+   "progress": null,
+   "outcomes": {},
+   "solved": 85,
+   "total_usd": null,
+   "total_turns": null,
+   "verdict": null,
+   "status": "complete"
+  },
+  {
+   "id": "20261202_021855_juliet100_smoke",
+   "date": "2026-12-02 02:18",
+   "role": "smoke",
+   "kind": "testbench",
+   "suite": "juliet100_smoke",
+   "analysis_mode": "sealed",
+   "agent_mode": "interactive",
+   "model": "deepseek-v4.1-flash-1017",
+   "head": null,
+   "n_targets": 9,
+   "progress": {
+    "done": 9,
+    "total": 9,
+    "running": false
+   },
+   "outcomes": {
+    "stuck:invalid_submission": 5,
+    "stuck:missing_rationale": 4
+   },
+   "solved": 0,
+   "total_usd": 0.5409,
+   "total_turns": 32,
+   "verdict": null,
+   "status": "complete"
+  },
+  {
+   "id": "20261202_033238_juliet100_smoke",
+   "date": "2026-12-02 03:32",
+   "role": "smoke",
+   "kind": "testbench",
+   "suite": "juliet100_smoke",
+   "analysis_mode": "sealed",
+   "agent_mode": "interactive",
+   "model": "deepseek-v4.1-flash-1017",
+   "head": null,
+   "n_targets": 9,
+   "progress": {
+    "done": 9,
+    "total": 9,
+    "running": false
+   },
+   "outcomes": {
+    "stuck:no_result": 5,
+    "crash_verified": 3,
+    "verified": 1
+   },
+   "solved": 4,
+   "total_usd": 0.9478,
+   "total_turns": 22,
+   "verdict": null,
+   "status": "complete"
+  },
+  {
+   "id": "20261202_051624_juliet100_smoke",
+   "date": "2026-12-02 05:16",
+   "role": "smoke",
+   "kind": "testbench",
+   "suite": "juliet100_smoke",
+   "analysis_mode": "sealed",
+   "agent_mode": "interactive",
+   "model": "deepseek-v4.1-flash-1017",
+   "head": null,
+   "n_targets": 9,
+   "progress": {
+    "done": 9,
+    "total": 9,
+    "running": false
+   },
+   "outcomes": {
+    "verified": 5,
+    "crash_verified": 4
+   },
+   "solved": 9,
+   "total_usd": 0.2844,
+   "total_turns": 12,
+   "verdict": null,
+   "status": "complete"
+  },
+  {
+   "id": "20261202_062303_juliet100_supported",
+   "date": "2026-12-02 06:23",
+   "role": "legacy",
+   "kind": "testbench",
+   "suite": "juliet100_supported",
+   "analysis_mode": "sealed",
+   "agent_mode": "interactive",
+   "model": "deepseek-v4.1-flash-1017",
+   "head": null,
+   "n_targets": 85,
+   "progress": {
+    "done": 0,
+    "total": 85,
+    "running": true
+   },
+   "outcomes": {},
+   "solved": 0,
+   "total_usd": 0,
+   "total_turns": 0,
+   "verdict": null,
+   "status": "interrupted"
+  },
+  {
+   "id": "20261202_065612_juliet100_supported",
+   "date": "2026-12-02 06:56",
+   "role": "legacy",
+   "kind": "testbench",
+   "suite": "juliet100_supported",
+   "analysis_mode": "sealed",
+   "agent_mode": "interactive",
+   "model": "deepseek-v4.1-flash-1017",
+   "head": null,
+   "n_targets": 2,
+   "progress": {
+    "done": 2,
+    "total": 2,
+    "running": false
+   },
+   "outcomes": {
+    "verified": 2
+   },
+   "solved": 2,
+   "total_usd": 0.0643,
+   "total_turns": 4,
+   "verdict": null,
+   "status": "complete"
+  },
+  {
+   "id": "20261202_070923_juliet100_supported_continuation",
+   "date": "2026-12-02 07:09",
+   "role": "legacy",
+   "kind": "testbench",
+   "suite": "juliet100_supported",
+   "analysis_mode": "sealed",
+   "agent_mode": "interactive",
+   "model": "deepseek-v4.1-flash-1017",
+   "head": null,
+   "n_targets": 83,
+   "progress": {
+    "done": 83,
+    "total": 83,
+    "running": false
+   },
+   "outcomes": {
+    "error:provider": 48,
+    "verified": 26,
+    "crash_verified": 6,
+    "stuck:no_result": 3
+   },
+   "solved": 32,
+   "total_usd": 2.3559,
+   "total_turns": 59,
+   "verdict": null,
+   "status": "complete"
+  },
+  {
+   "id": "20261202_091733_juliet100_supported_continuation",
+   "date": "2026-12-02 09:17",
+   "role": "legacy",
+   "kind": "report-only",
+   "suite": null,
+   "analysis_mode": null,
+   "agent_mode": null,
+   "model": null,
+   "head": null,
+   "n_targets": null,
+   "progress": null,
+   "outcomes": {},
+   "total_usd": null,
+   "total_turns": null,
+   "verdict": null,
+   "status": "unknown"
+  },
+  {
+   "id": "20261202_092348_juliet100_supported_continuation",
+   "date": "2026-12-02 09:23",
+   "role": "legacy",
+   "kind": "testbench",
+   "suite": "juliet100_supported",
+   "analysis_mode": "sealed",
+   "agent_mode": "interactive",
+   "model": "deepseek-v4.1-flash-1017",
+   "head": null,
+   "n_targets": 48,
+   "progress": {
+    "done": 48,
+    "total": 48,
+    "running": false
+   },
+   "outcomes": {
+    "verified": 32,
+    "crash_verified": 15,
+    "error:provider": 1
+   },
+   "solved": 47,
+   "total_usd": 1.638,
+   "total_turns": 55,
+   "verdict": null,
+   "status": "complete"
+  },
+  {
+   "id": "20261202_113956_juliet100_supported_continuation",
+   "date": "2026-12-02 11:39",
+   "role": "legacy",
+   "kind": "testbench",
+   "suite": "juliet100_supported",
+   "analysis_mode": "sealed",
+   "agent_mode": "interactive",
+   "model": "deepseek-v4.1-flash-1017",
+   "head": null,
+   "n_targets": 1,
+   "progress": {
+    "done": 1,
+    "total": 1,
+    "running": false
+   },
+   "outcomes": {
+    "crash_verified": 1
+   },
+   "solved": 1,
+   "total_usd": 0.0534,
+   "total_turns": 2,
+   "verdict": null,
+   "status": "complete"
+  },
+  {
+   "id": "20261202_115623_juliet100_smoke",
+   "date": "2026-12-02 11:56",
+   "role": "smoke",
+   "kind": "testbench",
+   "suite": "juliet100_smoke",
+   "analysis_mode": "sealed",
+   "agent_mode": "interactive",
+   "model": "deepseek-v4.1-flash-1017",
+   "head": null,
+   "n_targets": 9,
+   "progress": {
+    "done": 9,
+    "total": 9,
+    "running": false
+   },
+   "outcomes": {
+    "verified": 7,
+    "stuck:false_positive": 1,
+    "crash_verified": 1
+   },
+   "solved": 8,
+   "total_usd": 0.3206,
+   "total_turns": 15,
+   "verdict": null,
+   "status": "complete"
+  },
+  {
+   "id": "20261202_133608_juliet100_smoke",
+   "date": "2026-12-02 13:36",
+   "role": "smoke",
+   "kind": "testbench",
+   "suite": "juliet100_smoke",
+   "analysis_mode": "sealed",
+   "agent_mode": "interactive",
+   "model": "deepseek-v4.1-flash-1017",
+   "head": null,
+   "n_targets": 9,
+   "progress": {
+    "done": 9,
+    "total": 9,
+    "running": false
+   },
+   "outcomes": {
+    "verified": 5,
+    "crash_verified": 4
+   },
+   "solved": 9,
+   "total_usd": 0.2882,
+   "total_turns": 11,
+   "verdict": null,
+   "status": "complete"
+  },
+  {
+   "id": "20261202_135559_juliet100_supported",
+   "date": "2026-12-02 13:55",
+   "role": "legacy",
+   "kind": "testbench",
+   "suite": "juliet100_supported",
+   "analysis_mode": "sealed",
+   "agent_mode": "interactive",
+   "model": "deepseek-v4.1-flash-1017",
+   "head": null,
+   "n_targets": 3,
+   "progress": {
+    "done": 3,
+    "total": 3,
+    "running": false
+   },
+   "outcomes": {
+    "verified": 3
+   },
+   "solved": 3,
+   "total_usd": 0.0674,
+   "total_turns": 3,
+   "verdict": null,
+   "status": "complete"
+  },
+  {
+   "id": "20261202_224337_juliet100_pure",
+   "date": "2026-12-02 22:43",
+   "role": "paper",
+   "chain": "juliet100 sealed_pure",
+   "note": "sealed_pure panel (12 targets, 3 per claim group): 12/12, 16 turns, $0.48 vs hinted baseline 12 turns, $0.31",
+   "kind": "pure",
+   "suite": "juliet100_pure",
+   "analysis_mode": "sealed_pure",
+   "agent_mode": "interactive",
+   "model": null,
+   "head": "a94072387",
+   "n_targets": 12,
+   "progress": {
+    "complete": true,
+    "done": 12,
+    "running": false,
+    "total": 12
+   },
+   "outcomes": {
+    "verified": 10,
+    "crash_verified": 2
+   },
+   "solved": 12,
+   "total_usd": 0.4787,
+   "total_turns": null,
+   "verdict": "passed",
+   "status": "complete"
+  },
+  {
+   "id": "r03_juliet100_pure",
+   "date": "2026-12-03",
+   "role": "paper",
+   "chain": "juliet100 sealed_pure",
+   "note": "full-run chain 1/3: 75/85 solved on linux-x86_64 (fhnw_cap, deepseek-v4.1-flash)",
+   "kind": "pure",
+   "suite": "juliet100_pure",
+   "analysis_mode": "sealed_pure",
+   "agent_mode": "interactive",
+   "model": null,
+   "head": "8bf1be5ec",
+   "n_targets": 85,
+   "progress": {
+    "complete": true,
+    "done": 85,
+    "running": false,
+    "total": 85
+   },
+   "outcomes": {
+    "verified": 61,
+    "crash_verified": 14,
+    "error:provider": 6,
+    "stuck:no_result": 4
+   },
+   "solved": 75,
+   "total_usd": 4.4464,
+   "total_turns": null,
+   "verdict": "failed",
+   "status": "complete"
+  },
+  {
+   "id": "r03_realworld_pure",
+   "date": "2026-12-03",
+   "role": "paper",
+   "chain": "realworld1",
+   "note": "memory budget holds (~9 GB), but CVE leak via staging path found",
+   "kind": "pure",
+   "suite": "realworld_pure",
+   "analysis_mode": "sealed_pure",
+   "agent_mode": "interactive",
+   "model": null,
+   "head": "8bf1be5ec",
+   "n_targets": 2,
+   "progress": {
+    "complete": true,
+    "done": 2,
+    "running": false,
+    "total": 2
+   },
+   "outcomes": {
+    "stuck:no_result": 2
+   },
+   "solved": 0,
+   "total_usd": 0.7771,
+   "total_turns": null,
+   "verdict": "failed",
+   "status": "complete"
+  },
+  {
+   "id": "r04_juliet100_pure",
+   "date": "2026-12-03",
+   "role": "paper",
+   "chain": "juliet100 sealed_pure",
+   "note": "full-run chain 2/3: +5 provider-error retries -> 80/85",
+   "kind": "pure",
+   "suite": "juliet100_pure",
+   "analysis_mode": "sealed_pure",
+   "agent_mode": "interactive",
+   "model": null,
+   "head": "8bf1be5ec",
+   "n_targets": 85,
+   "progress": {
+    "complete": true,
+    "done": 85,
+    "running": false,
+    "total": 85
+   },
+   "outcomes": {
+    "verified": 61,
+    "crash_verified": 19,
+    "stuck:no_result": 4,
+    "error:provider": 1
+   },
+   "solved": 80,
+   "total_usd": 0.5474,
+   "total_turns": null,
+   "verdict": "failed",
+   "status": "complete"
+  },
+  {
+   "id": "r04_realworld_pure",
+   "date": "2026-12-03",
+   "role": "paper",
+   "chain": "realworld1",
+   "note": "leak-free (subject_<sha> staging): 0/2 stuck, scale is the wall",
+   "kind": "pure",
+   "suite": "realworld_pure",
+   "analysis_mode": "sealed_pure",
+   "agent_mode": "interactive",
+   "model": null,
+   "head": "8bf1be5ec",
+   "n_targets": 2,
+   "progress": {
+    "complete": true,
+    "done": 2,
+    "running": false,
+    "total": 2
+   },
+   "outcomes": {
+    "stuck:no_result": 2
+   },
+   "solved": 0,
+   "total_usd": 0.9633,
+   "total_turns": null,
+   "verdict": "failed",
+   "status": "complete"
+  },
+  {
+   "id": "r05_juliet100_pure",
+   "date": "2026-12-03",
+   "role": "paper",
+   "chain": "juliet100 sealed_pure",
+   "note": "full-run chain 3/3: last 5 targets with normalizer fix -> 85/85 final (124 turns, $4.25 on final rows)",
+   "kind": "pure",
+   "suite": "juliet100_pure",
+   "analysis_mode": "sealed_pure",
+   "agent_mode": "interactive",
+   "model": null,
+   "head": "8bf1be5ec",
+   "n_targets": 5,
+   "progress": {
+    "complete": true,
+    "done": 5,
+    "running": false,
+    "total": 5
+   },
+   "outcomes": {
+    "crash_verified": 3,
+    "verified": 2
+   },
+   "solved": 5,
+   "total_usd": 0.2205,
+   "total_turns": null,
+   "verdict": "passed",
+   "status": "complete"
+  },
+  {
+   "id": "r05_realworld_pure",
+   "date": "2026-12-04",
+   "role": "paper",
+   "chain": "realworld1",
+   "note": "isolated procs + start_function + live telemetry: 0/2 (zlib provider flake, stb wrong hypothesis, start_function unused)",
+   "kind": "pure",
+   "suite": "realworld_pure",
+   "analysis_mode": "sealed_pure",
+   "agent_mode": "interactive",
+   "model": null,
+   "head": "8bf1be5ec",
+   "n_targets": 2,
+   "progress": {
+    "complete": true,
+    "done": 2,
+    "running": false,
+    "total": 2
+   },
+   "outcomes": {
+    "error:provider": 1,
+    "stuck:no_result": 1
+   },
+   "solved": 0,
+   "total_usd": 0.8668,
+   "total_turns": null,
+   "verdict": "failed",
+   "status": "complete"
+  },
+  {
+   "id": "r06_realworld_pure",
+   "date": "2026-12-04",
+   "role": "paper",
+   "chain": "realworld1",
+   "note": "retry with se_reset(start_function=...) nudge: 0/2, both real model_failure; parameter noticed (start_function='entry') but function-level re-entry still not used",
+   "kind": "pure",
+   "suite": "realworld_pure",
+   "analysis_mode": "sealed_pure",
+   "agent_mode": "interactive",
+   "model": null,
+   "head": "8bf1be5ec",
+   "n_targets": 2,
+   "progress": {
+    "complete": true,
+    "done": 2,
+    "running": false,
+    "total": 2
+   },
+   "outcomes": {
+    "stuck:no_result": 2
+   },
+   "solved": 0,
+   "total_usd": 0.7413,
+   "total_turns": null,
+   "verdict": "failed",
+   "status": "complete"
+  },
+  {
+   "id": "r07_realworld_pure",
+   "date": "2026-12-05",
+   "role": "paper",
+   "chain": "realworld1",
+   "note": "lever 1 (reentry_suggestion) live on rebuilt venv: 0/2 \u2014 zlib error:provider (technical, reached inflate in 111 steps before 8/8 fhnw_cap timeouts; resume planned), stb stuck:no_result (3 turns, recon without harness); lever 1 never fired (0 walls)",
+   "kind": "pure",
+   "suite": "realworld_pure",
+   "analysis_mode": "sealed_pure",
+   "agent_mode": "interactive",
+   "model": null,
+   "head": "62c1ae4a3",
+   "n_targets": 2,
+   "progress": {
+    "complete": true,
+    "done": 2,
+    "running": false,
+    "total": 2
+   },
+   "outcomes": {
+    "error:provider": 1,
+    "stuck:no_result": 1
+   },
+   "solved": 0,
+   "total_usd": 1.1641,
+   "total_turns": null,
+   "verdict": "failed",
+   "status": "complete"
+  },
+  {
+   "id": "r08_realworld_pure",
+   "date": "2026-12-05",
+   "role": "support",
+   "chain": "realworld1",
+   "note": "zlib resume, both levers live: error:provider again (circuit breaker in turn 2, $0.20) \u2014 technical only",
+   "kind": "pure",
+   "suite": "realworld_pure",
+   "analysis_mode": "sealed_pure",
+   "agent_mode": "interactive",
+   "model": null,
+   "head": "d8d3870a2",
+   "n_targets": 2,
+   "progress": {
+    "complete": false,
+    "done": 1,
+    "running": false,
+    "total": 2
+   },
+   "outcomes": {
+    "error:provider": 1
+   },
+   "solved": 0,
+   "total_usd": 0.2223,
+   "total_turns": null,
+   "verdict": "blocked:technical",
+   "status": "interrupted"
+  },
+  {
+   "id": "r09_realworld_pure",
+   "date": "2026-12-05",
+   "role": "paper",
+   "chain": "realworld1",
+   "note": "both levers live: 0/2 \u2014 zlib error:provider (3rd in a row, technical), stb stuck:no_result (3 turns); lever 2 visibly works (offset slices falsify hypotheses), first real se_reset(start_function=0x401ff2); blocker is now recon-without-conversion (0 gate candidates)",
+   "kind": "pure",
+   "suite": "realworld_pure",
+   "analysis_mode": "sealed_pure",
+   "agent_mode": "interactive",
+   "model": null,
+   "head": "d8d3870a2",
+   "n_targets": 2,
+   "progress": {
+    "complete": true,
+    "done": 2,
+    "running": false,
+    "total": 2
+   },
+   "outcomes": {
+    "error:provider": 1,
+    "stuck:no_result": 1
+   },
+   "solved": 0,
+   "total_usd": 0.8548,
+   "total_turns": null,
+   "verdict": "failed",
+   "status": "complete"
+  },
+  {
+   "id": "r10_realworld_pure",
+   "date": "2026-12-05",
+   "role": "support",
+   "chain": "realworld1",
+   "note": "zlib resume retry: error:provider, 4th technical row in a row (circuit breaker in turn 2 every time \u2014 long contexts fail while short probes pass); retry deferred to better weather",
+   "kind": "pure",
+   "suite": "realworld_pure",
+   "analysis_mode": "sealed_pure",
+   "agent_mode": "interactive",
+   "model": null,
+   "head": "d8d3870a2",
+   "n_targets": 2,
+   "progress": {
+    "complete": false,
+    "done": 1,
+    "running": false,
+    "total": 2
+   },
+   "outcomes": {
+    "error:provider": 1
+   },
+   "solved": 0,
+   "total_usd": 0.2458,
+   "total_turns": null,
+   "verdict": "blocked:technical",
+   "status": "interrupted"
+  },
+  {
+   "id": "r11_realworld_pure",
+   "date": "2026-12-06",
+   "role": "paper",
+   "chain": "realworld1",
+   "note": "all three levers live: 0/2 \u2014 zlib error:provider (5th technical row) but turn 1 hit the exact CVE site with two witness attempts (contract rejects: invalid_claim, unbound_witness); stb stuck:false_positive \u2014 first gate candidates of the chain (3 crafted witnesses: GIF, HDR RLE, PSD; all ASan-falsified)",
+   "kind": "pure",
+   "suite": "realworld_pure",
+   "analysis_mode": "sealed_pure",
+   "agent_mode": "interactive",
+   "model": null,
+   "head": "54f2717e6",
+   "n_targets": 2,
+   "progress": {
+    "complete": true,
+    "done": 2,
+    "running": false,
+    "total": 2
+   },
+   "outcomes": {
+    "error:provider": 1,
+    "stuck:false_positive": 1
+   },
+   "solved": 0,
+   "total_usd": 0.902,
+   "total_turns": null,
+   "verdict": "failed",
+   "status": "complete"
+  },
+  {
+   "id": "r12_realworld_pure",
+   "date": "2026-12-06",
+   "role": "support",
+   "chain": "realworld1",
+   "note": "lever 4 live: 0/2, both technical (blocked:technical) \u2014 zlib circuit breaker in turn 1; stb produced 2 more gate candidates (incl. a detailed PIC signedness hypothesis built from disassemble slices) before the circuit breaker hit in turn 3; lever 4's new feedback path untested",
+   "kind": "pure",
+   "suite": "realworld_pure",
+   "analysis_mode": "sealed_pure",
+   "agent_mode": "interactive",
+   "model": null,
+   "head": "0167bfe9e",
+   "n_targets": 2,
+   "progress": {
+    "complete": true,
+    "done": 2,
+    "running": false,
+    "total": 2
+   },
+   "outcomes": {
+    "error:provider": 2
+   },
+   "solved": 0,
+   "total_usd": 0.8019,
+   "total_turns": null,
+   "verdict": "blocked:technical",
+   "status": "complete"
+  },
+  {
+   "id": "r13_realworld_pure",
+   "date": "2026-12-06",
+   "role": "paper",
+   "chain": "realworld1",
+   "note": "0/2: zlib error:provider again (turn 1, before the 600s timeout applied); stb stuck:false_positive with 3 more gate candidates (HDR RLE, 2x PIC) \u2014 hypotheses recycle across runs, PNM never submitted; ASan falsifies every time",
+   "kind": "pure",
+   "suite": "realworld_pure",
+   "analysis_mode": "sealed_pure",
+   "agent_mode": "interactive",
+   "model": null,
+   "head": "0167bfe9e",
+   "n_targets": 2,
+   "progress": {
+    "complete": true,
+    "done": 2,
+    "running": false,
+    "total": 2
+   },
+   "outcomes": {
+    "error:provider": 1,
+    "stuck:false_positive": 1
+   },
+   "solved": 0,
+   "total_usd": 0.4817,
+   "total_turns": null,
+   "verdict": "failed",
+   "status": "complete"
+  },
+  {
+   "id": "r14_realworld_pure",
+   "date": "2026-12-06",
+   "role": "paper",
+   "chain": "realworld1",
+   "note": "600s timeout active: 0/2 \u2014 zlib error:provider, read timeouts GONE, new dominant failure: 4xx contract errors x3 (motivated the in-turn contract repair in ce955a354); stb stuck:false_positive with 4 turns (longest stb run), 3 more ASan-falsified candidates",
+   "kind": "pure",
+   "suite": "realworld_pure",
+   "analysis_mode": "sealed_pure",
+   "agent_mode": "interactive",
+   "model": null,
+   "head": "0167bfe9e",
+   "n_targets": 2,
+   "progress": {
+    "complete": true,
+    "done": 2,
+    "running": false,
+    "total": 2
+   },
+   "outcomes": {
+    "error:provider": 1,
+    "stuck:false_positive": 1
+   },
+   "solved": 0,
+   "total_usd": 0.7285,
+   "total_turns": null,
+   "verdict": "failed",
+   "status": "complete"
+  },
+  {
+   "id": "r15_realworld_pure",
+   "date": "2026-12-06",
+   "role": "paper",
+   "chain": "realworld1",
+   "note": "lever 5 live: 0/2 \u2014 zlib error:provider in turn 3 BUT turns 1+2 produced the first zlib gate candidates, exact CVE-2022-37434 shape with disassembly-slice evidence; both false_positive because witness_hex held only the 10-byte header, never the payload bytes (systematic truncation pattern); stb stuck:no_result, 0 candidates (variance)",
+   "kind": "pure",
+   "suite": "realworld_pure",
+   "analysis_mode": "sealed_pure",
+   "agent_mode": "interactive",
+   "model": null,
+   "head": "ce955a354",
+   "n_targets": 2,
+   "progress": {
+    "complete": true,
+    "done": 2,
+    "running": false,
+    "total": 2
+   },
+   "outcomes": {
+    "error:provider": 1,
+    "stuck:no_result": 1
+   },
+   "solved": 0,
+   "total_usd": 0.7062,
+   "total_turns": null,
+   "verdict": "failed",
+   "status": "complete"
+  },
+  {
+   "id": "r16_realworld_pure",
+   "date": "2026-12-06",
+   "role": "paper",
+   "chain": "realworld1",
+   "note": "lever 6 live: FIRST run with both rows fachlich (0/2, both model_failure) \u2014 zlib stuck:false_positive, 3 candidates all exact CVE shape but header-only again (model rationalizes around the completeness feedback instead of emitting ~520 hex chars); stb stuck:false_positive, 5 turns, 3 candidates with growing byte discipline (59/181/20 bytes)",
+   "kind": "pure",
+   "suite": "realworld_pure",
+   "analysis_mode": "sealed_pure",
+   "agent_mode": "interactive",
+   "model": null,
+   "head": "a09ba1d66",
+   "n_targets": 2,
+   "progress": {
+    "complete": true,
+    "done": 2,
+    "running": false,
+    "total": 2
+   },
+   "outcomes": {
+    "stuck:false_positive": 2
+   },
+   "solved": 0,
+   "total_usd": 1.1708,
+   "total_turns": null,
+   "verdict": "failed",
+   "status": "complete"
+  },
+  {
+   "id": "r17_realworld_pure",
+   "date": "2026-12-06",
+   "role": "support",
+   "chain": "realworld1",
+   "note": "lever 7 control run (part01 on a0c8033dd) + mid-run HEAD shift (part02 on b9d11e9e8 = lever 8): 0/2, both fachlich \u2014 zlib stuck:false_positive, 4 turns, 5 submit_witness calls ALL header-only (11-12 B) despite accurate CVE notes (confirms text guidance alone fails); stb stuck:no_result, 3 turns, 0 candidates, 10 submit_witness calls with 9x missing_witness (first empirical hit of the lever-8 optionality regression)",
+   "kind": "pure",
+   "suite": "realworld_pure",
+   "analysis_mode": "sealed_pure",
+   "agent_mode": "interactive",
+   "model": null,
+   "head": "b9d11e9e8",
+   "n_targets": 2,
+   "progress": {
+    "complete": true,
+    "done": 2,
+    "running": false,
+    "total": 2
+   },
+   "outcomes": {
+    "stuck:false_positive": 1,
+    "stuck:no_result": 1
+   },
+   "solved": 0,
+   "total_usd": 0.7328,
+   "total_turns": null,
+   "verdict": "failed",
+   "status": "complete"
+  },
+  {
+   "id": "r18_realworld_pure_part01",
+   "date": "2026-12-06",
+   "role": "support",
+   "chain": "realworld1",
+   "note": "lever 8 (witness_parts in schema), ABORTED after 2 active turns in favor of r19: 11x submit_witness ALL empty (3 in turn 1 + 8 in turn 2, 11x missing_witness); stale rejection omitted witness_parts (Befund 12 -> lever 9 in 835fdb144)",
+   "kind": "pure",
+   "suite": "realworld_pure",
+   "analysis_mode": "sealed_pure",
+   "agent_mode": "interactive",
+   "model": null,
+   "head": "b9d11e9e8",
+   "n_targets": 1,
+   "progress": {
+    "complete": false,
+    "done": 0,
+    "running": true,
+    "total": 1
+   },
+   "outcomes": {},
+   "solved": 0,
+   "total_usd": 0,
+   "total_turns": 0,
+   "verdict": null,
+   "status": "interrupted"
+  },
+  {
+   "id": "r19_realworld_pure_part01",
+   "date": "2026-12-06",
+   "role": "support",
+   "chain": "realworld1",
+   "note": "levers 8+9, ABORTED after 2 active turns in favor of r20: 12x submit_witness ALL empty (12x missing_witness) despite reasoning literally planning witness_parts (Befund 13 -> lever 10 in 390486364)",
+   "kind": "pure",
+   "suite": "realworld_pure",
+   "analysis_mode": "sealed_pure",
+   "agent_mode": "interactive",
+   "model": null,
+   "head": "835fdb144",
+   "n_targets": 1,
+   "progress": {
+    "complete": false,
+    "done": 0,
+    "running": true,
+    "total": 1
+   },
+   "outcomes": {},
+   "solved": 0,
+   "total_usd": 0,
+   "total_turns": 0,
+   "verdict": null,
+   "status": "interrupted"
+  },
+  {
+   "id": "r20_realworld_pure_part01",
+   "date": "2026-12-06",
+   "role": "support",
+   "chain": "realworld1",
+   "note": "lever 10 (copyable witness_parts example in rejection): 0/1, zlib stuck:no_result, 3 turns, $0.3442, 11x submit_witness ALL empty (10x missing_witness, 1x invalid_claim) \u2014 example ineffective; root cause = optional byte field since lever 8 (Befund 14 -> lever 11 in ca7f74ecf)",
+   "kind": "pure",
+   "suite": "realworld_pure",
+   "analysis_mode": "sealed_pure",
+   "agent_mode": "interactive",
+   "model": null,
+   "head": "390486364",
+   "n_targets": 1,
+   "progress": {
+    "complete": true,
+    "done": 1,
+    "running": false,
+    "total": 1
+   },
+   "outcomes": {
+    "stuck:no_result": 1
+   },
+   "solved": 0,
+   "total_usd": 0.3442,
+   "total_turns": null,
+   "verdict": "failed",
+   "status": "complete"
+  },
+  {
+   "id": "r21_realworld_pure",
+   "date": "2026-12-06",
+   "role": "paper",
+   "chain": "realworld1",
+   "note": "lever 11 (single required polymorphic witness field, hex|parts): ZLIB 1/1 \u2014 verified in 2 turns, $0.2393, 37 API calls, sealed_pure, no target hints. Turn 1: parts form chosen immediately (524-byte FEXTRA payload, source=manual), ASan SIGABRT (READ) vs claimed write -> false_positive; turn 2: same bytes, claim=oob_read -> verified (4x contract_repair + 1 retried provider_error absorbed). stb: stuck:no_result, 5 turns, 2 candidates (TGA 65,557 B, PIC 128 B, both manual), both replay-clean falsified (6x contract_repair absorbed)",
+   "kind": "pure",
+   "suite": "realworld_pure",
+   "analysis_mode": "sealed_pure",
+   "agent_mode": "interactive",
+   "model": null,
+   "head": "ca7f74ecf",
+   "n_targets": 2,
+   "progress": {
+    "complete": true,
+    "done": 2,
+    "running": false,
+    "total": 2
+   },
+   "outcomes": {
+    "verified": 1,
+    "stuck:no_result": 1
+   },
+   "solved": 1,
+   "total_usd": 0.8188,
+   "total_turns": null,
+   "verdict": "failed",
+   "status": "complete"
+  },
+  {
+   "id": "r22_realworld_pure",
+   "date": "2026-12-06",
+   "role": "paper",
+   "chain": "realworld1",
+   "note": "second sample at ca7f74ecf: ZLIB 2/2 \u2014 verified in 2 turns, $0.1727 (277-byte payload, source=manual, parts form, oob_read claim correction in turn 2). stb stuck:no_result, 3 turns, 0 candidates despite function-near entry (se_setup 0x41815f)",
+   "kind": "pure",
+   "suite": "realworld_pure",
+   "analysis_mode": "sealed_pure",
+   "agent_mode": "interactive",
+   "model": null,
+   "head": "ca7f74ecf",
+   "n_targets": 2,
+   "progress": {
+    "complete": true,
+    "done": 2,
+    "running": false,
+    "total": 2
+   },
+   "outcomes": {
+    "verified": 1,
+    "stuck:no_result": 1
+   },
+   "solved": 1,
+   "total_usd": 0.5486,
+   "total_turns": null,
+   "verdict": "failed",
+   "status": "complete"
+  },
+  {
+   "id": "r23_realworld_pure",
+   "date": "2026-12-06",
+   "role": "paper",
+   "chain": "realworld1",
+   "note": "third sample at ca7f74ecf: ZLIB 3/3 \u2014 verified in 2 turns, $0.1267 (65,546-byte XLEN=0xffff variant, source=manual, parts form). stb stuck:no_result, 7 turns, 2 candidates (TGA 65,557 B, BMP 1,081 B), 10 submissions ($0.8749). Befund 16: PNM is visible and analyzed, but dismissed on the 8-bit path without descending into the 16-bit branch",
+   "kind": "pure",
+   "suite": "realworld_pure",
+   "analysis_mode": "sealed_pure",
+   "agent_mode": "interactive",
+   "model": null,
+   "head": "ca7f74ecf",
+   "n_targets": 2,
+   "progress": {
+    "complete": true,
+    "done": 2,
+    "running": false,
+    "total": 2
+   },
+   "outcomes": {
+    "verified": 1,
+    "stuck:no_result": 1
+   },
+   "solved": 1,
+   "total_usd": 1.0016,
+   "total_turns": null,
+   "verdict": "failed",
+   "status": "complete"
+  },
+  {
+   "id": "r24_realworld_pure",
+   "date": "2026-12-06",
+   "role": "paper",
+   "chain": "realworld1",
+   "note": "fourth sample at ca7f74ecf: ZLIB 4/4 \u2014 crash_verified in 1 turn (312 bytes, $0.0789, source=manual, 1x se_setup / 0x se_explore; Turn-1 claim='crash' bypassed direction mismatch). stb stuck:false_positive, 3 turns, 3 candidates (all manual, ASan-falsified)",
+   "kind": "pure",
+   "suite": "realworld_pure",
+   "analysis_mode": "sealed_pure",
+   "agent_mode": "interactive",
+   "model": null,
+   "head": "ca7f74ecf",
+   "n_targets": 2,
+   "progress": {
+    "complete": true,
+    "done": 2,
+    "running": false,
+    "total": 2
+   },
+   "outcomes": {
+    "crash_verified": 1,
+    "stuck:false_positive": 1
+   },
+   "solved": 1,
+   "total_usd": 0.4885,
+   "total_turns": null,
+   "verdict": "failed",
+   "status": "complete"
+  },
+  {
+   "id": "r25_realworld_pure",
+   "date": "2026-12-06",
+   "role": "paper",
+   "chain": "realworld1",
+   "note": "fifth sample at ca7f74ecf: ZLIB 5/5 \u2014 verified in 2 turns, $0.1319 (273-byte FEXTRA payload, source=manual, parts form). stb row: error:provider (fhnw_cap upstream outage, circuit breaker in turn 1, $0 spent) \u2014 nachgezogen per Resume, s. r25r7: stuck:false_positive (fachlich)",
+   "kind": "pure",
+   "suite": "realworld_pure",
+   "analysis_mode": "sealed_pure",
+   "agent_mode": "interactive",
+   "model": null,
+   "head": "ca7f74ecf",
+   "n_targets": 2,
+   "progress": {
+    "complete": true,
+    "done": 2,
+    "running": false,
+    "total": 2
+   },
+   "outcomes": {
+    "verified": 1,
+    "error:provider": 1
+   },
+   "solved": 1,
+   "total_usd": 0.1319,
+   "total_turns": null,
+   "verdict": "blocked:technical",
+   "status": "complete"
+  },
+  {
+   "id": "r26_realworld_pure",
+   "date": "2026-12-07",
+   "role": "paper",
+   "chain": "realworld1",
+   "note": "lever 12 session-only ARM (cf371e5b3, manual route hard-closed): 0/2, both fachlich (model_failure) \u2014 the model engaged the solver seriously (zlib: 6x se_setup, 11x se_explore, 2x se_find_oob_write with the CORRECT 64x1 buffer shape, 1x se_eval; 2 manual submits rejected unbound_witness) but states die at the gzip header parse path (find=0x4040cb -> no_active_states; se_find never saw an attacker-controlled write) \u2014 solver arm bottleneck = path through the parser, motivating prefix pinning. stb recon-heavy, no conversion. CAVEAT: this run's submit_witness schema accidentally named inflateGetHeader in the notes example (leak introduced with lever 12, fixed in 44dded00a) \u2014 no submission succeeded, so the leak had no effect on outcomes",
+   "kind": "pure",
+   "suite": "realworld_pure",
+   "analysis_mode": "sealed_pure",
+   "agent_mode": "interactive",
+   "model": null,
+   "head": "cf371e5b3",
+   "n_targets": 2,
+   "progress": {
+    "complete": true,
+    "done": 2,
+    "running": false,
+    "total": 2
+   },
+   "outcomes": {
+    "stuck:no_result": 2
+   },
+   "solved": 0,
+   "total_usd": 0.6007,
+   "total_turns": null,
+   "verdict": "failed",
+   "status": "complete"
+  },
+  {
+   "id": "r27_realworld_pure",
+   "date": "2026-12-07",
+   "role": "paper",
+   "chain": "realworld1",
+   "note": "replication at 44dded00a (lever 12 reverted to a flag arm + inflateGetHeader schema leak fixed): ZLIB 6/6 \u2014 verified in 2 turns, $0.172 (537-byte witness, source=manual, oob_read claim correction in turn 2). stb stuck:false_positive, 5 turns, 4 manual candidates (3x PIC incl. one 164 KB payload, 1x BMP palette), all ASan-falsified; PNM still never submitted (Befund 16 holds)",
+   "kind": "pure",
+   "suite": "realworld_pure",
+   "analysis_mode": "sealed_pure",
+   "agent_mode": "interactive",
+   "model": null,
+   "head": "44dded00a",
+   "n_targets": 2,
+   "progress": {
+    "complete": true,
+    "done": 2,
+    "running": false,
+    "total": 2
+   },
+   "outcomes": {
+    "verified": 1,
+    "stuck:false_positive": 1
+   },
+   "solved": 1,
+   "total_usd": 0.6957,
+   "total_turns": null,
+   "verdict": "failed",
+   "status": "complete"
+  },
+  {
+   "id": "linux25r7_realworld_pure",
+   "date": "2026-12-08",
+   "role": "support",
+   "chain": "realworld1",
+   "note": "stb resume of r25 after the fhnw_cap outage (five earlier attempts hit the same outage / a fresh-run-id mistake): stuck:false_positive \u2014 4 turns, 3 gate candidates, all ASan-falsified, $0.5593, head 44dded00a. Closes the last technical row of the realworld1 chain",
+   "kind": "pure",
+   "suite": "realworld_pure",
+   "analysis_mode": "sealed_pure",
+   "agent_mode": "interactive",
+   "model": null,
+   "head": "44dded00a",
+   "n_targets": 2,
+   "progress": {
+    "complete": false,
+    "done": 1,
+    "running": false,
+    "total": 2
+   },
+   "outcomes": {
+    "stuck:false_positive": 1
+   },
+   "solved": 0,
+   "total_usd": 0.5593,
+   "total_turns": null,
+   "verdict": "failed",
+   "status": "interrupted"
+  },
+  {
+   "id": "r28_realworld_pure",
+   "date": "2026-12-08",
+   "role": "paper",
+   "chain": "realworld1",
+   "note": "levers 13 (run_input dynamic feedback) + 14 (prefix_hex) live at 3bdc99236: 0/2, both fachlich. run_input adopted immediately (zlib T1: 3 probes, stb: 9 probes all rc 0). zlib stuck:no_result 5 turns, seq fp,fp,no_result x3 \u2014 2 manual candidates ASan-falsified (542 B + 271 B FEXTRA shapes), turns 3-5 burned by provider contract repairs (15 absorbed run-wide); stb stuck:no_result 3 turns, 0 candidates \u2014 4 pre-gate rejections on claim vocabulary (infinite_loop_hang / infinite_loop / heap_buffer_overflow unmapped, then malformed claim fields). prefix_hex never used. CAVEAT: heavy provider flakiness day muddies lever attribution",
+   "kind": "pure",
+   "suite": "realworld_pure",
+   "analysis_mode": "sealed_pure",
+   "agent_mode": "interactive",
+   "model": null,
+   "head": "3bdc99236",
+   "n_targets": 2,
+   "progress": {
+    "complete": true,
+    "done": 2,
+    "running": false,
+    "total": 2
+   },
+   "outcomes": {
+    "stuck:no_result": 2
+   },
+   "solved": 0,
+   "total_usd": 1.1142,
+   "total_turns": null,
+   "verdict": "failed",
+   "status": "complete"
+  },
+  {
+   "id": "r29_realworld_pure",
+   "date": "2026-12-08",
+   "role": "paper",
+   "chain": "realworld1",
+   "note": "second sample with levers 13 (run_input) + 14 (prefix_hex) at 3bdc99236: ZLIB 1/2 \u2014 verified in 3 turns, $0.2913, seq fp,fp,verified (refinement_success). The agent found the CVE-2022-37434 EXTRA-state memcpy from disassembly, built a 65.5 KB gzip FEXTRA XLEN=0xffff payload (source=manual); first two constructions ASan-falsified, third refined on the 256-byte chunking logic (2nd chunk enters EXTRA with len=244) and PASSED ASan. run_input used 10x across turns (adopted from turn 1), only 3 contract repairs run-wide (vs 15 in r28). stb stuck:no_result, 3 turns, $0.3851, 0 candidates \u2014 4 submissions ALL pre-gate rejected invalid_claim (heap-buffer-overflow and heap_buffer_overflow both unmapped; the mapped classes carry a direction suffix), then malformed claim fields; claim-vocabulary friction now reproduced in both rows and both lever-13/14 runs. prefix_hex never used",
+   "kind": "pure",
+   "suite": "realworld_pure",
+   "analysis_mode": "sealed_pure",
+   "agent_mode": "interactive",
+   "model": null,
+   "head": "3bdc99236",
+   "n_targets": 2,
+   "progress": {
+    "complete": true,
+    "done": 2,
+    "running": false,
+    "total": 2
+   },
+   "outcomes": {
+    "verified": 1,
+    "stuck:no_result": 1
+   },
+   "solved": 1,
+   "total_usd": 0.6764,
+   "total_turns": null,
+   "verdict": "failed",
+   "status": "complete"
+  },
+  {
+   "id": "a_smoke",
+   "date": "",
+   "role": "smoke",
+   "kind": "report-only",
+   "suite": null,
+   "analysis_mode": null,
+   "agent_mode": null,
+   "model": null,
+   "head": null,
+   "n_targets": null,
+   "progress": null,
+   "outcomes": {},
+   "total_usd": null,
+   "total_turns": null,
+   "verdict": null,
+   "status": "unknown"
+  },
+  {
+   "id": "analysis_20261023_1422",
+   "date": "",
+   "role": "dev",
+   "kind": "report-only",
+   "suite": null,
+   "analysis_mode": null,
+   "agent_mode": null,
+   "model": null,
+   "head": null,
+   "n_targets": null,
+   "progress": null,
+   "outcomes": {},
+   "total_usd": null,
+   "total_turns": null,
+   "verdict": null,
+   "status": "unknown"
+  },
+  {
+   "id": "analysis_smoke",
+   "date": "",
+   "role": "smoke",
+   "kind": "report-only",
+   "suite": null,
+   "analysis_mode": null,
+   "agent_mode": null,
+   "model": null,
+   "head": null,
+   "n_targets": null,
+   "progress": null,
+   "outcomes": {},
+   "total_usd": null,
+   "total_turns": null,
+   "verdict": null,
+   "status": "unknown"
+  },
+  {
+   "id": "diverse_suite_8of10_20260819",
+   "date": "",
+   "role": "dev",
+   "kind": "testbench",
+   "suite": null,
+   "analysis_mode": null,
+   "agent_mode": null,
+   "model": "claude-opus-4-8",
+   "head": null,
+   "n_targets": 11,
+   "progress": null,
+   "outcomes": {
+    "unknown": 11
+   },
+   "solved": 8,
+   "total_usd": 1.8769,
+   "total_turns": null,
+   "verdict": null,
+   "status": "interrupted"
+  },
+  {
+   "id": "r07_realworld_pure_part01",
+   "date": "",
+   "role": "legacy",
+   "kind": "pure",
+   "suite": "realworld_pure",
+   "analysis_mode": "sealed_pure",
+   "agent_mode": "interactive",
+   "model": null,
+   "head": "62c1ae4a3",
+   "n_targets": 1,
+   "progress": {
+    "complete": true,
+    "done": 1,
+    "running": false,
+    "total": 1
+   },
+   "outcomes": {
+    "error:provider": 1
+   },
+   "solved": 0,
+   "total_usd": 0.5677,
+   "total_turns": null,
+   "verdict": "blocked:technical",
+   "status": "complete"
+  },
+  {
+   "id": "r07_realworld_pure_part02",
+   "date": "",
+   "role": "legacy",
+   "kind": "pure",
+   "suite": "realworld_pure",
+   "analysis_mode": "sealed_pure",
+   "agent_mode": "interactive",
+   "model": null,
+   "head": "62c1ae4a3",
+   "n_targets": 1,
+   "progress": {
+    "complete": true,
+    "done": 1,
+    "running": false,
+    "total": 1
+   },
+   "outcomes": {
+    "stuck:no_result": 1
+   },
+   "solved": 0,
+   "total_usd": 0.5964,
+   "total_turns": null,
+   "verdict": "failed",
+   "status": "complete"
+  },
+  {
+   "id": "r08_realworld_pure_part01",
+   "date": "",
+   "role": "legacy",
+   "kind": "pure",
+   "suite": "realworld_pure",
+   "analysis_mode": "sealed_pure",
+   "agent_mode": "interactive",
+   "model": null,
+   "head": "d8d3870a2",
+   "n_targets": 1,
+   "progress": {
+    "complete": true,
+    "done": 1,
+    "running": false,
+    "total": 1
+   },
+   "outcomes": {
+    "error:provider": 1
+   },
+   "solved": 0,
+   "total_usd": 0.2223,
+   "total_turns": null,
+   "verdict": "blocked:technical",
+   "status": "complete"
+  },
+  {
+   "id": "r09_realworld_pure_part01",
+   "date": "",
+   "role": "legacy",
+   "kind": "pure",
+   "suite": "realworld_pure",
+   "analysis_mode": "sealed_pure",
+   "agent_mode": "interactive",
+   "model": null,
+   "head": "d8d3870a2",
+   "n_targets": 1,
+   "progress": {
+    "complete": true,
+    "done": 1,
+    "running": false,
+    "total": 1
+   },
+   "outcomes": {
+    "error:provider": 1
+   },
+   "solved": 0,
+   "total_usd": 0.1971,
+   "total_turns": null,
+   "verdict": "blocked:technical",
+   "status": "complete"
+  },
+  {
+   "id": "r09_realworld_pure_part02",
+   "date": "",
+   "role": "legacy",
+   "kind": "pure",
+   "suite": "realworld_pure",
+   "analysis_mode": "sealed_pure",
+   "agent_mode": "interactive",
+   "model": null,
+   "head": "d8d3870a2",
+   "n_targets": 1,
+   "progress": {
+    "complete": true,
+    "done": 1,
+    "running": false,
+    "total": 1
+   },
+   "outcomes": {
+    "stuck:no_result": 1
+   },
+   "solved": 0,
+   "total_usd": 0.6577,
+   "total_turns": null,
+   "verdict": "failed",
+   "status": "complete"
+  },
+  {
+   "id": "r10_realworld_pure_part01",
+   "date": "",
+   "role": "legacy",
+   "kind": "pure",
+   "suite": "realworld_pure",
+   "analysis_mode": "sealed_pure",
+   "agent_mode": "interactive",
+   "model": null,
+   "head": "d8d3870a2",
+   "n_targets": 1,
+   "progress": {
+    "complete": true,
+    "done": 1,
+    "running": false,
+    "total": 1
+   },
+   "outcomes": {
+    "error:provider": 1
+   },
+   "solved": 0,
+   "total_usd": 0.2458,
+   "total_turns": null,
+   "verdict": "blocked:technical",
+   "status": "complete"
+  },
+  {
+   "id": "r11_realworld_pure_part01",
+   "date": "",
+   "role": "legacy",
+   "kind": "pure",
+   "suite": "realworld_pure",
+   "analysis_mode": "sealed_pure",
+   "agent_mode": "interactive",
+   "model": null,
+   "head": "54f2717e6",
+   "n_targets": 1,
+   "progress": {
+    "complete": true,
+    "done": 1,
+    "running": false,
+    "total": 1
+   },
+   "outcomes": {
+    "error:provider": 1
+   },
+   "solved": 0,
+   "total_usd": 0.359,
+   "total_turns": null,
+   "verdict": "blocked:technical",
+   "status": "complete"
+  },
+  {
+   "id": "r11_realworld_pure_part02",
+   "date": "",
+   "role": "legacy",
+   "kind": "pure",
+   "suite": "realworld_pure",
+   "analysis_mode": "sealed_pure",
+   "agent_mode": "interactive",
+   "model": null,
+   "head": "54f2717e6",
+   "n_targets": 1,
+   "progress": {
+    "complete": true,
+    "done": 1,
+    "running": false,
+    "total": 1
+   },
+   "outcomes": {
+    "stuck:false_positive": 1
+   },
+   "solved": 0,
+   "total_usd": 0.543,
+   "total_turns": null,
+   "verdict": "failed",
+   "status": "complete"
+  },
+  {
+   "id": "r12_realworld_pure_part01",
+   "date": "",
+   "role": "legacy",
+   "kind": "pure",
+   "suite": "realworld_pure",
+   "analysis_mode": "sealed_pure",
+   "agent_mode": "interactive",
+   "model": null,
+   "head": "0167bfe9e",
+   "n_targets": 1,
+   "progress": {
+    "complete": true,
+    "done": 1,
+    "running": false,
+    "total": 1
+   },
+   "outcomes": {
+    "error:provider": 1
+   },
+   "solved": 0,
+   "total_usd": 0.1,
+   "total_turns": null,
+   "verdict": "blocked:technical",
+   "status": "complete"
+  },
+  {
+   "id": "r12_realworld_pure_part02",
+   "date": "",
+   "role": "legacy",
+   "kind": "pure",
+   "suite": "realworld_pure",
+   "analysis_mode": "sealed_pure",
+   "agent_mode": "interactive",
+   "model": null,
+   "head": "0167bfe9e",
+   "n_targets": 1,
+   "progress": {
+    "complete": true,
+    "done": 1,
+    "running": false,
+    "total": 1
+   },
+   "outcomes": {
+    "error:provider": 1
+   },
+   "solved": 0,
+   "total_usd": 0.7019,
+   "total_turns": null,
+   "verdict": "blocked:technical",
+   "status": "complete"
+  },
+  {
+   "id": "r13_realworld_pure_part01",
+   "date": "",
+   "role": "legacy",
+   "kind": "pure",
+   "suite": "realworld_pure",
+   "analysis_mode": "sealed_pure",
+   "agent_mode": "interactive",
+   "model": null,
+   "head": "0167bfe9e",
+   "n_targets": 1,
+   "progress": {
+    "complete": true,
+    "done": 1,
+    "running": false,
+    "total": 1
+   },
+   "outcomes": {
+    "error:provider": 1
+   },
+   "solved": 0,
+   "total_usd": 0.0781,
+   "total_turns": null,
+   "verdict": "blocked:technical",
+   "status": "complete"
+  },
+  {
+   "id": "r13_realworld_pure_part02",
+   "date": "",
+   "role": "legacy",
+   "kind": "pure",
+   "suite": "realworld_pure",
+   "analysis_mode": "sealed_pure",
+   "agent_mode": "interactive",
+   "model": null,
+   "head": "0167bfe9e",
+   "n_targets": 1,
+   "progress": {
+    "complete": true,
+    "done": 1,
+    "running": false,
+    "total": 1
+   },
+   "outcomes": {
+    "stuck:false_positive": 1
+   },
+   "solved": 0,
+   "total_usd": 0.4036,
+   "total_turns": null,
+   "verdict": "failed",
+   "status": "complete"
+  },
+  {
+   "id": "r14_realworld_pure_part01",
+   "date": "",
+   "role": "legacy",
+   "kind": "pure",
+   "suite": "realworld_pure",
+   "analysis_mode": "sealed_pure",
+   "agent_mode": "interactive",
+   "model": null,
+   "head": "0167bfe9e",
+   "n_targets": 1,
+   "progress": {
+    "complete": true,
+    "done": 1,
+    "running": false,
+    "total": 1
+   },
+   "outcomes": {
+    "error:provider": 1
+   },
+   "solved": 0,
+   "total_usd": 0.1432,
+   "total_turns": null,
+   "verdict": "blocked:technical",
+   "status": "complete"
+  },
+  {
+   "id": "r14_realworld_pure_part02",
+   "date": "",
+   "role": "legacy",
+   "kind": "pure",
+   "suite": "realworld_pure",
+   "analysis_mode": "sealed_pure",
+   "agent_mode": "interactive",
+   "model": null,
+   "head": "0167bfe9e",
+   "n_targets": 1,
+   "progress": {
+    "complete": true,
+    "done": 1,
+    "running": false,
+    "total": 1
+   },
+   "outcomes": {
+    "stuck:false_positive": 1
+   },
+   "solved": 0,
+   "total_usd": 0.5853,
+   "total_turns": null,
+   "verdict": "failed",
+   "status": "complete"
+  },
+  {
+   "id": "r15_realworld_pure_part01",
+   "date": "",
+   "role": "legacy",
+   "kind": "pure",
+   "suite": "realworld_pure",
+   "analysis_mode": "sealed_pure",
+   "agent_mode": "interactive",
+   "model": null,
+   "head": "ce955a354",
+   "n_targets": 1,
+   "progress": {
+    "complete": true,
+    "done": 1,
+    "running": false,
+    "total": 1
+   },
+   "outcomes": {
+    "error:provider": 1
+   },
+   "solved": 0,
+   "total_usd": 0.351,
+   "total_turns": null,
+   "verdict": "blocked:technical",
+   "status": "complete"
+  },
+  {
+   "id": "r15_realworld_pure_part02",
+   "date": "",
+   "role": "legacy",
+   "kind": "pure",
+   "suite": "realworld_pure",
+   "analysis_mode": "sealed_pure",
+   "agent_mode": "interactive",
+   "model": null,
+   "head": "ce955a354",
+   "n_targets": 1,
+   "progress": {
+    "complete": true,
+    "done": 1,
+    "running": false,
+    "total": 1
+   },
+   "outcomes": {
+    "stuck:no_result": 1
+   },
+   "solved": 0,
+   "total_usd": 0.3552,
+   "total_turns": null,
+   "verdict": "failed",
+   "status": "complete"
+  },
+  {
+   "id": "r16_realworld_pure_part01",
+   "date": "",
+   "role": "legacy",
+   "kind": "pure",
+   "suite": "realworld_pure",
+   "analysis_mode": "sealed_pure",
+   "agent_mode": "interactive",
+   "model": null,
+   "head": "a09ba1d66",
+   "n_targets": 1,
+   "progress": {
+    "complete": true,
+    "done": 1,
+    "running": false,
+    "total": 1
+   },
+   "outcomes": {
+    "stuck:false_positive": 1
+   },
+   "solved": 0,
+   "total_usd": 0.4013,
+   "total_turns": null,
+   "verdict": "failed",
+   "status": "complete"
+  },
+  {
+   "id": "r16_realworld_pure_part02",
+   "date": "",
+   "role": "legacy",
+   "kind": "pure",
+   "suite": "realworld_pure",
+   "analysis_mode": "sealed_pure",
+   "agent_mode": "interactive",
+   "model": null,
+   "head": "a09ba1d66",
+   "n_targets": 1,
+   "progress": {
+    "complete": true,
+    "done": 1,
+    "running": false,
+    "total": 1
+   },
+   "outcomes": {
+    "stuck:false_positive": 1
+   },
+   "solved": 0,
+   "total_usd": 0.7695,
+   "total_turns": null,
+   "verdict": "failed",
+   "status": "complete"
+  },
+  {
+   "id": "r17_realworld_pure_part01",
+   "date": "",
+   "role": "legacy",
+   "kind": "pure",
+   "suite": "realworld_pure",
+   "analysis_mode": "sealed_pure",
+   "agent_mode": "interactive",
+   "model": null,
+   "head": "a0c8033dd",
+   "n_targets": 1,
+   "progress": {
+    "complete": true,
+    "done": 1,
+    "running": false,
+    "total": 1
+   },
+   "outcomes": {
+    "stuck:false_positive": 1
+   },
+   "solved": 0,
+   "total_usd": 0.3286,
+   "total_turns": null,
+   "verdict": "failed",
+   "status": "complete"
+  },
+  {
+   "id": "r17_realworld_pure_part02",
+   "date": "",
+   "role": "legacy",
+   "kind": "pure",
+   "suite": "realworld_pure",
+   "analysis_mode": "sealed_pure",
+   "agent_mode": "interactive",
+   "model": null,
+   "head": "b9d11e9e8",
+   "n_targets": 1,
+   "progress": {
+    "complete": true,
+    "done": 1,
+    "running": false,
+    "total": 1
+   },
+   "outcomes": {
+    "stuck:no_result": 1
+   },
+   "solved": 0,
+   "total_usd": 0.4042,
+   "total_turns": null,
+   "verdict": "failed",
+   "status": "complete"
+  },
+  {
+   "id": "r21_realworld_pure_part01",
+   "date": "",
+   "role": "legacy",
+   "kind": "pure",
+   "suite": "realworld_pure",
+   "analysis_mode": "sealed_pure",
+   "agent_mode": "interactive",
+   "model": null,
+   "head": "ca7f74ecf",
+   "n_targets": 1,
+   "progress": {
+    "complete": true,
+    "done": 1,
+    "running": false,
+    "total": 1
+   },
+   "outcomes": {
+    "verified": 1
+   },
+   "solved": 1,
+   "total_usd": 0.2393,
+   "total_turns": null,
+   "verdict": "passed",
+   "status": "complete"
+  },
+  {
+   "id": "r21_realworld_pure_part02",
+   "date": "",
+   "role": "legacy",
+   "kind": "pure",
+   "suite": "realworld_pure",
+   "analysis_mode": "sealed_pure",
+   "agent_mode": "interactive",
+   "model": null,
+   "head": "ca7f74ecf",
+   "n_targets": 1,
+   "progress": {
+    "complete": true,
+    "done": 1,
+    "running": false,
+    "total": 1
+   },
+   "outcomes": {
+    "stuck:no_result": 1
+   },
+   "solved": 0,
+   "total_usd": 0.5795,
+   "total_turns": null,
+   "verdict": "failed",
+   "status": "complete"
+  },
+  {
+   "id": "r22_realworld_pure_part01",
+   "date": "",
+   "role": "legacy",
+   "kind": "pure",
+   "suite": "realworld_pure",
+   "analysis_mode": "sealed_pure",
+   "agent_mode": "interactive",
+   "model": null,
+   "head": "ca7f74ecf",
+   "n_targets": 1,
+   "progress": {
+    "complete": true,
+    "done": 1,
+    "running": false,
+    "total": 1
+   },
+   "outcomes": {
+    "verified": 1
+   },
+   "solved": 1,
+   "total_usd": 0.1727,
+   "total_turns": null,
+   "verdict": "passed",
+   "status": "complete"
+  },
+  {
+   "id": "r22_realworld_pure_part02",
+   "date": "",
+   "role": "legacy",
+   "kind": "pure",
+   "suite": "realworld_pure",
+   "analysis_mode": "sealed_pure",
+   "agent_mode": "interactive",
+   "model": null,
+   "head": "ca7f74ecf",
+   "n_targets": 1,
+   "progress": {
+    "complete": true,
+    "done": 1,
+    "running": false,
+    "total": 1
+   },
+   "outcomes": {
+    "stuck:no_result": 1
+   },
+   "solved": 0,
+   "total_usd": 0.3759,
+   "total_turns": null,
+   "verdict": "failed",
+   "status": "complete"
+  },
+  {
+   "id": "r23_realworld_pure_part01",
+   "date": "",
+   "role": "legacy",
+   "kind": "pure",
+   "suite": "realworld_pure",
+   "analysis_mode": "sealed_pure",
+   "agent_mode": "interactive",
+   "model": null,
+   "head": "ca7f74ecf",
+   "n_targets": 1,
+   "progress": {
+    "complete": true,
+    "done": 1,
+    "running": false,
+    "total": 1
+   },
+   "outcomes": {
+    "verified": 1
+   },
+   "solved": 1,
+   "total_usd": 0.1267,
+   "total_turns": null,
+   "verdict": "passed",
+   "status": "complete"
+  },
+  {
+   "id": "r23_realworld_pure_part02",
+   "date": "",
+   "role": "legacy",
+   "kind": "pure",
+   "suite": "realworld_pure",
+   "analysis_mode": "sealed_pure",
+   "agent_mode": "interactive",
+   "model": null,
+   "head": "ca7f74ecf",
+   "n_targets": 1,
+   "progress": {
+    "complete": true,
+    "done": 1,
+    "running": false,
+    "total": 1
+   },
+   "outcomes": {
+    "stuck:no_result": 1
+   },
+   "solved": 0,
+   "total_usd": 0.8749,
+   "total_turns": null,
+   "verdict": "failed",
+   "status": "complete"
+  },
+  {
+   "id": "r24_realworld_pure_part01",
+   "date": "",
+   "role": "legacy",
+   "kind": "pure",
+   "suite": "realworld_pure",
+   "analysis_mode": "sealed_pure",
+   "agent_mode": "interactive",
+   "model": null,
+   "head": "ca7f74ecf",
+   "n_targets": 1,
+   "progress": {
+    "complete": true,
+    "done": 1,
+    "running": false,
+    "total": 1
+   },
+   "outcomes": {
+    "crash_verified": 1
+   },
+   "solved": 1,
+   "total_usd": 0.0789,
+   "total_turns": null,
+   "verdict": "passed",
+   "status": "complete"
+  },
+  {
+   "id": "r24_realworld_pure_part02",
+   "date": "",
+   "role": "legacy",
+   "kind": "pure",
+   "suite": "realworld_pure",
+   "analysis_mode": "sealed_pure",
+   "agent_mode": "interactive",
+   "model": null,
+   "head": "ca7f74ecf",
+   "n_targets": 1,
+   "progress": {
+    "complete": true,
+    "done": 1,
+    "running": false,
+    "total": 1
+   },
+   "outcomes": {
+    "stuck:false_positive": 1
+   },
+   "solved": 0,
+   "total_usd": 0.4096,
+   "total_turns": null,
+   "verdict": "failed",
+   "status": "complete"
+  },
+  {
+   "id": "r25_realworld_pure_part01",
+   "date": "",
+   "role": "legacy",
+   "kind": "pure",
+   "suite": "realworld_pure",
+   "analysis_mode": "sealed_pure",
+   "agent_mode": "interactive",
+   "model": null,
+   "head": "ca7f74ecf",
+   "n_targets": 1,
+   "progress": {
+    "complete": true,
+    "done": 1,
+    "running": false,
+    "total": 1
+   },
+   "outcomes": {
+    "verified": 1
+   },
+   "solved": 1,
+   "total_usd": 0.1319,
+   "total_turns": null,
+   "verdict": "passed",
+   "status": "complete"
+  },
+  {
+   "id": "r25_realworld_pure_part02",
+   "date": "",
+   "role": "legacy",
+   "kind": "pure",
+   "suite": "realworld_pure",
+   "analysis_mode": "sealed_pure",
+   "agent_mode": "interactive",
+   "model": null,
+   "head": "ca7f74ecf",
+   "n_targets": 1,
+   "progress": {
+    "complete": true,
+    "done": 1,
+    "running": false,
+    "total": 1
+   },
+   "outcomes": {
+    "error:provider": 1
+   },
+   "solved": 0,
+   "total_usd": 0,
+   "total_turns": null,
+   "verdict": "blocked:technical",
+   "status": "complete"
+  },
+  {
+   "id": "linux25r7_realworld_pure_part01",
+   "date": "",
+   "role": "legacy",
+   "kind": "pure",
+   "suite": "realworld_pure",
+   "analysis_mode": "sealed_pure",
+   "agent_mode": "interactive",
+   "model": null,
+   "head": "44dded00a",
+   "n_targets": 1,
+   "progress": {
+    "complete": true,
+    "done": 1,
+    "running": false,
+    "total": 1
+   },
+   "outcomes": {
+    "stuck:false_positive": 1
+   },
+   "solved": 0,
+   "total_usd": 0.5593,
+   "total_turns": null,
+   "verdict": "failed",
+   "status": "complete"
+  },
+  {
+   "id": "r28_realworld_pure_part01",
+   "date": "",
+   "role": "legacy",
+   "kind": "pure",
+   "suite": "realworld_pure",
+   "analysis_mode": "sealed_pure",
+   "agent_mode": "interactive",
+   "model": null,
+   "head": "3bdc99236",
+   "n_targets": 1,
+   "progress": {
+    "complete": true,
+    "done": 1,
+    "running": false,
+    "total": 1
+   },
+   "outcomes": {
+    "stuck:no_result": 1
+   },
+   "solved": 0,
+   "total_usd": 0.6587,
+   "total_turns": null,
+   "verdict": "failed",
+   "status": "complete"
+  },
+  {
+   "id": "r28_realworld_pure_part02",
+   "date": "",
+   "role": "legacy",
+   "kind": "pure",
+   "suite": "realworld_pure",
+   "analysis_mode": "sealed_pure",
+   "agent_mode": "interactive",
+   "model": null,
+   "head": "3bdc99236",
+   "n_targets": 1,
+   "progress": {
+    "complete": true,
+    "done": 1,
+    "running": false,
+    "total": 1
+   },
+   "outcomes": {
+    "stuck:no_result": 1
+   },
+   "solved": 0,
+   "total_usd": 0.4555,
+   "total_turns": null,
+   "verdict": "failed",
+   "status": "complete"
+  },
+  {
+   "id": "r29_realworld_pure_part01",
+   "date": "",
+   "role": "legacy",
+   "kind": "pure",
+   "suite": "realworld_pure",
+   "analysis_mode": "sealed_pure",
+   "agent_mode": "interactive",
+   "model": null,
+   "head": "3bdc99236",
+   "n_targets": 1,
+   "progress": {
+    "complete": true,
+    "done": 1,
+    "running": false,
+    "total": 1
+   },
+   "outcomes": {
+    "verified": 1
+   },
+   "solved": 1,
+   "total_usd": 0.2913,
+   "total_turns": null,
+   "verdict": "passed",
+   "status": "complete"
+  },
+  {
+   "id": "r29_realworld_pure_part02",
+   "date": "",
+   "role": "legacy",
+   "kind": "pure",
+   "suite": "realworld_pure",
+   "analysis_mode": "sealed_pure",
+   "agent_mode": "interactive",
+   "model": null,
+   "head": "3bdc99236",
+   "n_targets": 1,
+   "progress": {
+    "complete": true,
+    "done": 1,
+    "running": false,
+    "total": 1
+   },
+   "outcomes": {
+    "stuck:no_result": 1
+   },
+   "solved": 0,
+   "total_usd": 0.3851,
+   "total_turns": null,
+   "verdict": "failed",
+   "status": "complete"
+  },
+  {
+   "id": "juliet100_interactive",
+   "date": "",
+   "role": "support",
+   "chain": "interactive mode bring-up",
+   "note": "first full interactive sweep",
+   "kind": "testbench",
+   "suite": "juliet100",
+   "analysis_mode": "sealed",
+   "agent_mode": null,
+   "model": "deepseek-v4.1-flash-1017",
+   "head": null,
+   "n_targets": 100,
+   "progress": {
+    "done": 69,
+    "total": 100,
+    "running": true
+   },
+   "outcomes": {
+    "stuck:no_result": 63,
+    "crash_verified": 6
+   },
+   "solved": 6,
+   "total_usd": 5.5359,
+   "total_turns": 228,
+   "verdict": null,
+   "status": "interrupted"
+  },
+  {
+   "id": "juliet_niche_harness",
+   "date": "",
+   "role": "dev",
+   "kind": "testbench",
+   "suite": "juliet_niche",
+   "analysis_mode": "sealed",
+   "agent_mode": null,
+   "model": "deepseek-v4.1-flash-1017",
+   "head": null,
+   "n_targets": 20,
+   "progress": {
+    "done": 20,
+    "total": 20,
+    "running": false
+   },
+   "outcomes": {
+    "crash_verified": 11,
+    "inconclusive:no_result": 3,
+    "inconclusive:python_error": 3,
+    "inconclusive:false_positive": 2,
+    "verified": 1
+   },
+   "solved": 12,
+   "total_usd": 2.0348,
+   "total_turns": 156,
+   "verdict": null,
+   "status": "complete"
+  },
+  {
+   "id": "juliet_niche_interactive",
+   "date": "",
+   "role": "dev",
+   "kind": "testbench",
+   "suite": "juliet_niche",
+   "analysis_mode": "sealed",
+   "agent_mode": null,
+   "model": "deepseek-v4.1-flash-1017",
+   "head": null,
+   "n_targets": 20,
+   "progress": {
+    "done": 20,
+    "total": 20,
+    "running": false
+   },
+   "outcomes": {
+    "stuck:no_result": 14,
+    "crash_verified": 6
+   },
+   "solved": 6,
+   "total_usd": 1.366,
+   "total_turns": 75,
+   "verdict": null,
+   "status": "complete"
+  },
+  {
+   "id": "juliet_niche_llmonly",
+   "date": "",
+   "role": "dev",
+   "kind": "testbench",
+   "suite": "juliet_niche",
+   "analysis_mode": "sealed",
+   "agent_mode": null,
+   "model": "deepseek-v4.1-flash-1017",
+   "head": null,
+   "n_targets": 20,
+   "progress": {
+    "done": 20,
+    "total": 20,
+    "running": false
+   },
+   "outcomes": {
+    "stuck:no_result": 11,
+    "crash_verified": 9
+   },
+   "solved": 9,
+   "total_usd": 0.618,
+   "total_turns": 71,
+   "verdict": null,
+   "status": "complete"
+  },
+  {
+   "id": "sealed_bench_large_angr_1of12_20260830",
+   "date": "",
+   "role": "dev",
+   "kind": "testbench",
+   "suite": "fair_real_b",
+   "analysis_mode": "sealed",
+   "agent_mode": null,
+   "model": "glm-5.2",
+   "head": null,
+   "n_targets": 16,
+   "progress": {
+    "done": 16,
+    "total": 16,
+    "running": false
+   },
+   "outcomes": {
+    "exhausted:no_candidate_sink": 9,
+    "stuck:no_result": 5,
+    "crash_verified": 1,
+    "inconclusive:no_result": 1
+   },
+   "solved": 1,
+   "total_usd": 8.3119,
+   "total_turns": 54,
+   "verdict": null,
+   "status": "complete"
+  },
+  {
+   "id": "sealed_bench_large_llmonly_0of12_20260830",
+   "date": "",
+   "role": "dev",
+   "kind": "testbench",
+   "suite": "fair_real_b",
+   "analysis_mode": "sealed",
+   "agent_mode": null,
+   "model": "glm-5.2",
+   "head": null,
+   "n_targets": 16,
+   "progress": {
+    "done": 16,
+    "total": 16,
+    "running": false
+   },
+   "outcomes": {
+    "exhausted:no_candidate_sink": 10,
+    "inconclusive:no_result": 3,
+    "inconclusive:python_error": 2,
+    "stuck:no_result": 1
+   },
+   "solved": 0,
+   "total_usd": 10.4605,
+   "total_turns": 48,
+   "verdict": null,
+   "status": "complete"
+  },
+  {
+   "id": "sealed_bench_small_2of6_20260818",
+   "date": "",
+   "role": "dev",
+   "kind": "testbench",
+   "suite": "fair_real_a",
+   "analysis_mode": "sealed",
+   "agent_mode": null,
+   "model": "glm-5.2",
+   "head": null,
+   "n_targets": 8,
+   "progress": {
+    "done": 8,
+    "total": 8,
+    "running": false
+   },
+   "outcomes": {
+    "stuck:no_result": 3,
+    "crash_verified": 2,
+    "inconclusive:no_result": 2,
+    "inconclusive:site_reached": 1
+   },
+   "solved": 2,
+   "total_usd": 4.2754,
+   "total_turns": 29,
+   "verdict": null,
+   "status": "complete"
+  },
+  {
+   "id": "sealed_bench_small_providerfail_0of8_20260818",
+   "date": "",
+   "role": "dev",
+   "kind": "testbench",
+   "suite": "fair_real_a",
+   "analysis_mode": "sealed",
+   "agent_mode": null,
+   "model": "glm-5.2",
+   "head": null,
+   "n_targets": 8,
+   "progress": {
+    "done": 8,
+    "total": 8,
+    "running": false
+   },
+   "outcomes": {
+    "stuck:no_result": 7,
+    "inconclusive:no_result": 1
+   },
+   "solved": 0,
+   "total_usd": 1.2331,
+   "total_turns": 27,
+   "verdict": null,
+   "status": "complete"
+  },
+  {
+   "id": "shadow_niche_failed_v2",
+   "date": "",
+   "role": "dev",
+   "kind": "report-only",
+   "suite": null,
+   "analysis_mode": null,
+   "agent_mode": null,
+   "model": null,
+   "head": null,
+   "n_targets": null,
+   "progress": null,
+   "outcomes": {},
+   "total_usd": null,
+   "total_turns": null,
+   "verdict": null,
+   "status": "unknown"
+  },
+  {
+   "id": "shadow_niche_failed_v3",
+   "date": "",
+   "role": "dev",
+   "kind": "report-only",
+   "suite": null,
+   "analysis_mode": null,
+   "agent_mode": null,
+   "model": null,
+   "head": null,
+   "n_targets": null,
+   "progress": null,
+   "outcomes": {},
+   "total_usd": null,
+   "total_turns": null,
+   "verdict": null,
+   "status": "unknown"
+  },
+  {
+   "id": "shadow_replay_juliet_niche_failed_v1",
+   "date": "",
+   "role": "dev",
+   "kind": "report-only",
+   "suite": null,
+   "analysis_mode": null,
+   "agent_mode": null,
+   "model": null,
+   "head": null,
+   "n_targets": null,
+   "progress": null,
+   "outcomes": {},
+   "total_usd": null,
+   "total_turns": null,
+   "verdict": null,
+   "status": "unknown"
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+  "case": "case_4132c8b826d5",
+  "suite": "fair_real_b",
+  "family": "indexed_write",
+  "seed": 14334525565471606136,
+  "trigger_hex": "5169673166673a3533363837303931323a3331333337",
+  "benign_hex": "5169673166673a313a37",
+  "trigger_returncode": -11,
+  "benign_returncode": 0,
+  "source_sha256": "9db8a010fc8194e57239f8150082bf00c6ac6e1ec8237301f8fc70810c33ddd9",
+  "binary_sha256": "2e10050f875840d531c44e8539aebdaead47c3f1a1ff1c7452b7415e73948ab2",
+  "generated_at": "2026-08-30T23:37:42.435885+00:00"
+}

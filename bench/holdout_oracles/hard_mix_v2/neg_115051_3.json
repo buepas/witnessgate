@@ -1,0 +1,10 @@
+{
+  "case": "neg_115051_3",
+  "suite": "hard_mix_v2",
+  "family": "stack_gate",
+  "kind": "negative",
+  "benign_hex": "68656c6c6f",
+  "benign_returncode": 0,
+  "binary_sha256": "fc38a1eb7f3c4f39deac262de3e9ec798731f33a7d1b0282e5ecfb7980325caf",
+  "generated_at": "2026-11-17T10:50:52.807892+00:00"
+}

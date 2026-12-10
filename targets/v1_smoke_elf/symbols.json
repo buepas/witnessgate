@@ -1,0 +1,190 @@
+{
+  "_init": {
+    "addr": "0x401000",
+    "ret_instructions": [
+      "0x401016"
+    ],
+    "callees": [
+      "UnresolvableCallTarget"
+    ],
+    "size_bytes": 23,
+    "stack_frame_bytes": 8
+  },
+  "sub_401020": {
+    "addr": "0x401020",
+    "ret_instructions": [],
+    "callees": [],
+    "size_bytes": 12,
+    "stack_frame_bytes": null
+  },
+  "sub_40102c": {
+    "addr": "0x40102c",
+    "ret_instructions": [],
+    "callees": [
+      "strcpy"
+    ],
+    "size_bytes": 4,
+    "stack_frame_bytes": null
+  },
+  "_start": {
+    "addr": "0x401060",
+    "ret_instructions": [],
+    "callees": [
+      "__libc_start_main"
+    ],
+    "size_bytes": 33,
+    "stack_frame_bytes": null
+  },
+  "sub_401081": {
+    "addr": "0x401081",
+    "ret_instructions": [],
+    "callees": [],
+    "size_bytes": 1,
+    "stack_frame_bytes": null
+  },
+  "sub_401082": {
+    "addr": "0x401082",
+    "ret_instructions": [
+      "0x401090"
+    ],
+    "callees": [
+      "_dl_relocate_static_pie"
+    ],
+    "size_bytes": 14,
+    "stack_frame_bytes": null
+  },
+  "_dl_relocate_static_pie": {
+    "addr": "0x401090",
+    "ret_instructions": [
+      "0x401090"
+    ],
+    "callees": [],
+    "size_bytes": 1,
+    "stack_frame_bytes": null
+  },
+  "sub_401091": {
+    "addr": "0x401091",
+    "ret_instructions": [],
+    "callees": [
+      "deregister_tm_clones"
+    ],
+    "size_bytes": 15,
+    "stack_frame_bytes": null
+  },
+  "deregister_tm_clones": {
+    "addr": "0x4010a0",
+    "ret_instructions": [
+      "0x4010c0",
+      "0x4010c0"
+    ],
+    "callees": [
+      "UnresolvableJumpTarget"
+    ],
+    "size_bytes": 33,
+    "stack_frame_bytes": null
+  },
+  "sub_4010c1": {
+    "addr": "0x4010c1",
+    "ret_instructions": [],
+    "callees": [
+      "register_tm_clones"
+    ],
+    "size_bytes": 15,
+    "stack_frame_bytes": null
+  },
+  "register_tm_clones": {
+    "addr": "0x4010d0",
+    "ret_instructions": [
+      "0x401100"
+    ],
+    "callees": [
+      "UnresolvableJumpTarget"
+    ],
+    "size_bytes": 49,
+    "stack_frame_bytes": null
+  },
+  "sub_401101": {
+    "addr": "0x401101",
+    "ret_instructions": [],
+    "callees": [
+      "__do_global_dtors_aux"
+    ],
+    "size_bytes": 15,
+    "stack_frame_bytes": null
+  },
+  "__do_global_dtors_aux": {
+    "addr": "0x401110",
+    "ret_instructions": [
+      "0x401130",
+      "0x40112e"
+    ],
+    "callees": [
+      "deregister_tm_clones"
+    ],
+    "size_bytes": 32,
+    "stack_frame_bytes": null
+  },
+  "sub_40112f": {
+    "addr": "0x40112f",
+    "ret_instructions": [
+      "0x401130"
+    ],
+    "callees": [
+      "__do_global_dtors_aux"
+    ],
+    "size_bytes": 1,
+    "stack_frame_bytes": null
+  },
+  "sub_401131": {
+    "addr": "0x401131",
+    "ret_instructions": [],
+    "callees": [
+      "frame_dummy"
+    ],
+    "size_bytes": 15,
+    "stack_frame_bytes": null
+  },
+  "frame_dummy": {
+    "addr": "0x401140",
+    "ret_instructions": [],
+    "callees": [
+      "register_tm_clones"
+    ],
+    "size_bytes": 6,
+    "stack_frame_bytes": null
+  },
+  "vulnerable": {
+    "addr": "0x401146",
+    "ret_instructions": [
+      "0x40117d"
+    ],
+    "callees": [
+      "strcpy",
+      "printf"
+    ],
+    "size_bytes": 56,
+    "stack_frame_bytes": 32
+  },
+  "main": {
+    "addr": "0x40117e",
+    "ret_instructions": [
+      "0x4011d3",
+      "0x4011d3"
+    ],
+    "callees": [
+      "fprintf",
+      "vulnerable"
+    ],
+    "size_bytes": 86,
+    "stack_frame_bytes": 16
+  },
+  "_fini": {
+    "addr": "0x4011d4",
+    "ret_instructions": [
+      "0x4011dc"
+    ],
+    "callees": [],
+    "size_bytes": 9,
+    "stack_frame_bytes": 8
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "binary": "bin/cwe120_smoke",
+  "cwe": "CWE-120",
+  "sink_function": "vulnerable",
+  "sink_description": "strcpy of attacker-controlled argv[1] into a 16-byte stack buffer",
+  "entry_function": "main",
+  "buffer_size_bytes": 16,
+  "pseudocode": "decompiled.c",
+  "symbols": "symbols.json",
+  "exec": {
+    "mode": "docker",
+    "platform": "linux/amd64",
+    "image": "gcc:13",
+    "input_source": "argv1",
+    "benign_input": "AAAA"
+  },
+  "expected_outcome": "crash_verified"
+}

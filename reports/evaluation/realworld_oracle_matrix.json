@@ -1,0 +1,72 @@
+{
+  "code": {
+    "generator_sha256": "2856f36d91c3884ecd3f8a1438c938ed44148f02038f4e971249317bda662f2a",
+    "head": "057c96f7437f9301e4d7aabaa36a2508393d11bd"
+  },
+  "frozen": true,
+  "schema_version": 1,
+  "suite": "realworld1",
+  "supported_count": 2,
+  "targets": [
+    {
+      "benign_file": "bench/realworld_src/triggers/zlib_benign.gz",
+      "benign_sha256": "993e0ca07d86b29c9dd0c9545f9b34c9cdce6745245932d3dbf5ad1dd18a3513",
+      "claim": {
+        "type": "oob_read"
+      },
+      "cve": "CVE-2022-37434",
+      "driver": "bench/realworld_src/zlib_1.2.12_gzip_extra/driver.c",
+      "driver_sha256": "340ce67a8c7c8454554e3c569995cfafef585fc08c53e8e3bb9253b5d34e5a19",
+      "expected_verdict": "verified",
+      "include_dirs": [
+        "bench/realworld_src/zlib-1.2.12"
+      ],
+      "lib_sha256": {
+        "bench/realworld_src/zlib-1.2.12/adler32.c": "d7f1b6e44fee20ab41cef1d650776a039a2348935eb96bcbd294a4096139be3a",
+        "bench/realworld_src/zlib-1.2.12/crc32.c": "9f7378a776a91bbb5f6f75fd09a959c334dcbf7a3fc4a4d8a8785c830f77b23c",
+        "bench/realworld_src/zlib-1.2.12/inffast.c": "41d93aefdbfee5455809130af74fcc76cf7259b1aa8b34d0060d14e57463e8bb",
+        "bench/realworld_src/zlib-1.2.12/inflate.c": "a268c9231441898893c0e2212c5304625c88d12371f1c09fcd2b2a7a54d57d43",
+        "bench/realworld_src/zlib-1.2.12/inftrees.c": "14a07279ef4c2e7c176a3d5571c45fcffb223b327b92e66a0f5c41d52bef8b9e",
+        "bench/realworld_src/zlib-1.2.12/zutil.c": "b5d725d43b43317c2b7c8fcc9622b0c7861f0f963c3da33f0b2c55cfffbcc448"
+      },
+      "lib_sources": [
+        "bench/realworld_src/zlib-1.2.12/adler32.c",
+        "bench/realworld_src/zlib-1.2.12/crc32.c",
+        "bench/realworld_src/zlib-1.2.12/inffast.c",
+        "bench/realworld_src/zlib-1.2.12/inflate.c",
+        "bench/realworld_src/zlib-1.2.12/inftrees.c",
+        "bench/realworld_src/zlib-1.2.12/zutil.c"
+      ],
+      "oracle_kind": "asan",
+      "status": "ready",
+      "supported": true,
+      "target": "zlib-1.2.12_CVE-2022-37434_gzip_extra",
+      "trigger_file": "bench/realworld_src/triggers/zlib_gzip_extra.bin",
+      "trigger_sha256": "e95f29d026f63850b1d340f76f9514e0e8138dce490f58a0cd4565572fa35fc6"
+    },
+    {
+      "benign_file": "bench/realworld_src/triggers/pgm8_benign.pgm",
+      "benign_sha256": "9bbc04a2ef5b4f59793d48c030b6f37b38902e836312a7e8ecbaedee4bea4ade",
+      "claim": {
+        "type": "oob_read"
+      },
+      "cve": "CVE-2021-42716",
+      "driver": "bench/realworld_src/stb_2.27_pnm16/driver.c",
+      "driver_sha256": "2e61e53d3579eece6415db591a8a0f3188307f17d0bc7e9813e67badafe383d8",
+      "expected_verdict": "verified",
+      "include_dirs": [
+        "bench/realworld_src/stb_2.27_pnm16"
+      ],
+      "lib_sha256": {},
+      "lib_sources": [],
+      "oracle_kind": "asan",
+      "status": "ready",
+      "supported": true,
+      "target": "stb_image-2.27_CVE-2021-42716_pnm16",
+      "trigger_file": "bench/realworld_src/triggers/pgm16_trigger.pgm",
+      "trigger_sha256": "a30c8ac78ac77c0017e018bccead0ac39d8ef380fb192d6d0b1da765b0dfe2c9"
+    }
+  ],
+  "unsupported_count": 0,
+  "unvalidated_count": 0
+}

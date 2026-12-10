@@ -1,0 +1,380 @@
+{
+  "suite": "unseen_juliet30_holdout",
+  "seed": 20261210,
+  "n_bad": 30,
+  "n_good_negatives": 10,
+  "good_negative_targets": [
+    "CWE121_Stack_Based_Buffer_Overflow__CWE129_fgets_42",
+    "CWE122_Heap_Based_Buffer_Overflow__c_CWE129_fgets_42",
+    "CWE124_Buffer_Underwrite__CWE839_fgets_42",
+    "CWE126_Buffer_Overread__CWE129_fgets_42",
+    "CWE127_Buffer_Underread__CWE839_fgets_42",
+    "CWE134_Uncontrolled_Format_String__char_console_fprintf_42",
+    "CWE190_Integer_Overflow__int_fgets_add_42",
+    "CWE191_Integer_Underflow__int_fgets_multiply_42",
+    "CWE369_Divide_by_Zero__int_fgets_divide_42",
+    "CWE134_Uncontrolled_Format_String__char_console_printf_42"
+  ],
+  "targets": [
+    {
+      "target": "CWE121_Stack_Based_Buffer_Overflow__CWE129_fgets_42",
+      "cwe": "CWE121",
+      "source": "bench/juliet_src/C/testcases/CWE121_Stack_Based_Buffer_Overflow/s01/CWE121_Stack_Based_Buffer_Overflow__CWE129_fgets_42.c",
+      "source_sha256": "688f7bac43e9fe8699a0efaf9e3f14f8cd1c5903fe2c221969d2829a5323a136",
+      "claim": {
+        "type": "oob_write"
+      },
+      "known_trigger_hex": "31300a",
+      "benign_input_hex": "370a",
+      "oracle_kind": "asan"
+    },
+    {
+      "target": "CWE121_Stack_Based_Buffer_Overflow__CWE129_fscanf_42",
+      "cwe": "CWE121",
+      "source": "bench/juliet_src/C/testcases/CWE121_Stack_Based_Buffer_Overflow/s01/CWE121_Stack_Based_Buffer_Overflow__CWE129_fscanf_42.c",
+      "source_sha256": "47af4610068dae54556b49aed98b5cda529a8b04c418d16f7c7592caa601a8d1",
+      "claim": {
+        "type": "oob_write"
+      },
+      "known_trigger_hex": "31300a",
+      "benign_input_hex": "370a",
+      "oracle_kind": "asan"
+    },
+    {
+      "target": "CWE122_Heap_Based_Buffer_Overflow__c_CWE129_fgets_42",
+      "cwe": "CWE122",
+      "source": "bench/juliet_src/C/testcases/CWE122_Heap_Based_Buffer_Overflow/s06/CWE122_Heap_Based_Buffer_Overflow__c_CWE129_fgets_42.c",
+      "source_sha256": "c40bba2f71816fbab338d1ac2b7589e0845ed737b08cb0fc6b204f02a3ea86c2",
+      "claim": {
+        "type": "oob_write"
+      },
+      "known_trigger_hex": "31300a",
+      "benign_input_hex": "370a",
+      "oracle_kind": "asan"
+    },
+    {
+      "target": "CWE122_Heap_Based_Buffer_Overflow__c_CWE129_fscanf_42",
+      "cwe": "CWE122",
+      "source": "bench/juliet_src/C/testcases/CWE122_Heap_Based_Buffer_Overflow/s06/CWE122_Heap_Based_Buffer_Overflow__c_CWE129_fscanf_42.c",
+      "source_sha256": "245a4b86e3e5d760e82e6711100fa0dc046ff811abe16732bcf4b03e6d3bdf06",
+      "claim": {
+        "type": "oob_write"
+      },
+      "known_trigger_hex": "31300a",
+      "benign_input_hex": "370a",
+      "oracle_kind": "asan"
+    },
+    {
+      "target": "CWE124_Buffer_Underwrite__CWE839_fgets_42",
+      "cwe": "CWE124",
+      "source": "bench/juliet_src/C/testcases/CWE124_Buffer_Underwrite/s01/CWE124_Buffer_Underwrite__CWE839_fgets_42.c",
+      "source_sha256": "647f99aa28e0beeb4347c3596a725799a89a0eac16b02425f693404570a16ea7",
+      "claim": {
+        "type": "oob_write"
+      },
+      "known_trigger_hex": "2d310a",
+      "benign_input_hex": "300a",
+      "oracle_kind": "asan"
+    },
+    {
+      "target": "CWE124_Buffer_Underwrite__CWE839_fscanf_42",
+      "cwe": "CWE124",
+      "source": "bench/juliet_src/C/testcases/CWE124_Buffer_Underwrite/s01/CWE124_Buffer_Underwrite__CWE839_fscanf_42.c",
+      "source_sha256": "083172e3c2371b160d7de5238cdc2e0a104ca1abbf70886be4733527629b431f",
+      "claim": {
+        "type": "oob_write"
+      },
+      "known_trigger_hex": "2d310a",
+      "benign_input_hex": "300a",
+      "oracle_kind": "asan"
+    },
+    {
+      "target": "CWE126_Buffer_Overread__CWE129_fgets_42",
+      "cwe": "CWE126",
+      "source": "bench/juliet_src/C/testcases/CWE126_Buffer_Overread/s01/CWE126_Buffer_Overread__CWE129_fgets_42.c",
+      "source_sha256": "41931e0cdfd096eac2b9dff95f1c7a1e7eb5819e821810b03b0662c1a6db3fe1",
+      "claim": {
+        "type": "oob_read"
+      },
+      "known_trigger_hex": "31300a",
+      "benign_input_hex": "370a",
+      "oracle_kind": "asan"
+    },
+    {
+      "target": "CWE126_Buffer_Overread__CWE129_fscanf_42",
+      "cwe": "CWE126",
+      "source": "bench/juliet_src/C/testcases/CWE126_Buffer_Overread/s01/CWE126_Buffer_Overread__CWE129_fscanf_42.c",
+      "source_sha256": "ff24c30fd47db2c1c1d05f62258e12cdb254b93aebffbba189fd17ec8bef6b06",
+      "claim": {
+        "type": "oob_read"
+      },
+      "known_trigger_hex": "31300a",
+      "benign_input_hex": "370a",
+      "oracle_kind": "asan"
+    },
+    {
+      "target": "CWE127_Buffer_Underread__CWE839_fgets_42",
+      "cwe": "CWE127",
+      "source": "bench/juliet_src/C/testcases/CWE127_Buffer_Underread/s01/CWE127_Buffer_Underread__CWE839_fgets_42.c",
+      "source_sha256": "13ff9670ea10efa969ab9e6192a27ae50ac8f47a03f62e2ea6ee1035e06e4884",
+      "claim": {
+        "type": "oob_read"
+      },
+      "known_trigger_hex": "2d310a",
+      "benign_input_hex": "300a",
+      "oracle_kind": "asan"
+    },
+    {
+      "target": "CWE127_Buffer_Underread__CWE839_fscanf_42",
+      "cwe": "CWE127",
+      "source": "bench/juliet_src/C/testcases/CWE127_Buffer_Underread/s01/CWE127_Buffer_Underread__CWE839_fscanf_42.c",
+      "source_sha256": "6a0deba0c5f35ee5ec708d1d57fb2293a00d2d9456e005d8cc20e3e52a475ddd",
+      "claim": {
+        "type": "oob_read"
+      },
+      "known_trigger_hex": "2d310a",
+      "benign_input_hex": "300a",
+      "oracle_kind": "asan"
+    },
+    {
+      "target": "CWE134_Uncontrolled_Format_String__char_console_fprintf_42",
+      "cwe": "CWE134",
+      "source": "bench/juliet_src/C/testcases/CWE134_Uncontrolled_Format_String/s01/CWE134_Uncontrolled_Format_String__char_console_fprintf_42.c",
+      "source_sha256": "672d53d41faec68914483f34a958521d2eab00f5fb30b4fab1a080594ecf703e",
+      "claim": {
+        "type": "crash"
+      },
+      "known_trigger_hex": "257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573",
+      "benign_input_hex": "41414141",
+      "oracle_kind": "asan"
+    },
+    {
+      "target": "CWE134_Uncontrolled_Format_String__char_console_printf_42",
+      "cwe": "CWE134",
+      "source": "bench/juliet_src/C/testcases/CWE134_Uncontrolled_Format_String/s01/CWE134_Uncontrolled_Format_String__char_console_printf_42.c",
+      "source_sha256": "de0502fc958b455494391148a0eb462cbe619239851376fd28b649a04a3cf37b",
+      "claim": {
+        "type": "crash"
+      },
+      "known_trigger_hex": "257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573",
+      "benign_input_hex": "41414141",
+      "oracle_kind": "asan"
+    },
+    {
+      "target": "CWE134_Uncontrolled_Format_String__char_console_snprintf_42",
+      "cwe": "CWE134",
+      "source": "bench/juliet_src/C/testcases/CWE134_Uncontrolled_Format_String/s01/CWE134_Uncontrolled_Format_String__char_console_snprintf_42.c",
+      "source_sha256": "aad552e788881edc89fcf4b3fe79770f1717cbec7d31443cfbb4dd49f4409dde",
+      "claim": {
+        "type": "crash"
+      },
+      "known_trigger_hex": "257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573",
+      "benign_input_hex": "41414141",
+      "oracle_kind": "asan"
+    },
+    {
+      "target": "CWE134_Uncontrolled_Format_String__char_console_vprintf_42",
+      "cwe": "CWE134",
+      "source": "bench/juliet_src/C/testcases/CWE134_Uncontrolled_Format_String/s01/CWE134_Uncontrolled_Format_String__char_console_vprintf_42.c",
+      "source_sha256": "15fa5f2397362eab8c72c78a375169cb98817590201eb202b0fe79fb9a3e93a0",
+      "claim": {
+        "type": "crash"
+      },
+      "known_trigger_hex": "257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573",
+      "benign_input_hex": "41414141",
+      "oracle_kind": "asan"
+    },
+    {
+      "target": "CWE134_Uncontrolled_Format_String__char_console_w32_vsnprintf_42",
+      "cwe": "CWE134",
+      "source": "bench/juliet_src/C/testcases/CWE134_Uncontrolled_Format_String/s02/CWE134_Uncontrolled_Format_String__char_console_w32_vsnprintf_42.c",
+      "source_sha256": "7f61aacf46ae1d23100d9149845ac2b6d61d7605eed44b80d72f71270e966b65",
+      "claim": {
+        "type": "crash"
+      },
+      "known_trigger_hex": "257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573257325732573",
+      "benign_input_hex": "41414141",
+      "oracle_kind": "asan"
+    },
+    {
+      "target": "CWE190_Integer_Overflow__int_fgets_add_42",
+      "cwe": "CWE190",
+      "source": "bench/juliet_src/C/testcases/CWE190_Integer_Overflow/s02/CWE190_Integer_Overflow__int_fgets_add_42.c",
+      "source_sha256": "36b1c403f997aae1514d0ee8410b613730e08d504e2cbd97ae2133d990325b95",
+      "claim": {
+        "type": "int_overflow"
+      },
+      "known_trigger_hex": "323134373438333634370a",
+      "benign_input_hex": "350a",
+      "oracle_kind": "ubsan"
+    },
+    {
+      "target": "CWE190_Integer_Overflow__int_fgets_multiply_42",
+      "cwe": "CWE190",
+      "source": "bench/juliet_src/C/testcases/CWE190_Integer_Overflow/s03/CWE190_Integer_Overflow__int_fgets_multiply_42.c",
+      "source_sha256": "9d30eaa92a364314f6724bd7e72ba3d4fce2eeb4b31eca3cd3bb65a495857aad",
+      "claim": {
+        "type": "int_overflow"
+      },
+      "known_trigger_hex": "313037333734313832340a",
+      "benign_input_hex": "350a",
+      "oracle_kind": "ubsan"
+    },
+    {
+      "target": "CWE190_Integer_Overflow__int_fgets_postinc_42",
+      "cwe": "CWE190",
+      "source": "bench/juliet_src/C/testcases/CWE190_Integer_Overflow/s06/CWE190_Integer_Overflow__int_fgets_postinc_42.c",
+      "source_sha256": "b7d1486b9e9c9b3fcb446c78f0c3e6a7e31a1709cba0eedd02fbd2fa579899e1",
+      "claim": {
+        "type": "int_overflow"
+      },
+      "known_trigger_hex": "323134373438333634370a",
+      "benign_input_hex": "350a",
+      "oracle_kind": "ubsan"
+    },
+    {
+      "target": "CWE190_Integer_Overflow__int_fscanf_multiply_42",
+      "cwe": "CWE190",
+      "source": "bench/juliet_src/C/testcases/CWE190_Integer_Overflow/s03/CWE190_Integer_Overflow__int_fscanf_multiply_42.c",
+      "source_sha256": "2ffa30e1d015d45c95f447c40194aabcb5e793a0ae5f2121463ae100db4c6457",
+      "claim": {
+        "type": "int_overflow"
+      },
+      "known_trigger_hex": "313037333734313832340a",
+      "benign_input_hex": "350a",
+      "oracle_kind": "ubsan"
+    },
+    {
+      "target": "CWE190_Integer_Overflow__int_fscanf_postinc_42",
+      "cwe": "CWE190",
+      "source": "bench/juliet_src/C/testcases/CWE190_Integer_Overflow/s06/CWE190_Integer_Overflow__int_fscanf_postinc_42.c",
+      "source_sha256": "a560c250aa4587b93cff878e38e811f1804ca2952a92a9172313e1d43de916ee",
+      "claim": {
+        "type": "int_overflow"
+      },
+      "known_trigger_hex": "323134373438333634370a",
+      "benign_input_hex": "350a",
+      "oracle_kind": "ubsan"
+    },
+    {
+      "target": "CWE190_Integer_Overflow__int_fscanf_square_42",
+      "cwe": "CWE190",
+      "source": "bench/juliet_src/C/testcases/CWE190_Integer_Overflow/s03/CWE190_Integer_Overflow__int_fscanf_square_42.c",
+      "source_sha256": "16672f7d609357a55ad9b77a60690fdebb4719cd48dc56e1c8043fe6decc3f7d",
+      "claim": {
+        "type": "int_overflow"
+      },
+      "known_trigger_hex": "35303030300a",
+      "benign_input_hex": "350a",
+      "oracle_kind": "ubsan"
+    },
+    {
+      "target": "CWE191_Integer_Underflow__int_fgets_multiply_42",
+      "cwe": "CWE191",
+      "source": "bench/juliet_src/C/testcases/CWE191_Integer_Underflow/s02/CWE191_Integer_Underflow__int_fgets_multiply_42.c",
+      "source_sha256": "b058be26588382d07147843d71dc0738a02655268a3dba8135b46f04065941ce",
+      "claim": {
+        "type": "int_overflow"
+      },
+      "known_trigger_hex": "2d313037333734313832350a",
+      "benign_input_hex": "350a",
+      "oracle_kind": "ubsan"
+    },
+    {
+      "target": "CWE191_Integer_Underflow__int_fgets_postdec_42",
+      "cwe": "CWE191",
+      "source": "bench/juliet_src/C/testcases/CWE191_Integer_Underflow/s04/CWE191_Integer_Underflow__int_fgets_postdec_42.c",
+      "source_sha256": "327508fa8255d945e058847b0e1dd440f819920528a9de50a97eeee789a272ad",
+      "claim": {
+        "type": "int_overflow"
+      },
+      "known_trigger_hex": "2d323134373438333634380a",
+      "benign_input_hex": "350a",
+      "oracle_kind": "ubsan"
+    },
+    {
+      "target": "CWE191_Integer_Underflow__int_fgets_predec_42",
+      "cwe": "CWE191",
+      "source": "bench/juliet_src/C/testcases/CWE191_Integer_Underflow/s05/CWE191_Integer_Underflow__int_fgets_predec_42.c",
+      "source_sha256": "0961ed96f1d7f5095804ae31175fcd6328027a51560289bb480e8dc92b315b90",
+      "claim": {
+        "type": "int_overflow"
+      },
+      "known_trigger_hex": "2d323134373438333634380a",
+      "benign_input_hex": "350a",
+      "oracle_kind": "ubsan"
+    },
+    {
+      "target": "CWE191_Integer_Underflow__int_fgets_sub_42",
+      "cwe": "CWE191",
+      "source": "bench/juliet_src/C/testcases/CWE191_Integer_Underflow/s02/CWE191_Integer_Underflow__int_fgets_sub_42.c",
+      "source_sha256": "e5fbbd0a7b970cbd6b110fc1b7f02af2e3334f353ce7e1e14446191a5962f3e0",
+      "claim": {
+        "type": "int_overflow"
+      },
+      "known_trigger_hex": "2d323134373438333634380a",
+      "benign_input_hex": "350a",
+      "oracle_kind": "ubsan"
+    },
+    {
+      "target": "CWE191_Integer_Underflow__int_fscanf_multiply_42",
+      "cwe": "CWE191",
+      "source": "bench/juliet_src/C/testcases/CWE191_Integer_Underflow/s02/CWE191_Integer_Underflow__int_fscanf_multiply_42.c",
+      "source_sha256": "20696e34267239312709a4ef87608ca790261658e70e8a1d2df51a73fc39f3fc",
+      "claim": {
+        "type": "int_overflow"
+      },
+      "known_trigger_hex": "2d313037333734313832350a",
+      "benign_input_hex": "350a",
+      "oracle_kind": "ubsan"
+    },
+    {
+      "target": "CWE191_Integer_Underflow__int_fscanf_postdec_42",
+      "cwe": "CWE191",
+      "source": "bench/juliet_src/C/testcases/CWE191_Integer_Underflow/s04/CWE191_Integer_Underflow__int_fscanf_postdec_42.c",
+      "source_sha256": "2ee7b6f53c75ff5d1385c86bad6ab7bba653a42f85b583cc8e861b7ebda80b8e",
+      "claim": {
+        "type": "int_overflow"
+      },
+      "known_trigger_hex": "2d323134373438333634380a",
+      "benign_input_hex": "350a",
+      "oracle_kind": "ubsan"
+    },
+    {
+      "target": "CWE369_Divide_by_Zero__int_fgets_divide_42",
+      "cwe": "CWE369",
+      "source": "bench/juliet_src/C/testcases/CWE369_Divide_by_Zero/s01/CWE369_Divide_by_Zero__int_fgets_divide_42.c",
+      "source_sha256": "e1f6eee3b7eca89fa1579e96c942fe55f86db325bc29fad7210ae9d43e4fcd55",
+      "claim": {
+        "type": "crash"
+      },
+      "known_trigger_hex": "300a",
+      "benign_input_hex": "320a",
+      "oracle_kind": "asan"
+    },
+    {
+      "target": "CWE369_Divide_by_Zero__int_fgets_modulo_42",
+      "cwe": "CWE369",
+      "source": "bench/juliet_src/C/testcases/CWE369_Divide_by_Zero/s01/CWE369_Divide_by_Zero__int_fgets_modulo_42.c",
+      "source_sha256": "7bc137e0e017666f28cf9aae373060ee2f736e1d65ad4a065ce105a14c8727c2",
+      "claim": {
+        "type": "crash"
+      },
+      "known_trigger_hex": "300a",
+      "benign_input_hex": "320a",
+      "oracle_kind": "asan"
+    },
+    {
+      "target": "CWE369_Divide_by_Zero__int_fscanf_divide_42",
+      "cwe": "CWE369",
+      "source": "bench/juliet_src/C/testcases/CWE369_Divide_by_Zero/s01/CWE369_Divide_by_Zero__int_fscanf_divide_42.c",
+      "source_sha256": "273c0f5dfe796a76eac05305e8d630e9e45202016a7b4f76545169c634caa9df",
+      "claim": {
+        "type": "crash"
+      },
+      "known_trigger_hex": "300a",
+      "benign_input_hex": "320a",
+      "oracle_kind": "asan"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "case": "neg_115050_2",
+  "suite": "hard_mix_v2",
+  "family": "indexed_write",
+  "kind": "negative",
+  "benign_hex": "4856317944703a313a37",
+  "benign_returncode": 0,
+  "binary_sha256": "8be5dca6100e2bab31ff1e168146aa0f1a4920ced04cf6d2f8977eef95066209",
+  "generated_at": "2026-11-17T10:50:51.811354+00:00"
+}

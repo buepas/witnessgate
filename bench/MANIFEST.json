@@ -1,0 +1,9 @@
+{
+  "description": "Starter CWE-120 benchmark for angr-llm. Hand-written, post-cutoff-style targets (NOT Juliet) so results aren't memorization (SYNTHESIS.md E.3). Run: python -m bench.run_bench",
+  "targets": [
+    "targets/v1_smoke_elf",
+    "targets/bench_strcpy_stdin",
+    "targets/bench_deep_argv",
+    "targets/v1_smoke"
+  ]
+}

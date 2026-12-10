@@ -1,0 +1,46 @@
+# Secrets & local provider configs (never commit!)
+.env
+.env.*
+providers.json
+providers.json.bak_*
+*.bak
+
+# Python / OS / IDE
+.DS_Store
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+.idea/
+.vscode/
+
+# Runtime / scratch / analysis caches
+.angrllm_tmp/
+tmp/
+output/
+/gate_*/
+**/*.mdb
+
+# Generated corpora & run artefacts
+bench/juliet_src/
+bench/results/
+targets/**/runs/
+targets/hunts/_incoming/
+targets/joblog.jsonl
+
+# LaTeX intermediates (keep main.pdf)
+paper/**/*.aux
+paper/**/*.bbl
+paper/**/*.blg
+paper/**/*.fdb_latexmk
+paper/**/*.fls
+paper/**/*.log
+paper/**/*.out
+paper/**/*.run.xml
+paper/**/*.synctex.gz
+paper/**/*.toc

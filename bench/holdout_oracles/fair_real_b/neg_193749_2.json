@@ -1,0 +1,10 @@
+{
+  "case": "neg_193749_2",
+  "suite": "fair_real_b",
+  "family": "indexed_write",
+  "kind": "negative",
+  "benign_hex": "5877536c5a7a3a313a37",
+  "benign_returncode": 0,
+  "binary_sha256": "1782e09e4b9c28652c26ac066afb74f14153de10e8ceb3caf4953442ecdff849",
+  "generated_at": "2026-08-30T23:37:50.380405+00:00"
+}

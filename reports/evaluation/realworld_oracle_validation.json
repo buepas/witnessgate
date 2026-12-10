@@ -1,0 +1,41 @@
+{
+  "code": {
+    "generator_sha256": "2856f36d91c3884ecd3f8a1438c938ed44148f02038f4e971249317bda662f2a",
+    "head": "057c96f7437f9301e4d7aabaa36a2508393d11bd"
+  },
+  "frozen": true,
+  "matrix_sha256": "42388ac8111e4cc85771d154f0d6887f8a04d98802bab750847ea3fcd276c67e",
+  "passed": 2,
+  "records": [
+    {
+      "binary_sha256": "603108b399e80f068a3e46e7c70b6007a4c48cd4e2e4c474895a82cd06a9906e",
+      "cve": "CVE-2022-37434",
+      "expected_verdict": "verified",
+      "outcome": {
+        "benign_clean": true,
+        "detail": "oob_read (ASan build): witness rc=-6 (SIGABRT); benign rc=0 (exit)",
+        "property_type": "oob_read",
+        "reproduced": true,
+        "verdict": "verified"
+      },
+      "passed": true,
+      "target": "zlib-1.2.12_CVE-2022-37434_gzip_extra"
+    },
+    {
+      "binary_sha256": "ddba376dca2cc5b50a28a4efa4a1d40e6726d276cdf063c6ba5d44f2b83377a7",
+      "cve": "CVE-2021-42716",
+      "expected_verdict": "verified",
+      "outcome": {
+        "benign_clean": true,
+        "detail": "oob_read (ASan build): witness rc=-6 (SIGABRT); benign rc=0 (exit)",
+        "property_type": "oob_read",
+        "reproduced": true,
+        "verdict": "verified"
+      },
+      "passed": true,
+      "target": "stb_image-2.27_CVE-2021-42716_pnm16"
+    }
+  ],
+  "schema_version": 1,
+  "validated": 2
+}

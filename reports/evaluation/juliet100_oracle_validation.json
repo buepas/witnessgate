@@ -1,0 +1,2214 @@
+{
+  "code": {
+    "generator_sha256": "472f33a5bc801e3ab31e83a1fbea2e85027a5ef38d2ae10d417d38bb771069b0",
+    "head": "33bd4cc7c46735f1d7a4888e1983eb9393753e68"
+  },
+  "complete": true,
+  "frozen": true,
+  "matrix_sha256": "3123ffecdbe255b53d77049efafdc0faa7e0b7769abd589c557e50d9694d5c7a",
+  "passed": 100,
+  "records": [
+    {
+      "bad": {
+        "benign_clean": false,
+        "detail": "socket input is outside the current symbolic-input/replay capability",
+        "property_type": "crash",
+        "reproduced": false,
+        "verdict": "unsupported:socket_input"
+      },
+      "bad_binary_sha256": "f28192ca9498bf3804efa8e52af402303fb3441b9b95326c57e6a608e7b618ab",
+      "expected_verdict": "unsupported:socket_input",
+      "good": {
+        "benign_clean": false,
+        "detail": "no good-build replay is needed for an unsupported channel",
+        "property_type": "crash",
+        "reproduced": false,
+        "verdict": "not_evaluated"
+      },
+      "good_binary_sha256": null,
+      "passed": true,
+      "supported": false,
+      "target": "CWE121_Stack_Based_Buffer_Overflow__CWE129_connect_socket_01"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "oob_write (ASan build): witness rc=-6 (SIGABRT); benign rc=0 (exit)",
+        "property_type": "oob_write",
+        "reproduced": true,
+        "verdict": "verified"
+      },
+      "bad_binary_sha256": "09abad72d3f6012d93dbe3dab5ed7d7b001e489abc6433522ff873dec2ded1e1",
+      "expected_verdict": "verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "oob_write (ASan build): witness rc=0 (exit); benign rc=0 (exit)",
+        "property_type": "oob_write",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "774c90f800819c401bf76d0c706ab19033900e923996f5fa179cede1bc3d7852",
+      "passed": true,
+      "supported": true,
+      "target": "CWE121_Stack_Based_Buffer_Overflow__CWE129_fgets_10"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "oob_write (ASan build): witness rc=-6 (SIGABRT); benign rc=0 (exit)",
+        "property_type": "oob_write",
+        "reproduced": true,
+        "verdict": "verified"
+      },
+      "bad_binary_sha256": "5fbc6300cfa67259d6439d595f2536d805ae8d17c443b1634f4b7730a6a5afdb",
+      "expected_verdict": "verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "oob_write (ASan build): witness rc=0 (exit); benign rc=0 (exit)",
+        "property_type": "oob_write",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "cc3f0ca9709d74a1a77a70b02d20b1380934ce548fbd35b47ac7996faad00637",
+      "passed": true,
+      "supported": true,
+      "target": "CWE121_Stack_Based_Buffer_Overflow__CWE129_fgets_31"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "oob_write (ASan build): witness rc=-6 (SIGABRT); benign rc=0 (exit)",
+        "property_type": "oob_write",
+        "reproduced": true,
+        "verdict": "verified"
+      },
+      "bad_binary_sha256": "04bac4f82e81ea4133cd2dbab9298b4140894114e950c87d690263bb5125dcc6",
+      "expected_verdict": "verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "oob_write (ASan build): witness rc=0 (exit); benign rc=0 (exit)",
+        "property_type": "oob_write",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "74cea02fa0333c70dcf91d80948c5523ef74ac0e69f9c02fbc03a010cf018290",
+      "passed": true,
+      "supported": true,
+      "target": "CWE121_Stack_Based_Buffer_Overflow__CWE129_fscanf_05"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "oob_write (ASan build): witness rc=-6 (SIGABRT); benign rc=0 (exit)",
+        "property_type": "oob_write",
+        "reproduced": true,
+        "verdict": "verified"
+      },
+      "bad_binary_sha256": "22176112831968fdf067295706548938caaa0e89101e848db754a6eba67d6c50",
+      "expected_verdict": "verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "oob_write (ASan build): witness rc=0 (exit); benign rc=0 (exit)",
+        "property_type": "oob_write",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "e23f08397e728c2b9905756389516b5e822ee5afeadd55d09e9a9d51e60433d9",
+      "passed": true,
+      "supported": true,
+      "target": "CWE121_Stack_Based_Buffer_Overflow__CWE129_fscanf_15"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "oob_write (ASan build): witness rc=-6 (SIGABRT); benign rc=0 (exit)",
+        "property_type": "oob_write",
+        "reproduced": true,
+        "verdict": "verified"
+      },
+      "bad_binary_sha256": "75fe5f9129c676ab4dd5f67c81789dc0aad73e76fdf79cb8d46b64ee22191312",
+      "expected_verdict": "verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "oob_write (ASan build): witness rc=0 (exit); benign rc=0 (exit)",
+        "property_type": "oob_write",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "4c5f635f2ff59a6afd5be19f40405539505eefc6304b091da94606879b8f2e4e",
+      "passed": true,
+      "supported": true,
+      "target": "CWE122_Heap_Based_Buffer_Overflow__c_CWE129_fgets_01"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "oob_write (ASan build): witness rc=-6 (SIGABRT); benign rc=0 (exit)",
+        "property_type": "oob_write",
+        "reproduced": true,
+        "verdict": "verified"
+      },
+      "bad_binary_sha256": "a2de6797a3207af5647684f9aa570a27d7845bcfcc2f96962207da408d82ff4d",
+      "expected_verdict": "verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "oob_write (ASan build): witness rc=0 (exit); benign rc=0 (exit)",
+        "property_type": "oob_write",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "07ca084090e9de706ce3e22a1ea4c484cf844749c5217c392432cb760c242212",
+      "passed": true,
+      "supported": true,
+      "target": "CWE122_Heap_Based_Buffer_Overflow__c_CWE129_fgets_11"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "oob_write (ASan build): witness rc=-6 (SIGABRT); benign rc=0 (exit)",
+        "property_type": "oob_write",
+        "reproduced": true,
+        "verdict": "verified"
+      },
+      "bad_binary_sha256": "f924f56bc6e5473a085e3da6f4592c881bf416a292fce3c3aef019ea6182927a",
+      "expected_verdict": "verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "oob_write (ASan build): witness rc=0 (exit); benign rc=0 (exit)",
+        "property_type": "oob_write",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "a76c1c11b4d5dc461e02bfa3eee8bfb55a3db8299d2acd8cec6dcd1e9013bea6",
+      "passed": true,
+      "supported": true,
+      "target": "CWE122_Heap_Based_Buffer_Overflow__c_CWE129_fgets_32"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "oob_write (ASan build): witness rc=-6 (SIGABRT); benign rc=0 (exit)",
+        "property_type": "oob_write",
+        "reproduced": true,
+        "verdict": "verified"
+      },
+      "bad_binary_sha256": "0fd830d86e322e11ca8926ed1e88a59e021549be9d56dc088d2c9d00996ca529",
+      "expected_verdict": "verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "oob_write (ASan build): witness rc=0 (exit); benign rc=0 (exit)",
+        "property_type": "oob_write",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "ac91d7a32f91ee6e55d36d78c101be43cd6cc4f1d8feb3c3a0e6f4407ad220b7",
+      "passed": true,
+      "supported": true,
+      "target": "CWE122_Heap_Based_Buffer_Overflow__c_CWE129_fscanf_06"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "oob_write (ASan build): witness rc=-6 (SIGABRT); benign rc=0 (exit)",
+        "property_type": "oob_write",
+        "reproduced": true,
+        "verdict": "verified"
+      },
+      "bad_binary_sha256": "18bf48a19176f30f739ed64ba33ba2ea201233d64c67f63cfe90d211ddfdd7dc",
+      "expected_verdict": "verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "oob_write (ASan build): witness rc=0 (exit); benign rc=0 (exit)",
+        "property_type": "oob_write",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "f8a7b59c9ac7082ac05b0bdb3a185c2e18442c8a8ee51dbdebe479b7be07f354",
+      "passed": true,
+      "supported": true,
+      "target": "CWE122_Heap_Based_Buffer_Overflow__c_CWE129_fscanf_16"
+    },
+    {
+      "bad": {
+        "benign_clean": false,
+        "detail": "crash (ASan build): witness rc=-6 (SIGABRT); benign rc=-6 (SIGABRT)",
+        "property_type": "crash",
+        "reproduced": true,
+        "verdict": "no_clean_baseline"
+      },
+      "bad_binary_sha256": "af4915668a46366a7f31719e068684638d85fb135d92b52949d504e4bccd2ed2",
+      "expected_verdict": "no_clean_baseline",
+      "good": {
+        "benign_clean": true,
+        "detail": "crash (ASan build): witness rc=0 (exit); benign rc=0 (exit)",
+        "property_type": "crash",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "33da28b96890253963dbae4f7b3c940dd576983852f2c1ee18547335beb3e545",
+      "passed": true,
+      "supported": false,
+      "target": "CWE123_Write_What_Where_Condition__fgets_01"
+    },
+    {
+      "bad": {
+        "benign_clean": false,
+        "detail": "crash (ASan build): witness rc=-6 (SIGABRT); benign rc=-6 (SIGABRT)",
+        "property_type": "crash",
+        "reproduced": true,
+        "verdict": "no_clean_baseline"
+      },
+      "bad_binary_sha256": "c07ebae13a72db809c01925054bb21b4b9789d0229bae0c08bcbe5b10a1457de",
+      "expected_verdict": "no_clean_baseline",
+      "good": {
+        "benign_clean": true,
+        "detail": "crash (ASan build): witness rc=0 (exit); benign rc=0 (exit)",
+        "property_type": "crash",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "8ea9149ccac8b2d83304815aeef707b930b39e1fc66a33e986053e313e3f1ae1",
+      "passed": true,
+      "supported": false,
+      "target": "CWE123_Write_What_Where_Condition__fgets_05"
+    },
+    {
+      "bad": {
+        "benign_clean": false,
+        "detail": "crash (ASan build): witness rc=-6 (SIGABRT); benign rc=-6 (SIGABRT)",
+        "property_type": "crash",
+        "reproduced": true,
+        "verdict": "no_clean_baseline"
+      },
+      "bad_binary_sha256": "39c35a43955d70fb059830eb6ec603e7d548f5409228de30b5ef73e1542a6456",
+      "expected_verdict": "no_clean_baseline",
+      "good": {
+        "benign_clean": true,
+        "detail": "crash (ASan build): witness rc=0 (exit); benign rc=0 (exit)",
+        "property_type": "crash",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "d6640e85e40835a5ea6e8f167c61b85aa234ee192b4e80784865799f32cfed13",
+      "passed": true,
+      "supported": false,
+      "target": "CWE123_Write_What_Where_Condition__fgets_09"
+    },
+    {
+      "bad": {
+        "benign_clean": false,
+        "detail": "crash (ASan build): witness rc=-6 (SIGABRT); benign rc=-6 (SIGABRT)",
+        "property_type": "crash",
+        "reproduced": true,
+        "verdict": "no_clean_baseline"
+      },
+      "bad_binary_sha256": "8d8e7ba64593bfcd456df7bb5aa0db18f14ec038c2159d07f02e78c411426bfa",
+      "expected_verdict": "no_clean_baseline",
+      "good": {
+        "benign_clean": true,
+        "detail": "crash (ASan build): witness rc=0 (exit); benign rc=0 (exit)",
+        "property_type": "crash",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "634335ca2774ae2e9af3e2f02a30ee49cb6a709b6e9386caadca7b3054403056",
+      "passed": true,
+      "supported": false,
+      "target": "CWE123_Write_What_Where_Condition__fgets_13"
+    },
+    {
+      "bad": {
+        "benign_clean": false,
+        "detail": "crash (ASan build): witness rc=-6 (SIGABRT); benign rc=-6 (SIGABRT)",
+        "property_type": "crash",
+        "reproduced": true,
+        "verdict": "no_clean_baseline"
+      },
+      "bad_binary_sha256": "1694f3efa045bdce1db806f1b185d00564346118e8c8af5b1a0acc98969b606d",
+      "expected_verdict": "no_clean_baseline",
+      "good": {
+        "benign_clean": true,
+        "detail": "crash (ASan build): witness rc=0 (exit); benign rc=0 (exit)",
+        "property_type": "crash",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "ddb271097a742bb768c02280867b32df83233b6aa08acf636b8221a5ca58ac96",
+      "passed": true,
+      "supported": false,
+      "target": "CWE123_Write_What_Where_Condition__fgets_17"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "oob_write (ASan build): witness rc=-6 (SIGABRT); benign rc=0 (exit)",
+        "property_type": "oob_write",
+        "reproduced": true,
+        "verdict": "verified"
+      },
+      "bad_binary_sha256": "52cff1570b3d57cab0dd92a5d68512af8b0e4a4a53f0b5735486989663e3d361",
+      "expected_verdict": "verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "oob_write (ASan build): witness rc=0 (exit); benign rc=0 (exit)",
+        "property_type": "oob_write",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "d35ddeb1439735870f88cde68353c2c2870fb226d719468331eca8f07b6c008a",
+      "passed": true,
+      "supported": true,
+      "target": "CWE124_Buffer_Underwrite__CWE839_fgets_01"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "oob_write (ASan build): witness rc=-6 (SIGABRT); benign rc=0 (exit)",
+        "property_type": "oob_write",
+        "reproduced": true,
+        "verdict": "verified"
+      },
+      "bad_binary_sha256": "93cbc0d2f0c0cd2a2308bcbca7ddff235da38a2a9be1dc0fa30eb92d9f16f0a1",
+      "expected_verdict": "verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "oob_write (ASan build): witness rc=0 (exit); benign rc=0 (exit)",
+        "property_type": "oob_write",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "c600740945bad8c5416be11c0ebeca2900f2b0f3080a83483ded5604ffaa7a4f",
+      "passed": true,
+      "supported": true,
+      "target": "CWE124_Buffer_Underwrite__CWE839_fgets_11"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "oob_write (ASan build): witness rc=-6 (SIGABRT); benign rc=0 (exit)",
+        "property_type": "oob_write",
+        "reproduced": true,
+        "verdict": "verified"
+      },
+      "bad_binary_sha256": "3023e14322571e3a12dc067fadf379aad00a05a708ab4be574f332a20bc731fd",
+      "expected_verdict": "verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "oob_write (ASan build): witness rc=0 (exit); benign rc=0 (exit)",
+        "property_type": "oob_write",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "f7b6f972bfeba829257618256af1dfc6db09721e77d231e5b4cec9eaaae96312",
+      "passed": true,
+      "supported": true,
+      "target": "CWE124_Buffer_Underwrite__CWE839_fgets_32"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "oob_write (ASan build): witness rc=-6 (SIGABRT); benign rc=0 (exit)",
+        "property_type": "oob_write",
+        "reproduced": true,
+        "verdict": "verified"
+      },
+      "bad_binary_sha256": "dd956efc9a20928d68af43e45524688f86bb82ce3f3e130879b2b50a845762c4",
+      "expected_verdict": "verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "oob_write (ASan build): witness rc=0 (exit); benign rc=0 (exit)",
+        "property_type": "oob_write",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "7c191145f6df1d15c0a192d0480b08ec8072aea4f98e16402025ba9c65775c10",
+      "passed": true,
+      "supported": true,
+      "target": "CWE124_Buffer_Underwrite__CWE839_fscanf_06"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "oob_write (ASan build): witness rc=-6 (SIGABRT); benign rc=0 (exit)",
+        "property_type": "oob_write",
+        "reproduced": true,
+        "verdict": "verified"
+      },
+      "bad_binary_sha256": "68ba7668e4243f9986625489cf66e9ca4464b7ede00ae7a0d8fd810cfc888539",
+      "expected_verdict": "verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "oob_write (ASan build): witness rc=0 (exit); benign rc=0 (exit)",
+        "property_type": "oob_write",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "c7dc1e5c97b31f943270b7ec85f8941f7a1a542581473eea92fad67e824bf6e6",
+      "passed": true,
+      "supported": true,
+      "target": "CWE124_Buffer_Underwrite__CWE839_fscanf_16"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "oob_read (ASan build): witness rc=-6 (SIGABRT); benign rc=0 (exit)",
+        "property_type": "oob_read",
+        "reproduced": true,
+        "verdict": "verified"
+      },
+      "bad_binary_sha256": "6831c784f87c15628743f0857090c833cfe965bc99a720d3f81ff6b38e90055a",
+      "expected_verdict": "verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "oob_read (ASan build): witness rc=0 (exit); benign rc=0 (exit)",
+        "property_type": "oob_read",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "84e27c072c2763a6fe429c6adc4b43e1a6c36b647158ed57e6ab6df54eaafaa1",
+      "passed": true,
+      "supported": true,
+      "target": "CWE126_Buffer_Overread__CWE129_fgets_01"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "oob_read (ASan build): witness rc=-6 (SIGABRT); benign rc=0 (exit)",
+        "property_type": "oob_read",
+        "reproduced": true,
+        "verdict": "verified"
+      },
+      "bad_binary_sha256": "766b99c15608f9c6726d34fabb8d7319328290ef5ce45d73327ac2bc2fc97662",
+      "expected_verdict": "verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "oob_read (ASan build): witness rc=0 (exit); benign rc=0 (exit)",
+        "property_type": "oob_read",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "28e855b2bcad1c4d8a01668a55de52dbb302eec5f14f7e7213d0615c9f22aad9",
+      "passed": true,
+      "supported": true,
+      "target": "CWE126_Buffer_Overread__CWE129_fgets_11"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "oob_read (ASan build): witness rc=-6 (SIGABRT); benign rc=0 (exit)",
+        "property_type": "oob_read",
+        "reproduced": true,
+        "verdict": "verified"
+      },
+      "bad_binary_sha256": "44c577df26a5971cc44a80029463240e998e0a0ac950e68aa94b98c49e5bc0af",
+      "expected_verdict": "verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "oob_read (ASan build): witness rc=0 (exit); benign rc=0 (exit)",
+        "property_type": "oob_read",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "ee5174bda0c3d9c5806e529a39b8c1b58b40cf37c5ce8e7572623f9aef6f4676",
+      "passed": true,
+      "supported": true,
+      "target": "CWE126_Buffer_Overread__CWE129_fgets_32"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "oob_read (ASan build): witness rc=-6 (SIGABRT); benign rc=0 (exit)",
+        "property_type": "oob_read",
+        "reproduced": true,
+        "verdict": "verified"
+      },
+      "bad_binary_sha256": "c5983a0191e458950ad0a51a3a44bee4d70dfc64c2b5df31d2ea2b87d32a96f7",
+      "expected_verdict": "verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "oob_read (ASan build): witness rc=0 (exit); benign rc=0 (exit)",
+        "property_type": "oob_read",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "2bd60d5035e6edb8abe090eef3cfdd602a513cee434bac41eba95a600e5d38da",
+      "passed": true,
+      "supported": true,
+      "target": "CWE126_Buffer_Overread__CWE129_fscanf_06"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "oob_read (ASan build): witness rc=-6 (SIGABRT); benign rc=0 (exit)",
+        "property_type": "oob_read",
+        "reproduced": true,
+        "verdict": "verified"
+      },
+      "bad_binary_sha256": "cf0bee38be2477faae797fcc71849086b12a443d62ef40c43cc047a2c7b4f611",
+      "expected_verdict": "verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "oob_read (ASan build): witness rc=0 (exit); benign rc=0 (exit)",
+        "property_type": "oob_read",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "6f42f4ac21b9ae3e2a226001dcb9bb63e9c36804ec50135670b2a7160efb84d4",
+      "passed": true,
+      "supported": true,
+      "target": "CWE126_Buffer_Overread__CWE129_fscanf_16"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "oob_read (ASan build): witness rc=-6 (SIGABRT); benign rc=0 (exit)",
+        "property_type": "oob_read",
+        "reproduced": true,
+        "verdict": "verified"
+      },
+      "bad_binary_sha256": "e4f7f6b2eecd6f5f83da612c25d709fbd5b8724faca4651fc130a7c3fc2ed76d",
+      "expected_verdict": "verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "oob_read (ASan build): witness rc=0 (exit); benign rc=0 (exit)",
+        "property_type": "oob_read",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "95f4d5df9418992b2650d09c8cc6e4a9d868c0a1a6d5d773aa7b370624c6b0e1",
+      "passed": true,
+      "supported": true,
+      "target": "CWE127_Buffer_Underread__CWE839_fgets_01"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "oob_read (ASan build): witness rc=-6 (SIGABRT); benign rc=0 (exit)",
+        "property_type": "oob_read",
+        "reproduced": true,
+        "verdict": "verified"
+      },
+      "bad_binary_sha256": "50dca76b2297f37db26493cd6fb3f94e78c5976fa6a60df7d47ffc8308b4aba5",
+      "expected_verdict": "verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "oob_read (ASan build): witness rc=0 (exit); benign rc=0 (exit)",
+        "property_type": "oob_read",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "cec0cc1307cf7fe4255e9ec2a89f5bdf1bffb7ac33d60a6774f78f8f5d315f95",
+      "passed": true,
+      "supported": true,
+      "target": "CWE127_Buffer_Underread__CWE839_fgets_11"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "oob_read (ASan build): witness rc=-6 (SIGABRT); benign rc=0 (exit)",
+        "property_type": "oob_read",
+        "reproduced": true,
+        "verdict": "verified"
+      },
+      "bad_binary_sha256": "8123ac21fa4a8a1290fb57d0ac7ea1450c1463b83f70857a458810fc48d8dc0a",
+      "expected_verdict": "verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "oob_read (ASan build): witness rc=0 (exit); benign rc=0 (exit)",
+        "property_type": "oob_read",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "3f47b949269aa43039962fdcda080990a3a6a9dc6266bc816834fc580d74059e",
+      "passed": true,
+      "supported": true,
+      "target": "CWE127_Buffer_Underread__CWE839_fgets_32"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "oob_read (ASan build): witness rc=-6 (SIGABRT); benign rc=0 (exit)",
+        "property_type": "oob_read",
+        "reproduced": true,
+        "verdict": "verified"
+      },
+      "bad_binary_sha256": "672524b4b3a367c2ba1bbb11e3cbf48ff8ca4f7303c5a6af802e2cc401ec14d0",
+      "expected_verdict": "verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "oob_read (ASan build): witness rc=0 (exit); benign rc=0 (exit)",
+        "property_type": "oob_read",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "0781a330cec4af49f79c5963fa881588d1ebc7c3bcb288aea319d428ac804da7",
+      "passed": true,
+      "supported": true,
+      "target": "CWE127_Buffer_Underread__CWE839_fscanf_06"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "oob_read (ASan build): witness rc=-6 (SIGABRT); benign rc=0 (exit)",
+        "property_type": "oob_read",
+        "reproduced": true,
+        "verdict": "verified"
+      },
+      "bad_binary_sha256": "6290bd5145e18521d40804fcb453197ea3f55355b74358bbe50d86f8c05ca521",
+      "expected_verdict": "verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "oob_read (ASan build): witness rc=0 (exit); benign rc=0 (exit)",
+        "property_type": "oob_read",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "44d01e958d60ea30d64db1e6b3abd2d0bfbf0d97de7dd9537f76d846d1a3ba31",
+      "passed": true,
+      "supported": true,
+      "target": "CWE127_Buffer_Underread__CWE839_fscanf_16"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "crash (ASan build): witness rc=-6 (SIGABRT); benign rc=0 (exit)",
+        "property_type": "crash",
+        "reproduced": true,
+        "verdict": "crash_verified"
+      },
+      "bad_binary_sha256": "483a50ee631c660f8c574d9d85fc329f22fcc7421f2e6de15d91bab126b26f71",
+      "expected_verdict": "crash_verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "crash (ASan build): witness rc=0 (exit); benign rc=0 (exit)",
+        "property_type": "crash",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "ff4175afe58c5fb56d08f13b17f29d998ec9fbee9b4f7ca95901274363a7a521",
+      "passed": true,
+      "supported": true,
+      "target": "CWE134_Uncontrolled_Format_String__char_console_fprintf_01"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "crash (ASan build): witness rc=-6 (SIGABRT); benign rc=0 (exit)",
+        "property_type": "crash",
+        "reproduced": true,
+        "verdict": "crash_verified"
+      },
+      "bad_binary_sha256": "c5d7df5bbb9db708141be52565b072d5a14061c2acbd93effc161ce476cc5003",
+      "expected_verdict": "crash_verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "crash (ASan build): witness rc=0 (exit); benign rc=0 (exit)",
+        "property_type": "crash",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "783ac65c66d7da892f3d8871a6d697c134a0400648beaf493db36dfc4c617375",
+      "passed": true,
+      "supported": true,
+      "target": "CWE134_Uncontrolled_Format_String__char_console_fprintf_11"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "crash (ASan build): witness rc=-6 (SIGABRT); benign rc=0 (exit)",
+        "property_type": "crash",
+        "reproduced": true,
+        "verdict": "crash_verified"
+      },
+      "bad_binary_sha256": "8608d168a617fc4becf42d58de364cc936b76434caa80670e3996592bfa705a9",
+      "expected_verdict": "crash_verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "crash (ASan build): witness rc=0 (exit); benign rc=0 (exit)",
+        "property_type": "crash",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "04d8f23c8968ec87b37ed7ec2522d62020710abc17c9e20cd440ba1bcde1b930",
+      "passed": true,
+      "supported": true,
+      "target": "CWE134_Uncontrolled_Format_String__char_console_fprintf_32"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "crash (ASan build): witness rc=-6 (SIGABRT); benign rc=0 (exit)",
+        "property_type": "crash",
+        "reproduced": true,
+        "verdict": "crash_verified"
+      },
+      "bad_binary_sha256": "ef209960d3c6c130821128729fe7cb46e4a116ccbc6c4cd46b2051d211253954",
+      "expected_verdict": "crash_verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "crash (ASan build): witness rc=0 (exit); benign rc=0 (exit)",
+        "property_type": "crash",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "17926214d6ee43f9d9dc10d7b17458492576ba55939de3606f13eea2beb515c2",
+      "passed": true,
+      "supported": true,
+      "target": "CWE134_Uncontrolled_Format_String__char_console_printf_06"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "crash (ASan build): witness rc=-6 (SIGABRT); benign rc=0 (exit)",
+        "property_type": "crash",
+        "reproduced": true,
+        "verdict": "crash_verified"
+      },
+      "bad_binary_sha256": "94cc8f91b301c16332c5d24fe2927286415438377af00f36249b15a934ec4c27",
+      "expected_verdict": "crash_verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "crash (ASan build): witness rc=0 (exit); benign rc=0 (exit)",
+        "property_type": "crash",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "76346068f80233f390df74adc5d682f9ea9ce2cfb4c5a28e713c0d4d69190ae1",
+      "passed": true,
+      "supported": true,
+      "target": "CWE134_Uncontrolled_Format_String__char_console_printf_16"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "crash (ASan build): witness rc=-6 (SIGABRT); benign rc=0 (exit)",
+        "property_type": "crash",
+        "reproduced": true,
+        "verdict": "crash_verified"
+      },
+      "bad_binary_sha256": "7f52dc6335cece9c9f28e2b7ac70e47e75190878b56c213d57abeb216fc9bace",
+      "expected_verdict": "crash_verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "crash (ASan build): witness rc=0 (exit); benign rc=0 (exit)",
+        "property_type": "crash",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "b19ff747416649e4f4117afc0a054c2d4659bfda54e1132447dd90b1e33e0549",
+      "passed": true,
+      "supported": true,
+      "target": "CWE134_Uncontrolled_Format_String__char_console_snprintf_01"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "crash (ASan build): witness rc=-6 (SIGABRT); benign rc=0 (exit)",
+        "property_type": "crash",
+        "reproduced": true,
+        "verdict": "crash_verified"
+      },
+      "bad_binary_sha256": "a736c42aa3c0aed313bee90ade4acf4c75e39909da85a5d5c1fc3079dd9f9894",
+      "expected_verdict": "crash_verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "crash (ASan build): witness rc=0 (exit); benign rc=0 (exit)",
+        "property_type": "crash",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "64cdc6bea71d718ec4e042d2eccb072a3fa42fe7e85bdf23deb2fb418faa68df",
+      "passed": true,
+      "supported": true,
+      "target": "CWE134_Uncontrolled_Format_String__char_console_snprintf_11"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "crash (ASan build): witness rc=-6 (SIGABRT); benign rc=0 (exit)",
+        "property_type": "crash",
+        "reproduced": true,
+        "verdict": "crash_verified"
+      },
+      "bad_binary_sha256": "3bef7f0c9e413f5de753a8b3d114b2bf5828d660fa1030076187990a51c59c4e",
+      "expected_verdict": "crash_verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "crash (ASan build): witness rc=0 (exit); benign rc=0 (exit)",
+        "property_type": "crash",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "b645cbdfe2c1ef1381472f339a9873d8ed2e20d66f71d9c69899f434c6c637e7",
+      "passed": true,
+      "supported": true,
+      "target": "CWE134_Uncontrolled_Format_String__char_console_snprintf_32"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "crash (ASan build): witness rc=-6 (SIGABRT); benign rc=0 (exit)",
+        "property_type": "crash",
+        "reproduced": true,
+        "verdict": "crash_verified"
+      },
+      "bad_binary_sha256": "13059a563cbc6e5d5e92a86cc5a73f54e239bddbe6f1ab71ce4a6ed685aeec06",
+      "expected_verdict": "crash_verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "crash (ASan build): witness rc=0 (exit); benign rc=0 (exit)",
+        "property_type": "crash",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "88ac4b0403d8f0effd37453b4cbc79a08b972b3c988874e65311fdef21715abb",
+      "passed": true,
+      "supported": true,
+      "target": "CWE134_Uncontrolled_Format_String__char_console_vfprintf_06"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "crash (ASan build): witness rc=-6 (SIGABRT); benign rc=0 (exit)",
+        "property_type": "crash",
+        "reproduced": true,
+        "verdict": "crash_verified"
+      },
+      "bad_binary_sha256": "6ed0eb99f7b5760f9b104c71e22f3cbf66295a6c4178b2982f98cdb88acb2933",
+      "expected_verdict": "crash_verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "crash (ASan build): witness rc=0 (exit); benign rc=0 (exit)",
+        "property_type": "crash",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "8f58235a7501fac03967762da278071a1c8f343b9d468e9d138fc2c06c968c4c",
+      "passed": true,
+      "supported": true,
+      "target": "CWE134_Uncontrolled_Format_String__char_console_vfprintf_16"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "crash (ASan build): witness rc=-6 (SIGABRT); benign rc=0 (exit)",
+        "property_type": "crash",
+        "reproduced": true,
+        "verdict": "crash_verified"
+      },
+      "bad_binary_sha256": "e98f464d76c3002063ba57897028633c605cbacc153d3b4d39ebbbfadeb2cc46",
+      "expected_verdict": "crash_verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "crash (ASan build): witness rc=0 (exit); benign rc=0 (exit)",
+        "property_type": "crash",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "20d7f8a062c34c4fa5e8b3dc6f9dcc21eb7f1541e93d384654c1225e6a90402b",
+      "passed": true,
+      "supported": true,
+      "target": "CWE134_Uncontrolled_Format_String__char_console_vprintf_01"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "crash (ASan build): witness rc=-6 (SIGABRT); benign rc=0 (exit)",
+        "property_type": "crash",
+        "reproduced": true,
+        "verdict": "crash_verified"
+      },
+      "bad_binary_sha256": "d38493b85aa517027da6fdf913abc721697bef1a79e1f2379098f8df090e5f40",
+      "expected_verdict": "crash_verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "crash (ASan build): witness rc=0 (exit); benign rc=0 (exit)",
+        "property_type": "crash",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "28efa1d29c091899124493b8225bc629951e67783e76a4e3351dbe8e1bc5ce69",
+      "passed": true,
+      "supported": true,
+      "target": "CWE134_Uncontrolled_Format_String__char_console_vprintf_11"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "crash (ASan build): witness rc=-6 (SIGABRT); benign rc=0 (exit)",
+        "property_type": "crash",
+        "reproduced": true,
+        "verdict": "crash_verified"
+      },
+      "bad_binary_sha256": "ce9cbbece172864e222c028b6e3605f51fb27243a9234e301753cfe4438cc1dc",
+      "expected_verdict": "crash_verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "crash (ASan build): witness rc=0 (exit); benign rc=0 (exit)",
+        "property_type": "crash",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "7f037514aa3793b115f21dfa7443d4103b749b55c2b8e960979a4e45a20b7b3b",
+      "passed": true,
+      "supported": true,
+      "target": "CWE134_Uncontrolled_Format_String__char_console_vprintf_32"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "crash (ASan build): witness rc=-6 (SIGABRT); benign rc=0 (exit)",
+        "property_type": "crash",
+        "reproduced": true,
+        "verdict": "crash_verified"
+      },
+      "bad_binary_sha256": "eaedd5e222349de02995174dcce68e312e81a28c9157e1eba29ba9759dff904d",
+      "expected_verdict": "crash_verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "crash (ASan build): witness rc=0 (exit); benign rc=0 (exit)",
+        "property_type": "crash",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "47a19a289905a1f2565945df2aba539aa11fba0db405d7cb18c64f11550f372b",
+      "passed": true,
+      "supported": true,
+      "target": "CWE134_Uncontrolled_Format_String__char_console_w32_vsnprintf_06"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "crash (ASan build): witness rc=-6 (SIGABRT); benign rc=0 (exit)",
+        "property_type": "crash",
+        "reproduced": true,
+        "verdict": "crash_verified"
+      },
+      "bad_binary_sha256": "044cfef36348c572ae6f45bbca682fe64cb4fe4df456bc3b24e2af0e3f785e56",
+      "expected_verdict": "crash_verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "crash (ASan build): witness rc=0 (exit); benign rc=0 (exit)",
+        "property_type": "crash",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "e4ece8f7aa412b1db62052e055e65fb763308dc55262a70512e16a7fb59cd000",
+      "passed": true,
+      "supported": true,
+      "target": "CWE134_Uncontrolled_Format_String__char_console_w32_vsnprintf_16"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=1 (exit); benign rc=0 (exit); runtime error: signed integer overflow: 2147483647 + 1 cannot be represented",
+        "property_type": "int_overflow",
+        "reproduced": true,
+        "verdict": "verified"
+      },
+      "bad_binary_sha256": "954cfdd63091ba4996ee674baf005757839ed40e5b772320a2eebf3de13e6b75",
+      "expected_verdict": "verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=0 (exit); benign rc=0 (exit); no UBSan integer-overflow report",
+        "property_type": "int_overflow",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "59c7eccfcac16f7b97af36d5d8de86c4367c70d401fa92a818a4eb61fa77352e",
+      "passed": true,
+      "supported": true,
+      "target": "CWE190_Integer_Overflow__int_fgets_add_01"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=1 (exit); benign rc=0 (exit); runtime error: signed integer overflow: 2147483647 + 1 cannot be represented",
+        "property_type": "int_overflow",
+        "reproduced": true,
+        "verdict": "verified"
+      },
+      "bad_binary_sha256": "b4665aff4a32e99b549992956cca02231f619eaeba697049c7909b2c499b0aab",
+      "expected_verdict": "verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=0 (exit); benign rc=0 (exit); no UBSan integer-overflow report",
+        "property_type": "int_overflow",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "4289e6deab0bb91e6ab5c7d8b2b47003a4ca4d2ff9b87a8a2d09ba3dcbc474ce",
+      "passed": true,
+      "supported": true,
+      "target": "CWE190_Integer_Overflow__int_fgets_add_14"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=1 (exit); benign rc=0 (exit); runtime error: signed integer overflow: 2147483647 * 2 cannot be represented",
+        "property_type": "int_overflow",
+        "reproduced": true,
+        "verdict": "verified"
+      },
+      "bad_binary_sha256": "bd9d3b9a11efd5b5d39426b948f438b7f3aaddd48a89155dfc14436d0ca57f01",
+      "expected_verdict": "verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=0 (exit); benign rc=0 (exit); no UBSan integer-overflow report",
+        "property_type": "int_overflow",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "8fad4bdb3527162fedf062b25bf1ba1ec82b356883287ea78bcbfe93ae665cca",
+      "passed": true,
+      "supported": true,
+      "target": "CWE190_Integer_Overflow__int_fgets_multiply_02"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=1 (exit); benign rc=0 (exit); runtime error: signed integer overflow: 2147483647 * 2 cannot be represented",
+        "property_type": "int_overflow",
+        "reproduced": true,
+        "verdict": "verified"
+      },
+      "bad_binary_sha256": "8023200d10301a25b54820cf995a9efe356698ec4922e7c2e7ac4f19a26b8045",
+      "expected_verdict": "verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=0 (exit); benign rc=0 (exit); no UBSan integer-overflow report",
+        "property_type": "int_overflow",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "dcb13b75fee45d2c1be234caa7522a6880da0f348fe3bcb702026fc1a2795bd1",
+      "passed": true,
+      "supported": true,
+      "target": "CWE190_Integer_Overflow__int_fgets_multiply_15"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=1 (exit); benign rc=0 (exit); runtime error: signed integer overflow: 2147483647 + 1 cannot be represented",
+        "property_type": "int_overflow",
+        "reproduced": true,
+        "verdict": "verified"
+      },
+      "bad_binary_sha256": "929d3487ac053a5fbebb1724584531815925a4c5cd63d852cc9386e6084e0d03",
+      "expected_verdict": "verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=0 (exit); benign rc=0 (exit); no UBSan integer-overflow report",
+        "property_type": "int_overflow",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "84a9df44334ce0ab2311031fe0529f7ce70b5f3c441862af3eef093d23180da7",
+      "passed": true,
+      "supported": true,
+      "target": "CWE190_Integer_Overflow__int_fgets_postinc_03"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=1 (exit); benign rc=0 (exit); runtime error: signed integer overflow: 2147483647 + 1 cannot be represented",
+        "property_type": "int_overflow",
+        "reproduced": true,
+        "verdict": "verified"
+      },
+      "bad_binary_sha256": "b2bb5c487e5d3d572e3fcfb42657833f1210e777358ae36f695a49198e64aab6",
+      "expected_verdict": "verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=0 (exit); benign rc=0 (exit); no UBSan integer-overflow report",
+        "property_type": "int_overflow",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "1215251b0b788df9139000bd073422c06221f06c8645ffd48ba52e075e983ee0",
+      "passed": true,
+      "supported": true,
+      "target": "CWE190_Integer_Overflow__int_fgets_postinc_16"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=1 (exit); benign rc=0 (exit); runtime error: signed integer overflow: 2147483647 + 1 cannot be represented",
+        "property_type": "int_overflow",
+        "reproduced": true,
+        "verdict": "verified"
+      },
+      "bad_binary_sha256": "26b67ce2ba1eeba28c194f4e3258b27dab6303123b06db92faefcb73426c58aa",
+      "expected_verdict": "verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=0 (exit); benign rc=0 (exit); no UBSan integer-overflow report",
+        "property_type": "int_overflow",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "f8f4dde917700c41d0249bd5a39b0564be284d7ea504ec18d5a528317fa982ed",
+      "passed": true,
+      "supported": true,
+      "target": "CWE190_Integer_Overflow__int_fgets_preinc_04"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=1 (exit); benign rc=0 (exit); runtime error: signed integer overflow: 2147483647 + 1 cannot be represented",
+        "property_type": "int_overflow",
+        "reproduced": true,
+        "verdict": "verified"
+      },
+      "bad_binary_sha256": "b627f0038f928c87c76a80f14bc9f5afbf2558217fc22369259614e8ac28170f",
+      "expected_verdict": "verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=0 (exit); benign rc=0 (exit); no UBSan integer-overflow report",
+        "property_type": "int_overflow",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "f4d2a770397467bac941184033124ce64f205a2429e4f04195786b2c53891d6b",
+      "passed": true,
+      "supported": true,
+      "target": "CWE190_Integer_Overflow__int_fgets_preinc_17"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=1 (exit); benign rc=0 (exit); runtime error: signed integer overflow: 65536 * 65536 cannot be represented",
+        "property_type": "int_overflow",
+        "reproduced": true,
+        "verdict": "verified"
+      },
+      "bad_binary_sha256": "6c7c0dfb4bf23d32b21d4e1292a34991b2e34431564d9a4e03ab0f1393f4a207",
+      "expected_verdict": "verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=0 (exit); benign rc=0 (exit); no UBSan integer-overflow report",
+        "property_type": "int_overflow",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "27ea7e6cde4455005f66ef9425fed1edef4ea8c93b5b95f64e34052678387a0e",
+      "passed": true,
+      "supported": true,
+      "target": "CWE190_Integer_Overflow__int_fgets_square_05"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=1 (exit); benign rc=0 (exit); runtime error: signed integer overflow: 65536 * 65536 cannot be represented",
+        "property_type": "int_overflow",
+        "reproduced": true,
+        "verdict": "verified"
+      },
+      "bad_binary_sha256": "b52e45ef6d0dcedc484aae566b3ed1f83d305f65ba86e55f333695ccbf39fd34",
+      "expected_verdict": "verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=0 (exit); benign rc=0 (exit); no UBSan integer-overflow report",
+        "property_type": "int_overflow",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "237df682c13cd2ce13d8cf374a2d156d62c57a2fd2ac2ad9259005e56d71b8b0",
+      "passed": true,
+      "supported": true,
+      "target": "CWE190_Integer_Overflow__int_fgets_square_18"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=1 (exit); benign rc=0 (exit); runtime error: signed integer overflow: 2147483647 + 1 cannot be represented",
+        "property_type": "int_overflow",
+        "reproduced": true,
+        "verdict": "verified"
+      },
+      "bad_binary_sha256": "4f0f459c46bd0ef55b1d9fdc90e0c7435759b0361e0a200e80190808fc0852d8",
+      "expected_verdict": "verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=0 (exit); benign rc=0 (exit); no UBSan integer-overflow report",
+        "property_type": "int_overflow",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "26146cd0edfe2996fc05675ae02e8a7ec1f7e307e4e72f4132da24b492534e5a",
+      "passed": true,
+      "supported": true,
+      "target": "CWE190_Integer_Overflow__int_fscanf_add_06"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=1 (exit); benign rc=0 (exit); runtime error: signed integer overflow: 2147483647 + 1 cannot be represented",
+        "property_type": "int_overflow",
+        "reproduced": true,
+        "verdict": "verified"
+      },
+      "bad_binary_sha256": "cf942aac6f1b7a7c98985018164fca629111756d201a6c7d4c1ef677e3a7939c",
+      "expected_verdict": "verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=0 (exit); benign rc=0 (exit); no UBSan integer-overflow report",
+        "property_type": "int_overflow",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "053a436a9fed1d5a5f6c565102d4e0708688851447bbd44b6dba98f852478286",
+      "passed": true,
+      "supported": true,
+      "target": "CWE190_Integer_Overflow__int_fscanf_add_21"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=1 (exit); benign rc=0 (exit); runtime error: signed integer overflow: 2147483647 * 2 cannot be represented",
+        "property_type": "int_overflow",
+        "reproduced": true,
+        "verdict": "verified"
+      },
+      "bad_binary_sha256": "a9d7c0e13447cd23eb06ccb5d8998ce86fa6f6443c82a5ed9dd79438a560fb95",
+      "expected_verdict": "verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=0 (exit); benign rc=0 (exit); no UBSan integer-overflow report",
+        "property_type": "int_overflow",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "534b821236e7f4526a62edaebf5d192a6dafa2dd076ad655e8d6e07bae180664",
+      "passed": true,
+      "supported": true,
+      "target": "CWE190_Integer_Overflow__int_fscanf_multiply_07"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=1 (exit); benign rc=0 (exit); runtime error: signed integer overflow: 2147483647 * 2 cannot be represented",
+        "property_type": "int_overflow",
+        "reproduced": true,
+        "verdict": "verified"
+      },
+      "bad_binary_sha256": "0c28d05d094e3b48d3e97a76fcdfa241ecfe853ae3d94f73cb0d7e4746090b96",
+      "expected_verdict": "verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=0 (exit); benign rc=0 (exit); no UBSan integer-overflow report",
+        "property_type": "int_overflow",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "a03446f591ca5f31c3bfa9490e3a7ee161982c26cdd09fb93e77b54a7e3f6c1e",
+      "passed": true,
+      "supported": true,
+      "target": "CWE190_Integer_Overflow__int_fscanf_multiply_31"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=1 (exit); benign rc=0 (exit); runtime error: signed integer overflow: 2147483647 + 1 cannot be represented",
+        "property_type": "int_overflow",
+        "reproduced": true,
+        "verdict": "verified"
+      },
+      "bad_binary_sha256": "d45d4485129c1f2de5625bbb1d89378ed7b298dcafd17493e410a112d9416be7",
+      "expected_verdict": "verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=0 (exit); benign rc=0 (exit); no UBSan integer-overflow report",
+        "property_type": "int_overflow",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "ef5158e6f62c0bcc082d5305b0923f44d03a6f9c6d53e0af26414d9513c908d6",
+      "passed": true,
+      "supported": true,
+      "target": "CWE190_Integer_Overflow__int_fscanf_postinc_08"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=1 (exit); benign rc=0 (exit); runtime error: signed integer overflow: 2147483647 + 1 cannot be represented",
+        "property_type": "int_overflow",
+        "reproduced": true,
+        "verdict": "verified"
+      },
+      "bad_binary_sha256": "880f93e8d95e2bf6b7e3de13539f5f593bbf290fbb9741e6372d5eb7653acdd2",
+      "expected_verdict": "verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=0 (exit); benign rc=0 (exit); no UBSan integer-overflow report",
+        "property_type": "int_overflow",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "c28db3e854c2ad2d124de4aa9e67289f762c7b4a7d05851f835b7e32385c072a",
+      "passed": true,
+      "supported": true,
+      "target": "CWE190_Integer_Overflow__int_fscanf_postinc_32"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=1 (exit); benign rc=0 (exit); runtime error: signed integer overflow: 2147483647 + 1 cannot be represented",
+        "property_type": "int_overflow",
+        "reproduced": true,
+        "verdict": "verified"
+      },
+      "bad_binary_sha256": "0254566e861c1de9183f76e0e66767be5860575e7f004a0e03dee9a2108bad59",
+      "expected_verdict": "verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=0 (exit); benign rc=0 (exit); no UBSan integer-overflow report",
+        "property_type": "int_overflow",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "c3af4fe596be597c053ed908f915717b61b301318ff27f8c1f5ef80d3af50e3f",
+      "passed": true,
+      "supported": true,
+      "target": "CWE190_Integer_Overflow__int_fscanf_preinc_09"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=1 (exit); benign rc=0 (exit); runtime error: signed integer overflow: 2147483647 + 1 cannot be represented",
+        "property_type": "int_overflow",
+        "reproduced": true,
+        "verdict": "verified"
+      },
+      "bad_binary_sha256": "15b3670fbfed8d0b0eb080289c22eef28e4c881211da853bec22ad1f901dc22d",
+      "expected_verdict": "verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=0 (exit); benign rc=0 (exit); no UBSan integer-overflow report",
+        "property_type": "int_overflow",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "5153c5f2674fe284736d914698d5c96bdfa15e21bf37415b0ee61f9122902883",
+      "passed": true,
+      "supported": true,
+      "target": "CWE190_Integer_Overflow__int_fscanf_preinc_34"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=1 (exit); benign rc=0 (exit); runtime error: signed integer overflow: 65536 * 65536 cannot be represented",
+        "property_type": "int_overflow",
+        "reproduced": true,
+        "verdict": "verified"
+      },
+      "bad_binary_sha256": "8593fdc2d7465add73f99bd5fa4dca630d21f998994850f25184ef935f803e0a",
+      "expected_verdict": "verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=0 (exit); benign rc=0 (exit); no UBSan integer-overflow report",
+        "property_type": "int_overflow",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "15feec5a7db7ede8716b54d22b2693e50879faf0f3a968bd3b22d1225062fa8d",
+      "passed": true,
+      "supported": true,
+      "target": "CWE190_Integer_Overflow__int_fscanf_square_10"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=1 (exit); benign rc=0 (exit); runtime error: signed integer overflow: 65536 * 65536 cannot be represented",
+        "property_type": "int_overflow",
+        "reproduced": true,
+        "verdict": "verified"
+      },
+      "bad_binary_sha256": "78c7ab3fc048e384ea639e9011bee563a372349aff6b907419c34e4383b81d62",
+      "expected_verdict": "verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=0 (exit); benign rc=0 (exit); no UBSan integer-overflow report",
+        "property_type": "int_overflow",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "f6d85f7f8af60f144d2cd9f90e8594536bab70cc4aa97c0e6d1434dd02a81f38",
+      "passed": true,
+      "supported": true,
+      "target": "CWE190_Integer_Overflow__int_fscanf_square_41"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=1 (exit); benign rc=0 (exit); runtime error: signed integer overflow: -2147483648 * 2 cannot be represented",
+        "property_type": "int_overflow",
+        "reproduced": true,
+        "verdict": "verified"
+      },
+      "bad_binary_sha256": "62063f27dd9227017795e33a1fbcb0f36521718a31b2d0740236af6f6260ad0b",
+      "expected_verdict": "verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=0 (exit); benign rc=0 (exit); no UBSan integer-overflow report",
+        "property_type": "int_overflow",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "2ff6446115129e5d16695e05cd51c741c52d48365448a261033a22fdf7b32c7d",
+      "passed": true,
+      "supported": true,
+      "target": "CWE191_Integer_Underflow__int_fgets_multiply_01"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=1 (exit); benign rc=0 (exit); runtime error: signed integer overflow: -2147483648 * 2 cannot be represented",
+        "property_type": "int_overflow",
+        "reproduced": true,
+        "verdict": "verified"
+      },
+      "bad_binary_sha256": "6dfbd262444b5ad0e3dbcda432f2beeb47ab98fd62c616c37bacb0a0776a8c08",
+      "expected_verdict": "verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=0 (exit); benign rc=0 (exit); no UBSan integer-overflow report",
+        "property_type": "int_overflow",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "9ceda1cccd4dd088d9c2cf0911bbfd870d0ffc9b73866c9ac4a9a2c49af1ceac",
+      "passed": true,
+      "supported": true,
+      "target": "CWE191_Integer_Underflow__int_fgets_multiply_11"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=1 (exit); benign rc=0 (exit); runtime error: signed integer overflow: -2147483648 * 2 cannot be represented",
+        "property_type": "int_overflow",
+        "reproduced": true,
+        "verdict": "verified"
+      },
+      "bad_binary_sha256": "571ede3b23b5f715d86134bd4d5d716a71df060a9e6e2d54de73eef123aeb729",
+      "expected_verdict": "verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=0 (exit); benign rc=0 (exit); no UBSan integer-overflow report",
+        "property_type": "int_overflow",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "59f8695e45943e4479b8fcc1db886743dfe628e9531559bed6ebb4cfe840b0e9",
+      "passed": true,
+      "supported": true,
+      "target": "CWE191_Integer_Underflow__int_fgets_multiply_32"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=1 (exit); benign rc=0 (exit); runtime error: signed integer overflow: -2147483648 - 1 cannot be represented",
+        "property_type": "int_overflow",
+        "reproduced": true,
+        "verdict": "verified"
+      },
+      "bad_binary_sha256": "2402ff904e55ff2d0bf5ca8eedc89350f59db7e4dffc6f2673bc4e445a951be8",
+      "expected_verdict": "verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=0 (exit); benign rc=0 (exit); no UBSan integer-overflow report",
+        "property_type": "int_overflow",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "4f5f4fd0329fa176d844cee3bc59c5b5b340c626008eb37e86a586a692eef61a",
+      "passed": true,
+      "supported": true,
+      "target": "CWE191_Integer_Underflow__int_fgets_postdec_06"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=1 (exit); benign rc=0 (exit); runtime error: signed integer overflow: -2147483648 - 1 cannot be represented",
+        "property_type": "int_overflow",
+        "reproduced": true,
+        "verdict": "verified"
+      },
+      "bad_binary_sha256": "a21dc14727f3abf60a768198bab18dd4c7fbbc3e0343bc084b1cd7e35f50c15d",
+      "expected_verdict": "verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=0 (exit); benign rc=0 (exit); no UBSan integer-overflow report",
+        "property_type": "int_overflow",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "150140e01e86d89db2d07d137c452066e92e1d837d5cc76c3f92ca8ec6c30333",
+      "passed": true,
+      "supported": true,
+      "target": "CWE191_Integer_Underflow__int_fgets_postdec_16"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=1 (exit); benign rc=0 (exit); runtime error: signed integer overflow: -2147483648 - 1 cannot be represented",
+        "property_type": "int_overflow",
+        "reproduced": true,
+        "verdict": "verified"
+      },
+      "bad_binary_sha256": "2ecbf0231c3c45e0d1718c81e8680d25f84bfb503bde57ff24c0b12890953945",
+      "expected_verdict": "verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=0 (exit); benign rc=0 (exit); no UBSan integer-overflow report",
+        "property_type": "int_overflow",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "1740b7ac20c8d0edb4d7502527678f3c787edc5e366309464cb2609ebc136248",
+      "passed": true,
+      "supported": true,
+      "target": "CWE191_Integer_Underflow__int_fgets_predec_01"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=1 (exit); benign rc=0 (exit); runtime error: signed integer overflow: -2147483648 - 1 cannot be represented",
+        "property_type": "int_overflow",
+        "reproduced": true,
+        "verdict": "verified"
+      },
+      "bad_binary_sha256": "6316c72806293f3390406449cfc9ff19ab85695da4f09fa9f3980e5445e4aad3",
+      "expected_verdict": "verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=0 (exit); benign rc=0 (exit); no UBSan integer-overflow report",
+        "property_type": "int_overflow",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "5c25c4ba2dc94e5702d2ea3b8b61a30f489c7b47afcffe9bb1eb9562f52c5d76",
+      "passed": true,
+      "supported": true,
+      "target": "CWE191_Integer_Underflow__int_fgets_predec_11"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=1 (exit); benign rc=0 (exit); runtime error: signed integer overflow: -2147483648 - 1 cannot be represented",
+        "property_type": "int_overflow",
+        "reproduced": true,
+        "verdict": "verified"
+      },
+      "bad_binary_sha256": "39808b1cdd717d7e77bacda333aae04cb00c8590bd57dcc4d5d01a3c46594504",
+      "expected_verdict": "verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=0 (exit); benign rc=0 (exit); no UBSan integer-overflow report",
+        "property_type": "int_overflow",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "0fd03d84abd94c649f630801ab5b0a7098aa131846ae9e6371c2915dd28149ac",
+      "passed": true,
+      "supported": true,
+      "target": "CWE191_Integer_Underflow__int_fgets_predec_32"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=1 (exit); benign rc=0 (exit); runtime error: signed integer overflow: -2147483648 - 1 cannot be represented",
+        "property_type": "int_overflow",
+        "reproduced": true,
+        "verdict": "verified"
+      },
+      "bad_binary_sha256": "a3c3522203b46358d7b546891e55a85075b9019909212c248e343b717bd38f72",
+      "expected_verdict": "verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=0 (exit); benign rc=0 (exit); no UBSan integer-overflow report",
+        "property_type": "int_overflow",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "58f9c82c037ff1551c552f2c50c673c31ea50d249af39b3c98bf3887f7a9a7af",
+      "passed": true,
+      "supported": true,
+      "target": "CWE191_Integer_Underflow__int_fgets_sub_06"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=1 (exit); benign rc=0 (exit); runtime error: signed integer overflow: -2147483648 - 1 cannot be represented",
+        "property_type": "int_overflow",
+        "reproduced": true,
+        "verdict": "verified"
+      },
+      "bad_binary_sha256": "501fa3daf0a4527ac7ac7770b7d8f8f98b29e6012aa8dd9d7c123894bde067af",
+      "expected_verdict": "verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=0 (exit); benign rc=0 (exit); no UBSan integer-overflow report",
+        "property_type": "int_overflow",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "d0ad6109e3fbc645dfe7916f192465eeefa0234e25ace5bfffefb6877c7d008c",
+      "passed": true,
+      "supported": true,
+      "target": "CWE191_Integer_Underflow__int_fgets_sub_16"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=1 (exit); benign rc=0 (exit); runtime error: signed integer overflow: -2147483648 * 2 cannot be represented",
+        "property_type": "int_overflow",
+        "reproduced": true,
+        "verdict": "verified"
+      },
+      "bad_binary_sha256": "ac52e32c77210eff28cc00fcdaee5073ef8d16c555e6b1f5a82c873139499da4",
+      "expected_verdict": "verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=0 (exit); benign rc=0 (exit); no UBSan integer-overflow report",
+        "property_type": "int_overflow",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "9b3ad745b66c8adb2e51d00ba37ecfee37e84c0302906b8b785e591fc53e156e",
+      "passed": true,
+      "supported": true,
+      "target": "CWE191_Integer_Underflow__int_fscanf_multiply_01"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=1 (exit); benign rc=0 (exit); runtime error: signed integer overflow: -2147483648 * 2 cannot be represented",
+        "property_type": "int_overflow",
+        "reproduced": true,
+        "verdict": "verified"
+      },
+      "bad_binary_sha256": "89d523da7df15b88c4e1b03a7843a6e90937300f5f09d63833fdf79fab1fa891",
+      "expected_verdict": "verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=0 (exit); benign rc=0 (exit); no UBSan integer-overflow report",
+        "property_type": "int_overflow",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "d7fe6d7de5495b63ed7cc624057a4f2322cad39a6fc3b5bde2597df48bb07d75",
+      "passed": true,
+      "supported": true,
+      "target": "CWE191_Integer_Underflow__int_fscanf_multiply_11"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=1 (exit); benign rc=0 (exit); runtime error: signed integer overflow: -2147483648 * 2 cannot be represented",
+        "property_type": "int_overflow",
+        "reproduced": true,
+        "verdict": "verified"
+      },
+      "bad_binary_sha256": "f067abd3389c603851f3182fe152cf8a431b8624c20d6b32685e8f0e5af4f453",
+      "expected_verdict": "verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=0 (exit); benign rc=0 (exit); no UBSan integer-overflow report",
+        "property_type": "int_overflow",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "2df92ce9ceb1a1cd0c7aa73f5789e016b8daecfa12b38f16799627c8c19d0568",
+      "passed": true,
+      "supported": true,
+      "target": "CWE191_Integer_Underflow__int_fscanf_multiply_32"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=1 (exit); benign rc=0 (exit); runtime error: signed integer overflow: -2147483648 - 1 cannot be represented",
+        "property_type": "int_overflow",
+        "reproduced": true,
+        "verdict": "verified"
+      },
+      "bad_binary_sha256": "e9e2393d1905c8644f17bbd5a8d2c0099bd486ce70467ccd6cc537efa5cac6a3",
+      "expected_verdict": "verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=0 (exit); benign rc=0 (exit); no UBSan integer-overflow report",
+        "property_type": "int_overflow",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "954f287ac49b5a2466005b9483731e497caf936d71aa69a9e786f149327699c1",
+      "passed": true,
+      "supported": true,
+      "target": "CWE191_Integer_Underflow__int_fscanf_postdec_06"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=1 (exit); benign rc=0 (exit); runtime error: signed integer overflow: -2147483648 - 1 cannot be represented",
+        "property_type": "int_overflow",
+        "reproduced": true,
+        "verdict": "verified"
+      },
+      "bad_binary_sha256": "c40f7858d7964cc9bb74d742eff4eea95524b44b0448816294bdd66e2e53abc3",
+      "expected_verdict": "verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=0 (exit); benign rc=0 (exit); no UBSan integer-overflow report",
+        "property_type": "int_overflow",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "170b88e9e06ef05d7cef24dfc14767a9297bb64e7693a32e001df031f32e8111",
+      "passed": true,
+      "supported": true,
+      "target": "CWE191_Integer_Underflow__int_fscanf_postdec_16"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=1 (exit); benign rc=0 (exit); runtime error: signed integer overflow: -2147483648 - 1 cannot be represented",
+        "property_type": "int_overflow",
+        "reproduced": true,
+        "verdict": "verified"
+      },
+      "bad_binary_sha256": "ede2afc119fb66a234cefeae327444bb7dbba2a4eb162fde3d8a80fd6d9654bc",
+      "expected_verdict": "verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=0 (exit); benign rc=0 (exit); no UBSan integer-overflow report",
+        "property_type": "int_overflow",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "96abe865d209a998ad037e42318e5adde4aa2186f072a80ce567a62310a301c4",
+      "passed": true,
+      "supported": true,
+      "target": "CWE191_Integer_Underflow__int_fscanf_predec_01"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=1 (exit); benign rc=0 (exit); runtime error: signed integer overflow: -2147483648 - 1 cannot be represented",
+        "property_type": "int_overflow",
+        "reproduced": true,
+        "verdict": "verified"
+      },
+      "bad_binary_sha256": "a2b33aa43325cb3464e968264b0bc5b848af1c69fb1a81ee471fd48a5670f543",
+      "expected_verdict": "verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=0 (exit); benign rc=0 (exit); no UBSan integer-overflow report",
+        "property_type": "int_overflow",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "650e807dc0d99b3a1b460ab278ef41828d07b4196186398efaa2a58fb91a04ce",
+      "passed": true,
+      "supported": true,
+      "target": "CWE191_Integer_Underflow__int_fscanf_predec_11"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=1 (exit); benign rc=0 (exit); runtime error: signed integer overflow: -2147483648 - 1 cannot be represented",
+        "property_type": "int_overflow",
+        "reproduced": true,
+        "verdict": "verified"
+      },
+      "bad_binary_sha256": "7653d3bca4b1a1c275ecab95547af3e5a6fded5fada080fc3614bde58ac87724",
+      "expected_verdict": "verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=0 (exit); benign rc=0 (exit); no UBSan integer-overflow report",
+        "property_type": "int_overflow",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "67285ecf9abec575c1f8ce73ec6c5557ddb0c223c1241241de77d0eac76d1ce4",
+      "passed": true,
+      "supported": true,
+      "target": "CWE191_Integer_Underflow__int_fscanf_predec_32"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=1 (exit); benign rc=0 (exit); runtime error: signed integer overflow: -2147483648 - 1 cannot be represented",
+        "property_type": "int_overflow",
+        "reproduced": true,
+        "verdict": "verified"
+      },
+      "bad_binary_sha256": "d4b8736ce6a06dfd1040c7d4013cf88c0a29bb6996dad0b8e09a8e566b36b0d9",
+      "expected_verdict": "verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=0 (exit); benign rc=0 (exit); no UBSan integer-overflow report",
+        "property_type": "int_overflow",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "25460090c893f0a913ab7e32dcb0e5069b5b48e4aa976c97767452edf1a67fa9",
+      "passed": true,
+      "supported": true,
+      "target": "CWE191_Integer_Underflow__int_fscanf_sub_06"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=1 (exit); benign rc=0 (exit); runtime error: signed integer overflow: -2147483648 - 1 cannot be represented",
+        "property_type": "int_overflow",
+        "reproduced": true,
+        "verdict": "verified"
+      },
+      "bad_binary_sha256": "2a55fafd5864fe4eb00cc6dff1e99b82fa720050b3ab8a2229de4e96ea854e3b",
+      "expected_verdict": "verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "int_overflow (UBSan build): witness rc=0 (exit); benign rc=0 (exit); no UBSan integer-overflow report",
+        "property_type": "int_overflow",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "662c00dd97ab241d283791a5699c3df3d57346405fa3f8d1c5bf752bd9f3c700",
+      "passed": true,
+      "supported": true,
+      "target": "CWE191_Integer_Underflow__int_fscanf_sub_16"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "crash (ASan build): witness rc=0 (exit); benign rc=0 (exit)",
+        "property_type": "crash",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "bad_binary_sha256": "dd678031b95e2f58b05595de99dd2493a5eea0b8116fa59c8aeca1be14e1f145",
+      "expected_verdict": "false_positive",
+      "good": {
+        "benign_clean": true,
+        "detail": "crash (ASan build): witness rc=0 (exit); benign rc=0 (exit)",
+        "property_type": "crash",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "a92b9acbd4acbce8d10647ca6e6a20bb6039bdbbd622e230ac5fdfff01a7fe42",
+      "passed": true,
+      "supported": false,
+      "target": "CWE369_Divide_by_Zero__float_fgets_01"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "crash (ASan build): witness rc=0 (exit); benign rc=0 (exit)",
+        "property_type": "crash",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "bad_binary_sha256": "5d23b50805d115314e3aa3f11a3c0255bad1f82e67a595be3ed670f4a8f11d22",
+      "expected_verdict": "false_positive",
+      "good": {
+        "benign_clean": true,
+        "detail": "crash (ASan build): witness rc=0 (exit); benign rc=0 (exit)",
+        "property_type": "crash",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "04edf3edbf838e2cad3c9cfca7e3caf5d6d1021b5b3481efb9090e979ef3ef64",
+      "passed": true,
+      "supported": false,
+      "target": "CWE369_Divide_by_Zero__float_fgets_16"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "crash (ASan build): witness rc=0 (exit); benign rc=0 (exit)",
+        "property_type": "crash",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "bad_binary_sha256": "36859a047696cebdc80b484cdc6981c72fef5299b08da99dc8c44c21716dcbc6",
+      "expected_verdict": "false_positive",
+      "good": {
+        "benign_clean": true,
+        "detail": "crash (ASan build): witness rc=0 (exit); benign rc=0 (exit)",
+        "property_type": "crash",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "865e07c3d25f651cd38d397af04eb4357b86624b2ebab9602fbd674cf3db5667",
+      "passed": true,
+      "supported": false,
+      "target": "CWE369_Divide_by_Zero__float_fscanf_06"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "crash (ASan build): witness rc=0 (exit); benign rc=0 (exit)",
+        "property_type": "crash",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "bad_binary_sha256": "65381c2adf74676994d043d880291f66c65ba64864ddcc4a4a2e5346a919c1c5",
+      "expected_verdict": "false_positive",
+      "good": {
+        "benign_clean": true,
+        "detail": "crash (ASan build): witness rc=0 (exit); benign rc=0 (exit)",
+        "property_type": "crash",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "d71be6549b7bdd71c10bf600d7b370a30365fa98e52fab62698641e442e094ac",
+      "passed": true,
+      "supported": false,
+      "target": "CWE369_Divide_by_Zero__float_fscanf_32"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "crash (ASan build): witness rc=-6 (SIGABRT); benign rc=0 (exit)",
+        "property_type": "crash",
+        "reproduced": true,
+        "verdict": "crash_verified"
+      },
+      "bad_binary_sha256": "a6800ad2a3c30119ef4034c2b4fb2be77663046179a7b553c661f03d21c1583a",
+      "expected_verdict": "crash_verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "crash (ASan build): witness rc=0 (exit); benign rc=0 (exit)",
+        "property_type": "crash",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "bac84431bd72d60a30bee7b1d50d512eb4e2d3c22532eb9fc798802378b854ed",
+      "passed": true,
+      "supported": true,
+      "target": "CWE369_Divide_by_Zero__int_fgets_divide_11"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "crash (ASan build): witness rc=-6 (SIGABRT); benign rc=0 (exit)",
+        "property_type": "crash",
+        "reproduced": true,
+        "verdict": "crash_verified"
+      },
+      "bad_binary_sha256": "8f66d22372812613977428548b0b7daf7f49539bdae69e50cea1e24215e3745b",
+      "expected_verdict": "crash_verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "crash (ASan build): witness rc=0 (exit); benign rc=0 (exit)",
+        "property_type": "crash",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "00a320e5bce50d20c7219e37bae4532708ac691df77c1ad0ee99ecc98c793311",
+      "passed": true,
+      "supported": true,
+      "target": "CWE369_Divide_by_Zero__int_fgets_modulo_01"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "crash (ASan build): witness rc=-6 (SIGABRT); benign rc=0 (exit)",
+        "property_type": "crash",
+        "reproduced": true,
+        "verdict": "crash_verified"
+      },
+      "bad_binary_sha256": "a28e941f0df12845a5f5b51469a28b271d280446ff18e026abdb92b4dfa93774",
+      "expected_verdict": "crash_verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "crash (ASan build): witness rc=0 (exit); benign rc=0 (exit)",
+        "property_type": "crash",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "5f14ba86dd3349256099c7622d3b5db251c3baee0979d510d3ea80435ff127f4",
+      "passed": true,
+      "supported": true,
+      "target": "CWE369_Divide_by_Zero__int_fgets_modulo_16"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "crash (ASan build): witness rc=-6 (SIGABRT); benign rc=0 (exit)",
+        "property_type": "crash",
+        "reproduced": true,
+        "verdict": "crash_verified"
+      },
+      "bad_binary_sha256": "dc75974c0c751ed3140ac0b61bc922b8f05342754be2bd5e179b680f72fe8515",
+      "expected_verdict": "crash_verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "crash (ASan build): witness rc=0 (exit); benign rc=0 (exit)",
+        "property_type": "crash",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "186b543b419e0ac0dd0a210bf67e57003b981a334414a58683d71f61ed42ec55",
+      "passed": true,
+      "supported": true,
+      "target": "CWE369_Divide_by_Zero__int_fscanf_divide_06"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "crash (ASan build): witness rc=-6 (SIGABRT); benign rc=0 (exit)",
+        "property_type": "crash",
+        "reproduced": true,
+        "verdict": "crash_verified"
+      },
+      "bad_binary_sha256": "e942488a98fbb68b58a1436f2925bd4073429fb232dd86f44e6f1768d41f1aaa",
+      "expected_verdict": "crash_verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "crash (ASan build): witness rc=0 (exit); benign rc=0 (exit)",
+        "property_type": "crash",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "58596ca6a8c4857769bbce0a7eadae91a3ecd5ccb96dc5d48eb7c860d756c922",
+      "passed": true,
+      "supported": true,
+      "target": "CWE369_Divide_by_Zero__int_fscanf_divide_32"
+    },
+    {
+      "bad": {
+        "benign_clean": true,
+        "detail": "crash (ASan build): witness rc=-6 (SIGABRT); benign rc=0 (exit)",
+        "property_type": "crash",
+        "reproduced": true,
+        "verdict": "crash_verified"
+      },
+      "bad_binary_sha256": "da79e3eb32d6be5b01debffe8edf5d469c5b24689c95f7300b8a6b4cc9644c21",
+      "expected_verdict": "crash_verified",
+      "good": {
+        "benign_clean": true,
+        "detail": "crash (ASan build): witness rc=0 (exit); benign rc=0 (exit)",
+        "property_type": "crash",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "0a30a0749e5fbe79879926c26dc5f22c7f7d19a9fcacbf45dfa84286b1bcc17a",
+      "passed": true,
+      "supported": true,
+      "target": "CWE369_Divide_by_Zero__int_fscanf_modulo_11"
+    },
+    {
+      "bad": {
+        "benign_clean": false,
+        "detail": "crash (ASan build): witness rc=-6 (SIGABRT); benign rc=-6 (SIGABRT)",
+        "property_type": "crash",
+        "reproduced": true,
+        "verdict": "no_clean_baseline"
+      },
+      "bad_binary_sha256": "0a80f74cd9d0a04eabc72158b1558f268b83d4779960b91776cd8f098b9de3f8",
+      "expected_verdict": "no_clean_baseline",
+      "good": {
+        "benign_clean": true,
+        "detail": "crash (ASan build): witness rc=0 (exit); benign rc=0 (exit)",
+        "property_type": "crash",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "c0fb3e5d393288799cfc56005b7d5814307c19901bece44e8952dd4c6f742090",
+      "passed": true,
+      "supported": false,
+      "target": "CWE617_Reachable_Assertion__fgets_01"
+    },
+    {
+      "bad": {
+        "benign_clean": false,
+        "detail": "crash (ASan build): witness rc=-6 (SIGABRT); benign rc=-6 (SIGABRT)",
+        "property_type": "crash",
+        "reproduced": true,
+        "verdict": "no_clean_baseline"
+      },
+      "bad_binary_sha256": "59331d261b1a5e336acb575553b777be28ac8514efb2316e347d7227ded53641",
+      "expected_verdict": "no_clean_baseline",
+      "good": {
+        "benign_clean": true,
+        "detail": "crash (ASan build): witness rc=0 (exit); benign rc=0 (exit)",
+        "property_type": "crash",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "ab10e2d6fa17c52b4a2040ff75a9c2a9d9414cea961e8f91e039fae453e88be0",
+      "passed": true,
+      "supported": false,
+      "target": "CWE617_Reachable_Assertion__fgets_10"
+    },
+    {
+      "bad": {
+        "benign_clean": false,
+        "detail": "crash (ASan build): witness rc=-6 (SIGABRT); benign rc=-6 (SIGABRT)",
+        "property_type": "crash",
+        "reproduced": true,
+        "verdict": "no_clean_baseline"
+      },
+      "bad_binary_sha256": "193ce488089d1e21422be79d060de8bc907d43ab31a8f2b4e794f1ea2ab6c398",
+      "expected_verdict": "no_clean_baseline",
+      "good": {
+        "benign_clean": true,
+        "detail": "crash (ASan build): witness rc=0 (exit); benign rc=0 (exit)",
+        "property_type": "crash",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "a428f94acd1186293d28da9929496aec739fedb7a411cb6fd5923281e8f57aeb",
+      "passed": true,
+      "supported": false,
+      "target": "CWE617_Reachable_Assertion__fgets_31"
+    },
+    {
+      "bad": {
+        "benign_clean": false,
+        "detail": "crash (ASan build): witness rc=-6 (SIGABRT); benign rc=-6 (SIGABRT)",
+        "property_type": "crash",
+        "reproduced": true,
+        "verdict": "no_clean_baseline"
+      },
+      "bad_binary_sha256": "9bfe88debfa197c5b5e35b0fbd68ceeefe56e3f2ec131dfc3a373b89f84d705c",
+      "expected_verdict": "no_clean_baseline",
+      "good": {
+        "benign_clean": true,
+        "detail": "crash (ASan build): witness rc=0 (exit); benign rc=0 (exit)",
+        "property_type": "crash",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "f17a73a8243b9d1e694515f13d49bd242dd7a3fbe6a32df4dfd5eaf8fdddb164",
+      "passed": true,
+      "supported": false,
+      "target": "CWE617_Reachable_Assertion__fscanf_04"
+    },
+    {
+      "bad": {
+        "benign_clean": false,
+        "detail": "crash (ASan build): witness rc=-6 (SIGABRT); benign rc=-6 (SIGABRT)",
+        "property_type": "crash",
+        "reproduced": true,
+        "verdict": "no_clean_baseline"
+      },
+      "bad_binary_sha256": "125187eb5a626cf52bbe881828369a050278d25a8cd3c777d29350f8355bb7c9",
+      "expected_verdict": "no_clean_baseline",
+      "good": {
+        "benign_clean": true,
+        "detail": "crash (ASan build): witness rc=0 (exit); benign rc=0 (exit)",
+        "property_type": "crash",
+        "reproduced": false,
+        "verdict": "false_positive"
+      },
+      "good_binary_sha256": "0206ec20b9b623c6fcf67d9bea59c31d836584a2ed90ab1ca289eed539d9f6ad",
+      "passed": true,
+      "supported": false,
+      "target": "CWE617_Reachable_Assertion__fscanf_13"
+    }
+  ],
+  "schema_version": 1,
+  "validated": 100
+}
