@@ -1,3 +1,4 @@
+import importlib.util
 import json
 import tempfile
 import unittest
@@ -322,6 +323,7 @@ class ManualWitnessAdapterTests(unittest.TestCase):
             result = proposer.author(ctx)
         self._assert_manual_result(result)
 
+    @unittest.skipUnless(importlib.util.find_spec("anthropic"), "optional anthropic extra not installed")
     def test_anthropic_manual_submit_witness_is_bound_for_real_replay(self):
         tmp, ctx = self.make_ctx()
         self.addCleanup(tmp.cleanup)
@@ -746,6 +748,7 @@ class ProviderErrorAdapterTests(unittest.TestCase):
         trace = (Path(tmp.name) / "agent.turn1.jsonl").read_text()
         self.assertIn("provider_error", trace)
 
+    @unittest.skipUnless(importlib.util.find_spec("anthropic"), "optional anthropic extra not installed")
     def test_anthropic_sdk_error_raises_provider_error(self):
         tmp, ctx = self.make_ctx()
         self.addCleanup(tmp.cleanup)
