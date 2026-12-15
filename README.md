@@ -2,7 +2,7 @@
 
 **WitnessGate** pairs binary-only agentic exploration (live `angr` `SimulationManager`, address-sliced disassembly, on-demand decompilation, and uninstrumented probes) with a **model-free deterministic verification gate** (ASan/UBSan CI oracle or binary-only Valgrind Memcheck).
 
-> Companion artifact for **WitnessGate: Model-Free Verification for Agentic Binary Analysis and Its Empirical Boundaries** (Pascal Bürklin and Christopher Scherb, FHNW, 2026; manuscript in [`paper/ifipsec2027/main.pdf`](paper/ifipsec2027/main.pdf)).
+> Companion artifact for **WitnessGate: Evaluating Fault Claims in LLM-Based Binary Analysis** (Pascal Bürklin and Christopher Scherb, FHNW, 2026; manuscript in [`paper/ifipsec2027/main.pdf`](paper/ifipsec2027/main.pdf)).
 >
 > *Note:* The Python package (`angrllm`) and ablation flag (`ANGRLLM_DISABLE_SE`) retain the project's working name; the public repository and framework are **WitnessGate**.
 
@@ -90,12 +90,14 @@ Under `sealed_pure`, binaries are staged under content-hashed names (`subject_<s
 | `scripts/` | Paper evaluation, baseline (AFL++, standalone `angr`, Valgrind Memcheck), offline gate ablation, schema check, and LaTeX/SVG evidence export scripts. |
 | `reports/evaluation/` | Frozen oracle matrices (`juliet100_oracle_matrix.json`, `realworld_oracle_matrix.json`), held-out `_42` selection (`unseen_juliet30_selection.json`), `realworld1_evidence_e29.json`, and run registry (`RUN_REGISTRY.json`, `RUN_REGISTRY.md`). |
 | `targets/` | Minimal Linux ELF smoke target (`v1_smoke_elf`). |
+| `analysis/` | External Cohort A & Cohort B study bundles (`ext4_*`, `compact4_*`) and offline verification scripts (`python3 analysis/check_ext4.py`, `python3 analysis/check_compact4.py`). |
 | `paper/ifipsec2027/` | Full 14-page LNCS manuscript (`main.tex`, `main.pdf`, figures, generated tables, BibTeX). Rebuild with `make paper` (requires `tectonic`). |
 
 ## Reproducing Paper Artifacts
 
 - **Compile manuscript:** `make paper` (uses `tectonic` on `paper/ifipsec2027/main.tex`).
 - **Frozen matrices & selections:** verified SHA-256 digests (`3123ffec...` for Juliet100, `42388ac8...` for `realworld1`) are stored in `reports/evaluation/`.
+- **External cohort verification (offline):** run `python3 analysis/check_ext4.py` and `python3 analysis/check_compact4.py` to independently recompute all Cohort A and Cohort B counts in Table 5.
 - **Baselines & ablations:** see `scripts/paper_b1_external_baselines.py`, `scripts/paper_b2_heldout.py`, `scripts/paper_b3_schema_v2.py`, `scripts/paper_p1_juliet_baselines.py`, `scripts/paper_p1_patch_diff.py`, `scripts/paper_r4_unseen_juliet.py`, `scripts/paper_r4_gate_ablation.py`, and `scripts/paper_r4_valgrind_replay.py`.
 
 ## Citation
@@ -103,7 +105,7 @@ Under `sealed_pure`, binaries are staged under content-hashed names (`subject_<s
 ```bibtex
 @inproceedings{buerklin2027witnessgate,
   author    = {B{\"u}rklin, Pascal and Scherb, Christopher},
-  title     = {WitnessGate: Model-Free Verification for Agentic Binary Analysis and Its Empirical Boundaries},
+  title     = {WitnessGate: Evaluating Fault Claims in LLM-Based Binary Analysis},
   year      = {2026},
   note      = {Artifact release v1.0-ifipsec2027, \url{https://github.com/buepas/witnessgate}}
 }

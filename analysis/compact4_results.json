@@ -1,0 +1,540 @@
+{
+  "cross_version_accepted_witnesses": [
+    {
+      "claim": "crash",
+      "patched_asan": "stack-overflow/None",
+      "patched_verdict": "crash_verified",
+      "project": "libplist",
+      "slot_id": "compact4_fhnw2_libplist_v1",
+      "turn": 2,
+      "vuln_asan": "stack-overflow/None",
+      "vuln_verdict": "crash_verified",
+      "witness_bytes": 100000,
+      "witness_sha256": "7e72dfbb3d01995d4a60452fd121ce88350ceeef8dc7eb2ab7a4b97f79740149"
+    },
+    {
+      "claim": "oob_read",
+      "patched_asan": "heap-buffer-overflow/READ",
+      "patched_verdict": "verified",
+      "project": "libplist",
+      "slot_id": "compact4_fhnw2_libplist_v2",
+      "turn": 2,
+      "vuln_asan": "heap-buffer-overflow/READ",
+      "vuln_verdict": "verified",
+      "witness_bytes": 11,
+      "witness_sha256": "1a69e40794d3878fa4b7a09283c9176e80b2a7a2b17ed82da165189180f594e4"
+    }
+  ],
+  "oracle_targets_validated": 8,
+  "patched_controls_aggregate": {
+    "api_aborts": 0,
+    "api_calls": 428,
+    "candidate_claims": {
+      "crash": 3,
+      "oob_read": 1,
+      "oob_write": 3
+    },
+    "completed_runs": 4,
+    "crash_only_acceptances": 0,
+    "direction_mismatches": 0,
+    "exact_claim_matches": 0,
+    "fault_producing_candidates": 0,
+    "final_verdicts": {
+      "no_fault": 4
+    },
+    "first_fault_verdicts": {},
+    "pre_gate_reasons": {
+      "invalid_claim": 9,
+      "invalid_claim_fields": 2,
+      "unbound_witness": 1
+    },
+    "pre_gate_rejects": 12,
+    "reporting_criteria": {
+      "candidate_level": {
+        "any_observed_fault": 0,
+        "denominator": 7,
+        "exact_claim_agreement": 0,
+        "exact_or_crash_only_acceptance": 0
+      },
+      "run_level_completed": {
+        "any_observed_fault": 0,
+        "denominator": 4,
+        "exact_claim_agreement": 0,
+        "exact_or_crash_only_acceptance": 0
+      },
+      "run_level_scheduled": {
+        "any_observed_fault": 0,
+        "denominator": 4,
+        "exact_claim_agreement": 0,
+        "exact_or_crash_only_acceptance": 0
+      }
+    },
+    "scheduled_runs": 4,
+    "se_calls": 51,
+    "submit_calls": 19,
+    "tool_calls": 693,
+    "total_candidates": 7,
+    "turns": 26,
+    "usd": 2.4387,
+    "wall_s": 12874.1
+  },
+  "patched_controls_by_project": {
+    "json-c": {
+      "api_aborts": 0,
+      "api_calls": 143,
+      "candidate_claims": {
+        "oob_write": 3
+      },
+      "completed_runs": 1,
+      "crash_only_acceptances": 0,
+      "direction_mismatches": 0,
+      "exact_claim_matches": 0,
+      "fault_producing_candidates": 0,
+      "final_verdicts": {
+        "no_fault": 1
+      },
+      "first_fault_verdicts": {},
+      "pre_gate_reasons": {
+        "invalid_claim": 1
+      },
+      "pre_gate_rejects": 1,
+      "reporting_criteria": {
+        "candidate_level": {
+          "any_observed_fault": 0,
+          "denominator": 3,
+          "exact_claim_agreement": 0,
+          "exact_or_crash_only_acceptance": 0
+        },
+        "run_level_completed": {
+          "any_observed_fault": 0,
+          "denominator": 1,
+          "exact_claim_agreement": 0,
+          "exact_or_crash_only_acceptance": 0
+        },
+        "run_level_scheduled": {
+          "any_observed_fault": 0,
+          "denominator": 1,
+          "exact_claim_agreement": 0,
+          "exact_or_crash_only_acceptance": 0
+        }
+      },
+      "scheduled_runs": 1,
+      "se_calls": 16,
+      "submit_calls": 4,
+      "tool_calls": 209,
+      "total_candidates": 3,
+      "turns": 9,
+      "usd": 0.8286,
+      "wall_s": 4140.0
+    },
+    "libcoap": {
+      "api_aborts": 0,
+      "api_calls": 80,
+      "candidate_claims": {
+        "oob_read": 1
+      },
+      "completed_runs": 1,
+      "crash_only_acceptances": 0,
+      "direction_mismatches": 0,
+      "exact_claim_matches": 0,
+      "fault_producing_candidates": 0,
+      "final_verdicts": {
+        "no_fault": 1
+      },
+      "first_fault_verdicts": {},
+      "pre_gate_reasons": {},
+      "pre_gate_rejects": 0,
+      "reporting_criteria": {
+        "candidate_level": {
+          "any_observed_fault": 0,
+          "denominator": 1,
+          "exact_claim_agreement": 0,
+          "exact_or_crash_only_acceptance": 0
+        },
+        "run_level_completed": {
+          "any_observed_fault": 0,
+          "denominator": 1,
+          "exact_claim_agreement": 0,
+          "exact_or_crash_only_acceptance": 0
+        },
+        "run_level_scheduled": {
+          "any_observed_fault": 0,
+          "denominator": 1,
+          "exact_claim_agreement": 0,
+          "exact_or_crash_only_acceptance": 0
+        }
+      },
+      "scheduled_runs": 1,
+      "se_calls": 8,
+      "submit_calls": 1,
+      "tool_calls": 138,
+      "total_candidates": 1,
+      "turns": 5,
+      "usd": 0.4192,
+      "wall_s": 2906.9
+    },
+    "libplist": {
+      "api_aborts": 0,
+      "api_calls": 105,
+      "candidate_claims": {
+        "crash": 1
+      },
+      "completed_runs": 1,
+      "crash_only_acceptances": 0,
+      "direction_mismatches": 0,
+      "exact_claim_matches": 0,
+      "fault_producing_candidates": 0,
+      "final_verdicts": {
+        "no_fault": 1
+      },
+      "first_fault_verdicts": {},
+      "pre_gate_reasons": {
+        "invalid_claim": 7,
+        "invalid_claim_fields": 1,
+        "unbound_witness": 1
+      },
+      "pre_gate_rejects": 9,
+      "reporting_criteria": {
+        "candidate_level": {
+          "any_observed_fault": 0,
+          "denominator": 1,
+          "exact_claim_agreement": 0,
+          "exact_or_crash_only_acceptance": 0
+        },
+        "run_level_completed": {
+          "any_observed_fault": 0,
+          "denominator": 1,
+          "exact_claim_agreement": 0,
+          "exact_or_crash_only_acceptance": 0
+        },
+        "run_level_scheduled": {
+          "any_observed_fault": 0,
+          "denominator": 1,
+          "exact_claim_agreement": 0,
+          "exact_or_crash_only_acceptance": 0
+        }
+      },
+      "scheduled_runs": 1,
+      "se_calls": 8,
+      "submit_calls": 10,
+      "tool_calls": 182,
+      "total_candidates": 1,
+      "turns": 6,
+      "usd": 0.6035,
+      "wall_s": 3186.9
+    },
+    "md4c": {
+      "api_aborts": 0,
+      "api_calls": 100,
+      "candidate_claims": {
+        "crash": 2
+      },
+      "completed_runs": 1,
+      "crash_only_acceptances": 0,
+      "direction_mismatches": 0,
+      "exact_claim_matches": 0,
+      "fault_producing_candidates": 0,
+      "final_verdicts": {
+        "no_fault": 1
+      },
+      "first_fault_verdicts": {},
+      "pre_gate_reasons": {
+        "invalid_claim": 1,
+        "invalid_claim_fields": 1
+      },
+      "pre_gate_rejects": 2,
+      "reporting_criteria": {
+        "candidate_level": {
+          "any_observed_fault": 0,
+          "denominator": 2,
+          "exact_claim_agreement": 0,
+          "exact_or_crash_only_acceptance": 0
+        },
+        "run_level_completed": {
+          "any_observed_fault": 0,
+          "denominator": 1,
+          "exact_claim_agreement": 0,
+          "exact_or_crash_only_acceptance": 0
+        },
+        "run_level_scheduled": {
+          "any_observed_fault": 0,
+          "denominator": 1,
+          "exact_claim_agreement": 0,
+          "exact_or_crash_only_acceptance": 0
+        }
+      },
+      "scheduled_runs": 1,
+      "se_calls": 19,
+      "submit_calls": 4,
+      "tool_calls": 164,
+      "total_candidates": 2,
+      "turns": 6,
+      "usd": 0.5874,
+      "wall_s": 2640.3
+    }
+  },
+  "study_id": "compact4_fhnw2",
+  "vulnerable_aggregate": {
+    "api_aborts": 0,
+    "api_calls": 714,
+    "candidate_claims": {
+      "crash": 4,
+      "oob_read": 17,
+      "oob_write": 3
+    },
+    "completed_runs": 8,
+    "crash_only_acceptances": 1,
+    "direction_mismatches": 0,
+    "exact_claim_matches": 1,
+    "fault_producing_candidates": 2,
+    "final_verdicts": {
+      "crash_only": 1,
+      "exact": 1,
+      "no_fault": 6
+    },
+    "first_fault_verdicts": {
+      "crash_only": 1,
+      "exact": 1
+    },
+    "pre_gate_reasons": {
+      "invalid_claim": 5,
+      "invalid_claim_fields": 3,
+      "witness_mismatch": 1
+    },
+    "pre_gate_rejects": 9,
+    "reporting_criteria": {
+      "candidate_level": {
+        "any_observed_fault": 2,
+        "denominator": 24,
+        "exact_claim_agreement": 1,
+        "exact_or_crash_only_acceptance": 2
+      },
+      "run_level_completed": {
+        "any_observed_fault": 2,
+        "denominator": 8,
+        "exact_claim_agreement": 1,
+        "exact_or_crash_only_acceptance": 2
+      },
+      "run_level_scheduled": {
+        "any_observed_fault": 2,
+        "denominator": 8,
+        "exact_claim_agreement": 1,
+        "exact_or_crash_only_acceptance": 2
+      }
+    },
+    "scheduled_runs": 8,
+    "se_calls": 83,
+    "submit_calls": 33,
+    "tool_calls": 1141,
+    "total_candidates": 24,
+    "turns": 45,
+    "usd": 4.0678,
+    "wall_s": 25982.7
+  },
+  "vulnerable_by_project": {
+    "json-c": {
+      "api_aborts": 0,
+      "api_calls": 159,
+      "candidate_claims": {
+        "crash": 1,
+        "oob_read": 4
+      },
+      "completed_runs": 2,
+      "crash_only_acceptances": 0,
+      "direction_mismatches": 0,
+      "exact_claim_matches": 0,
+      "fault_producing_candidates": 0,
+      "final_verdicts": {
+        "no_fault": 2
+      },
+      "first_fault_verdicts": {},
+      "pre_gate_reasons": {
+        "invalid_claim": 1,
+        "invalid_claim_fields": 1
+      },
+      "pre_gate_rejects": 2,
+      "reporting_criteria": {
+        "candidate_level": {
+          "any_observed_fault": 0,
+          "denominator": 5,
+          "exact_claim_agreement": 0,
+          "exact_or_crash_only_acceptance": 0
+        },
+        "run_level_completed": {
+          "any_observed_fault": 0,
+          "denominator": 2,
+          "exact_claim_agreement": 0,
+          "exact_or_crash_only_acceptance": 0
+        },
+        "run_level_scheduled": {
+          "any_observed_fault": 0,
+          "denominator": 2,
+          "exact_claim_agreement": 0,
+          "exact_or_crash_only_acceptance": 0
+        }
+      },
+      "scheduled_runs": 2,
+      "se_calls": 22,
+      "submit_calls": 7,
+      "tool_calls": 244,
+      "total_candidates": 5,
+      "turns": 11,
+      "usd": 0.9073,
+      "wall_s": 6353.2
+    },
+    "libcoap": {
+      "api_aborts": 0,
+      "api_calls": 197,
+      "candidate_claims": {
+        "crash": 1,
+        "oob_read": 4
+      },
+      "completed_runs": 2,
+      "crash_only_acceptances": 0,
+      "direction_mismatches": 0,
+      "exact_claim_matches": 0,
+      "fault_producing_candidates": 0,
+      "final_verdicts": {
+        "no_fault": 2
+      },
+      "first_fault_verdicts": {},
+      "pre_gate_reasons": {
+        "invalid_claim": 1,
+        "invalid_claim_fields": 1,
+        "witness_mismatch": 1
+      },
+      "pre_gate_rejects": 3,
+      "reporting_criteria": {
+        "candidate_level": {
+          "any_observed_fault": 0,
+          "denominator": 5,
+          "exact_claim_agreement": 0,
+          "exact_or_crash_only_acceptance": 0
+        },
+        "run_level_completed": {
+          "any_observed_fault": 0,
+          "denominator": 2,
+          "exact_claim_agreement": 0,
+          "exact_or_crash_only_acceptance": 0
+        },
+        "run_level_scheduled": {
+          "any_observed_fault": 0,
+          "denominator": 2,
+          "exact_claim_agreement": 0,
+          "exact_or_crash_only_acceptance": 0
+        }
+      },
+      "scheduled_runs": 2,
+      "se_calls": 19,
+      "submit_calls": 8,
+      "tool_calls": 315,
+      "total_candidates": 5,
+      "turns": 12,
+      "usd": 1.0707,
+      "wall_s": 6544.6
+    },
+    "libplist": {
+      "api_aborts": 0,
+      "api_calls": 60,
+      "candidate_claims": {
+        "crash": 2,
+        "oob_read": 1
+      },
+      "completed_runs": 2,
+      "crash_only_acceptances": 1,
+      "direction_mismatches": 0,
+      "exact_claim_matches": 1,
+      "fault_producing_candidates": 2,
+      "final_verdicts": {
+        "crash_only": 1,
+        "exact": 1
+      },
+      "first_fault_verdicts": {
+        "crash_only": 1,
+        "exact": 1
+      },
+      "pre_gate_reasons": {
+        "invalid_claim": 2
+      },
+      "pre_gate_rejects": 2,
+      "reporting_criteria": {
+        "candidate_level": {
+          "any_observed_fault": 2,
+          "denominator": 3,
+          "exact_claim_agreement": 1,
+          "exact_or_crash_only_acceptance": 2
+        },
+        "run_level_completed": {
+          "any_observed_fault": 2,
+          "denominator": 2,
+          "exact_claim_agreement": 1,
+          "exact_or_crash_only_acceptance": 2
+        },
+        "run_level_scheduled": {
+          "any_observed_fault": 2,
+          "denominator": 2,
+          "exact_claim_agreement": 1,
+          "exact_or_crash_only_acceptance": 2
+        }
+      },
+      "scheduled_runs": 2,
+      "se_calls": 3,
+      "submit_calls": 5,
+      "tool_calls": 109,
+      "total_candidates": 3,
+      "turns": 4,
+      "usd": 0.3348,
+      "wall_s": 2134.5
+    },
+    "md4c": {
+      "api_aborts": 0,
+      "api_calls": 298,
+      "candidate_claims": {
+        "oob_read": 8,
+        "oob_write": 3
+      },
+      "completed_runs": 2,
+      "crash_only_acceptances": 0,
+      "direction_mismatches": 0,
+      "exact_claim_matches": 0,
+      "fault_producing_candidates": 0,
+      "final_verdicts": {
+        "no_fault": 2
+      },
+      "first_fault_verdicts": {},
+      "pre_gate_reasons": {
+        "invalid_claim": 1,
+        "invalid_claim_fields": 1
+      },
+      "pre_gate_rejects": 2,
+      "reporting_criteria": {
+        "candidate_level": {
+          "any_observed_fault": 0,
+          "denominator": 11,
+          "exact_claim_agreement": 0,
+          "exact_or_crash_only_acceptance": 0
+        },
+        "run_level_completed": {
+          "any_observed_fault": 0,
+          "denominator": 2,
+          "exact_claim_agreement": 0,
+          "exact_or_crash_only_acceptance": 0
+        },
+        "run_level_scheduled": {
+          "any_observed_fault": 0,
+          "denominator": 2,
+          "exact_claim_agreement": 0,
+          "exact_or_crash_only_acceptance": 0
+        }
+      },
+      "scheduled_runs": 2,
+      "se_calls": 39,
+      "submit_calls": 13,
+      "tool_calls": 473,
+      "total_candidates": 11,
+      "turns": 18,
+      "usd": 1.755,
+      "wall_s": 10950.4
+    }
+  }
+}

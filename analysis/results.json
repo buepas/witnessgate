@@ -1,0 +1,174 @@
+{
+  "blinded_development_overlap": {
+    "agent_crash_only": 22,
+    "by_class": {
+      "CWE127": 1,
+      "CWE134": 15,
+      "CWE369": 6
+    },
+    "shared_crash_only_bounds": [
+      21,
+      21
+    ]
+  },
+  "juliet_held_out": {
+    "any_first_turn_paired_p": 0.012939453125,
+    "any_min_difference_dropping_one_cwe": 4,
+    "any_min_difference_dropping_one_input": 4,
+    "cwe_sizes": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      5,
+      6,
+      6
+    ],
+    "exact_first_with_se": [
+      12,
+      20
+    ],
+    "exact_first_without_se": [
+      3,
+      10
+    ],
+    "input_group_sizes": [
+      1,
+      2,
+      2,
+      3,
+      3,
+      4,
+      4,
+      5,
+      6
+    ],
+    "minimum_exact_difference": 2
+  },
+  "juliet_reference_pairs": {
+    "bad_by_class": {
+      "CWE121": {
+        "verified": 4
+      },
+      "CWE122": {
+        "verified": 5
+      },
+      "CWE124": {
+        "verified": 5
+      },
+      "CWE126": {
+        "verified": 5
+      },
+      "CWE127": {
+        "verified": 5
+      },
+      "CWE134": {
+        "crash_verified": 15
+      },
+      "CWE190": {
+        "verified": 20
+      },
+      "CWE191": {
+        "verified": 20
+      },
+      "CWE369": {
+        "crash_verified": 6
+      }
+    },
+    "bad_verdicts": {
+      "crash_verified": 21,
+      "verified": 64
+    },
+    "classes": 9,
+    "distinct_reference_inputs": 7,
+    "distinct_source_hashes": 85,
+    "excluded": {
+      "false_positive": 4,
+      "no_clean_baseline": 10,
+      "unsupported:socket_input": 1
+    },
+    "good_verdicts": {
+      "false_positive": 85
+    },
+    "paired": 85,
+    "reference_claims": {
+      "crash": 21,
+      "int_overflow": 40,
+      "oob_read": 10,
+      "oob_write": 14
+    },
+    "total": 100
+  },
+  "parser_reference_controls": {
+    "stb_image-2.27_CVE-2021-42716_pnm16": "verified",
+    "zlib-1.2.12_CVE-2022-37434_gzip_extra": "verified"
+  },
+  "remaining_runs_by_omitted_project": {
+    "cJSON": {
+      "aborts": 2,
+      "completed": 20,
+      "crash_only": 2,
+      "exact": 7,
+      "scheduled": 22
+    },
+    "cmark-gfm": {
+      "aborts": 5,
+      "completed": 18,
+      "crash_only": 2,
+      "exact": 7,
+      "scheduled": 23
+    },
+    "ncompress": {
+      "aborts": 4,
+      "completed": 19,
+      "crash_only": 1,
+      "exact": 7,
+      "scheduled": 23
+    },
+    "stb_image": {
+      "aborts": 4,
+      "completed": 13,
+      "crash_only": 2,
+      "exact": 7,
+      "scheduled": 17
+    },
+    "zlib": {
+      "aborts": 5,
+      "completed": 10,
+      "crash_only": 1,
+      "exact": 0,
+      "scheduled": 15
+    }
+  },
+  "verdict_sequences_only": {
+    "exact_by_end": 6,
+    "exact_first_replay": 0,
+    "first_exact_turns": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      3
+    ],
+    "runs": 8
+  },
+  "with_archived_annotations": {
+    "by_end": {
+      "crash_only": 1,
+      "exact": 7,
+      "mismatch": 2
+    },
+    "fault_candidates": 17,
+    "first_fault": {
+      "crash_only": 1,
+      "mismatch": 9
+    },
+    "runs": 10,
+    "turns_to_exact_after_mismatch": {
+      "1": 7
+    }
+  }
+}

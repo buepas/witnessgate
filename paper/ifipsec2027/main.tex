@@ -17,39 +17,48 @@
 \usetikzlibrary{arrows.meta,positioning}
 
 \emergencystretch=1.8em
+\raggedbottom
 \setlist{nosep,leftmargin=*}
-\setlength{\textfloatsep}{5pt plus 2pt minus 2pt}
-\setlength{\floatsep}{6pt plus 2pt minus 2pt}
-\setlength{\intextsep}{5pt plus 2pt minus 2pt}
-\setlength{\abovecaptionskip}{2.5pt}
+\setlength{\textfloatsep}{6pt plus 2pt minus 2pt}
+\setlength{\floatsep}{8pt plus 2pt minus 2pt}
+\setlength{\intextsep}{6pt plus 2pt minus 2pt}
+\setlength{\abovecaptionskip}{3pt}
 \setlength{\belowcaptionskip}{1pt}
-\renewcommand{\topfraction}{0.92}
-\renewcommand{\bottomfraction}{0.85}
-\renewcommand{\textfraction}{0.06}
-\renewcommand{\floatpagefraction}{0.75}
-\setcounter{topnumber}{3}
-\setcounter{bottomnumber}{2}
-\setcounter{totalnumber}{4}
+\renewcommand{\topfraction}{0.90}
+\renewcommand{\bottomfraction}{0.80}
+\renewcommand{\textfraction}{0.08}
 
 \hypersetup{
-  colorlinks=true,
-  linkcolor=blue!60!black,
-  citecolor=blue!60!black,
-  urlcolor=blue!60!black,
-  pdftitle={WitnessGate: Model-Free Verification for Agentic Binary Analysis and Its Empirical Boundaries},
-  pdfauthor={Pascal Buerklin and Christopher Scherb}
+  unicode=true,
+  hidelinks,
+  pdftitle={WitnessGate: Evaluating Fault Claims in LLM-Based Binary Analysis},
+  pdfauthor={Pascal B\"urklin and Christopher Scherb}
 }
 
 \newcommand{\sys}{\textsc{WitnessGate}}
-\newcommand{\tool}[1]{\texttt{#1}}
-\newcommand{\run}[1]{\texttt{#1}}
+% Identifiers are set in one box so that they are never hyphenated at an underscore.
+\newcommand{\tool}[1]{\mbox{\texttt{#1}}}
+\newcommand{\Ozero}{\tool{-O0}}
+\newcommand{\Otwo}{\tool{-O2}}
+\newcommand{\cwe}[1]{CWE-#1}
 
 \input{generated/macros_en}
 
+% Compatibility fallback for older llncs.cls bundles (no-op on llncs >= 2.24).
+\makeatletter
+\@ifundefined{credits}{%
+  \newenvironment{credits}{\par\addvspace{8pt}\footnotesize\rmfamily\def\subsubsection##1{\par\addvspace{5pt}\noindent\textbf{##1}\enspace}}{\par}%
+  \providecommand{\discintname}{Disclosure of Interests.}%
+}{}
+\makeatother
+
+% An earlier draft in the v1.0-ifipsec2027 release lists the archived
+% disagreements used for the retrospective breakdown in Section 4.1.
+
 \begin{document}
 
-\title{\sys{}: Model-Free Verification for Agentic Binary Analysis and Its Empirical Boundaries}
-\titlerunning{\sys{}: Model-Free Verification for Agentic Binary Analysis}
+\title{WitnessGate: Evaluating Fault Claims\texorpdfstring{\\}{} in LLM-Based Binary Analysis}
+\titlerunning{WitnessGate: Evaluating Fault Claims}
 
 \author{Pascal B\"urklin \and Christopher Scherb}
 \authorrunning{P. B\"urklin and C. Scherb}
@@ -60,285 +69,352 @@ School of Computer Science, Windisch, Switzerland\\
 \maketitle
 
 \begin{abstract}
-Large language models (LLMs) inspect compiled disassembly rapidly, yet turning static hypotheses into reproducible proof-of-concept inputs remains fragile and self-grading agents inflate false positives. We present \sys{}, pairing binary-only agentic exploration (live \tool{angr}, sliced disassembly, concrete probes) with a zero-LLM deterministic verification gate that separates exact \tool{verified} faults from signal-only \tool{crash\_verified} crashes via benign-control replay, access-direction checks, raw wait-status propagation, and vocabulary-blind \tool{sealed\_pure} staging.
+Does a final pass rate accurately measure an LLM agent's binary-analysis performance, or do evaluation choices conceal wrong diagnoses, tool effects, and aborted runs? Using \mbox{\sys{}}---a binary analysis system separating an LLM agent from a rule-based evaluator that replays each candidate with a benign control, checks the fault claim, and returns structured feedback---we show that headline pass rates diverge sharply from underlying evidence. Across parser-pair and stripped-suite versions, 17/58 vulnerable-build candidates faulted, all from ten \tool{zlib}~1.2.12 runs. At first fault, nine claims disagreed on access direction and one claimed a generic crash (0/10 exact); by run end, 7/10 matched exactly. Rescoring fixed inputs with the direction check changed nine candidate verdicts but only two run verdicts. Across two pre-specified \Ozero{} external studies of eight unseen C libraries with verified ASan oracles, 0/32 pooled vulnerable candidates faulted on four larger 2017 libraries (17 runs), while on four compact \tool{zlib}-scale parsers (12/12 scheduled runs, 0 aborts) faults appeared only on \tool{libplist} (2/2 runs: one crash-only stack overflow, one exact \tool{oob\_read}, 0 direction mismatches; both persisted on the target patch commit via adjacent historical flaws), with 0/13 control candidates accepted. On 30 held-out Juliet programs, interactive symbolic execution doubled first-turn acceptances (20 vs.\ 10), while final acceptances were 30 vs.\ 29 (22 exact each). On a synthetic suite, omitting four API aborts raised acceptance from 8/12 to 8/8.
 
-Across seven Linux x86-64 cohorts, we map the operating-point boundaries of \sys{} against AFL++ and standalone \tool{angr}. After development on 85 Juliet targets across nine Common Weakness Enumerations (CWEs), the frozen system passes all \textbf{30/30} held-out \tool{\_42} targets (22 exact, 8 signal-only; zero false acceptances across all completed Good-variant controls) compared with \textbf{13/30} for AFL++ and \textbf{0/30} for standalone \tool{angr} under asymmetric 60\,s caps; matched ablations without symbolic execution tie final exact solves while live symbolic execution doubles first-turn solve rates (McNemar $p=0.013$). On real C parsers, \sys{} reproduces known vulnerabilities in \tool{ncompress} and \tool{zlib} (recognition-assisted; all eight primary-arm \tool{zlib} witnesses confirmed binary-only via Valgrind Memcheck) and accepts zero false witnesses across three patched stripped \tool{-O2} builds, whereas discovery on unseen parsers stalls (\tool{stb\_image}, post-checkpoint \tool{cmark-gfm}, and provider-aborted \tool{cJSON}).
-
-\keywords{Binary vulnerability verification \and Agentic security analysis \and Sanitizer oracle \and Selective symbolic execution \and Empirical boundaries}
+\keywords{Binary analysis \and Large language models \and Runtime verification \and Symbolic execution \and Software security}
 \end{abstract}
 
 % ============================================================================
 \section{Introduction}
 \label{sec:intro}
 
-Automated binary vulnerability discovery balances two paradigms: symbolic execution (SE) engines such as \tool{angr}~\cite{shoshitaishvili2016sok} and \tool{KLEE}~\cite{cadar2008klee} invert algebraic guards via satisfiability modulo theories (SMT)~\cite{demoura2008z3} yet face path explosion on real parsers~\cite{baldoni2018survey}; conversely, LLMs read disassembly rapidly yet hallucinate non-reproducing inputs. On a \tool{strcpy} binary taking \tool{argv[1]}, for example, an LLM proposed 80 zero bytes (\tool{0x00}) to overflow a 64-byte stack buffer; because \tool{strcpy} stops at byte~0, no overflow occurs, showing why self-grading agents inflate false positives.
+In one \tool{zlib} run, an LLM agent claimed an out-of-bounds write while AddressSanitizer (ASan)~\cite{serebryany2012asan} reported a read; after feedback, a later submission matched. Crediting any fault rewards the first input, whereas requiring claim agreement credits only the second, yet both rules mark the run successful.
 
-\sys{}\footnote{The Python package (\tool{angrllm}) and ablation flag (\tool{ANGRLLM\_DISABLE\_SE}) retain the project's working name; the public repository and framework are \sys{}.} enforces two principles: (1)~\emph{strict separation of generation and verification} via a model-free deterministic gate---evaluator-compiled ASan~\cite{serebryany2012asan}/UBSan CI oracle or binary-only Valgrind Memcheck~\cite{nethercote2007valgrind}---replaying every candidate from entry alongside a benign control and rejecting access-direction mismatches; and (2)~interactive driving of a live \tool{angr} \tool{SimulationManager}, address-sliced disassembly, decompilation, and uninstrumented probes (\tool{run\_input}) with deterministic context hygiene. Under \tool{sealed\_pure} (content-hashed staging, withheld claim vocabularies), we map \emph{operating-point boundaries} across seven Linux x86-64 cohorts (\tool{fair\_real\_b}, \tool{hard\_mix\_v2}, development \tool{Juliet100}, held-out Juliet \tool{\_42}, \tool{ncompress}, \tool{realworld1}, frozen stripped \tool{-O2} suite) against AFL++~\cite{fioraldi2020aflpp} and standalone \tool{angr}.
+We present \sys{}, which pairs an agent submitting a \emph{witness} (input plus claim) with a separate rule-based \emph{gate} that replays the input and a benign control, checks the claim, and returns a structured verdict. In blinded runs the agent sees neither the file name nor supported claim labels.
 
-\noindent\textbf{Contributions.} (1)~Model-free verification gate with raw wait-status propagation, \tool{sealed\_pure} blinding, and live-\tool{angr} vs.\ harness contrast (Section~\ref{sec:workflow}); (2)~two-model \tool{fair\_real\_b}, \tool{hard\_mix\_v2} guard isolation, development \tool{Juliet100} (85/85 [63 exact, 22 signal-only; 30 distinct witnesses]), and held-out \tool{\_42} IDs (30/30 vs.\ 29/30 No-SE [22 exact each; 1st-turn 20/30 vs.\ 10/30, paired McNemar $p=0.013$], 13/30 AFL++, 0/30 \tool{angr} at asymmetric 60\,s caps, Section~\ref{sec:synth}); (3)~real-world study across six builds (five C programs), binary-only Valgrind confirmation of 8 primary-arm \tool{zlib} witnesses, and 0/3 patched stripped \tool{-O2} builds accepted (Section~\ref{sec:realworld}); and (4)~77-item gate ablation, trace forensics, and 108-trial schema check (Sections~\ref{sec:aba}--\ref{sec:forensics}).
+Execution-based grading is standard for security agents~\cite{glazunov2024naptime,wang2025cybergym,zhang2026aixcc}. Our guiding question is how strongly reported binary-analysis outcomes depend on what an evaluator counts as success---across fault claims, turn budgets, and aborted runs. Contributing a common gate for script and interactive agents that logs claims before replay and reports faults afterward, we show across three research questions---alongside interactive SE in \tool{angr}~\cite{shoshitaishvili2016sok}, standalone SE~\cite{baldoni2018survey}, and AFL++~\cite{fioraldi2020aflpp}---that headline pass rates diverge sharply from underlying evidence:
+\begin{itemize}
+  \item \textbf{RQ1 (which fault).} How often does the agent's claim agree with the observed fault? On the parser pair and stripped suite, all 17 fault-producing candidates came from ten \tool{zlib} runs. Checking access direction changed nine candidate verdicts and two run verdicts. All seven exact matches followed an earlier disagreement (Section~\ref{sec:rq1}).
+  \item \textbf{RQ2 (which turn).} When does interactive SE help? On 30 held-out Juliet programs, first-turn acceptances doubled with SE (20 versus 10). Final counts were 30 versus 29, with 22 exact matches in each arm (Section~\ref{sec:rq2}).
+  \item \textbf{RQ3 (which runs).} How far do results transfer when we count aborted runs? On the original six real builds, the agent obtained acceptances on three, with three of five held-out runs aborting. Across two pre-specified \Ozero{} external studies of eight unseen C libraries, 0/32 pooled candidates faulted on four larger libraries, while on four compact parsers faults occurred only on \tool{libplist} (2/2 runs: 1 exact, 1 crash-only, 0 direction mismatches) (Section~\ref{sec:rq3}).
+\end{itemize}
+Attributing a fault to the intended bug is a separate question (Section~\ref{sec:rq3}).
 
 % ============================================================================
-\section{Architecture and Verification Gate}
-\label{sec:workflow}
+\section{System Design}
+\label{sec:design}
 
-\subsection{Interactive Live Session vs.\ Whole-Harness Authoring}
+\subsection{Use Case and Scope}
 
-\sys{} takes a compiled binary and an execution spec (\tool{argv1}/\tool{stdin}, backend, benign control, optional sanitizer oracle). Its recon helper (\tool{autospec}) extracts architecture, mitigations, functions, and candidate sinks; \tool{angr} generates \tool{decompiled.c} on demand without exposing C source. An outer turn loop ($R_{\max}=15$, ending in gate replay or budget exhaustion) wraps an inner ReAct~\cite{yao2023react} loop ($14$--$40$ LLM iterations/turn, scaled $14 + 2\lfloor\text{bytes}/100\text{k}\rfloor$) over 15 typed tools (Fig.~\ref{fig:arch}):
-\begin{itemize}
-  \item \textbf{Static (6):} \tool{list\_functions}, \tool{get\_function}, \tool{get\_recon}, \tool{find\_candidates}, address-sliced \tool{disassemble}, paginated \tool{read\_file} (staging only).
-  \item \textbf{Live SE (7):} \tool{se\_setup} (\tool{start\_function}, \tool{prefix\_hex}), \tool{se\_explore}, \tool{se\_inspect}, \tool{se\_eval}, \tool{se\_reset}, and two watchpoints (\tool{se\_find\_oob\_write}, \tool{se\_find\_oob\_read}) for \tool{angr}'s flat memory.
-  \item \textbf{Probe \& submit (2):} \tool{run\_input} probes the \emph{uninstrumented} binary (no sanitizer output); \tool{submit\_witness} takes a \emph{required} polymorphic \tool{witness} (hex or \tool{parts} of \tool{hex}/\tool{repeat}), provenance (\tool{session}/\tool{manual}), claim, and notes.
-\end{itemize}
+We model a release audit in which a team can rebuild a program but wants to measure what an agent can infer from the distributed binary. The input to the system consists of a Linux x86-64 binary and an execution specification identifying the input channel, benign control, and replay backend. The evaluator compiles a separate build with ASan or UndefinedBehaviorSanitizer (UBSan) for Juliet, the parser pair, the stripped suite, and the two external cohorts, whereas the two synthetic suites and \tool{ncompress} replay against uninstrumented binaries. After replay, the agent receives the structured verdict record (outcome, signal or exit status, and any recorded sanitizer error class and access direction, without stack traces or source lines). It has no direct access to source or raw sanitizer logs.
+
+We also checked eight accepted \tool{zlib} inputs retrospectively with Valgrind Memcheck~\cite{nethercote2007valgrind}, which works without source and covers a different set of errors. A run without an acceptance cannot establish safety.
+
+\subsection{Agent and Tools}
+
+A \emph{run} is one attempt on one target, with at most 15 \emph{turns} (five for Juliet negative controls). Each turn alternates LLM reasoning and tool calls in a ReAct loop~\cite{yao2023react}. Its iteration budget ranges from 14 to 40 depending on binary size. The turn ends after a replay or when its budget is exhausted. A run can end earlier on acceptance, a failing benign baseline, three consecutive turns with the same non-passing verdict and approach signature, or the API-error circuit breaker (three consecutive or eight total provider errors).
+
+The agent has 15 tools for the tasks in Fig.~\ref{fig:arch}. Six support static inspection, including on-demand \tool{angr} decompilation (\tool{get\_function}), address-sliced \tool{disassemble}, symbol and sink queries, and staged file reads. Seven drive a stateful \tool{angr} session: setup (\tool{se\_setup} with optional \tool{start\_function} and concrete \tool{prefix\_hex}), exploration, state inspection, expression evaluation (\tool{se\_eval}), reset, and two bounds watchpoints (\tool{se\_find\_oob\_write} and \tool{se\_find\_oob\_read}, ignoring wild pointers $\ge 2^{47}$) that catch non-faulting accesses in \tool{angr}'s flat memory model. One runs a concrete probe (\tool{run\_input}) on the uninstrumented binary, and \tool{submit\_witness} submits hex bytes or \tool{hex}/\tool{repeat} parts. We use the logged provenance tags \tool{session} and \tool{manual} to distinguish inputs attributed to the solver session from those written by the model. A tag records byte provenance, not whether earlier tool output guided the model.
+
+The controller logs operations, warns about repeated calls, and allows the agent to retry malformed tool calls. The campaign records count repair events across each run. We did not evaluate these features individually. An earlier \emph{script mode} writes a full \tool{angr} script per turn behind the same gate (Section~\ref{sec:rq2}).
 
 \begin{figure}[tb]
 \centering
 \begin{tikzpicture}[
- font=\scriptsize, node distance=1.3mm,
- box/.style={draw, rounded corners=2pt, align=center, text width=92mm, inner sep=1.2pt},
- >={Stealth[length=1.3mm]}]
-\node[box] (recon) {Compiled binary (\tool{subject\_<sha>}) + spec $\to$ recon, \tool{decompiled.c}, \tool{disassemble} slices};
-\node[box,below=of recon] (agent) {Interactive agent ($R_{\max}{=}15$, 14--40 iters/T) + \tool{SessionJournal}/\tool{RepeatGuard}\\Drives live \tool{angr} (\tool{se\_*}) and uninstrumented concrete probes (\tool{run\_input})};
-\node[box,below=of agent] (sub) {Polymorphic \tool{submit\_witness} (required hex/parts; \tool{manual} or \tool{session})\\Deterministic pre-gate validator + rule-based \tool{sealed\_pure} claim normalizer};
-\node[box,below=of sub,very thick] (gate) {Model-free verification gate (ASan \tool{READ}/\tool{WRITE}, UBSan, or Valgrind + benign exit~0)\\Replays witness from entry; rejects access-direction mismatches and clean exits};
-\node[box,below=of gate] (rec) {Persistent record (\tool{agent.turn*.jsonl}, \tool{witness.bin}, \tool{verification.json})};
-\draw[->] (recon)--(agent);
+ font=\scriptsize, node distance=2.4mm,
+ box/.style={draw, rounded corners=2pt, align=center, text width=92mm, inner xsep=2.5pt, inner ysep=1.6pt},
+ >={Stealth[length=1.2mm]}]
+\node[box] (agent) {LLM agent on the release binary (up to 15 turns)\\static inspection $\cdot$ interactive \tool{angr} session $\cdot$ concrete probes};
+\node[box,below=of agent] (sub) {Input bytes and a claim\\format check and claim normalization};
+\node[box,below=of sub,very thick] (gate) {Evaluator replays the candidate and benign control\\exact match, crash-only acceptance, or rejection};
 \draw[->] (agent)--(sub);
 \draw[->] (sub)--(gate);
-\draw[->] (gate)--(rec);
-\draw[->] (sub.west) to[out=180,in=180,looseness=0.65] node[left,align=right,font=\scriptsize]{schema\\reject} (agent.west);
+\draw[->] (sub.west) to[out=180,in=180,looseness=0.65] node[left,align=right,font=\scriptsize]{format\\reject} (agent.west);
 \draw[->] (gate.east) to[out=0,in=0,looseness=0.6] node[right,align=left,font=\scriptsize]{verdict\\feedback} (agent.east);
 \end{tikzpicture}
-\caption{Architecture of \sys{}. Candidate generation, deterministic pre-gate validation, and model-free sanitizer replay are strictly separated; traces are written to persistent records.}
+\caption{Agent--evaluator loop: structured verdicts follow replay on a sanitizer or uninstrumented target.}
 \label{fig:arch}
-\vspace{2pt}
-\noindent\fbox{\parbox{0.97\textwidth}{\scriptsize \textbf{Notation key:} \tool{verified} = exact claimed fault/direction against clean benign exit~0; \tool{crash\_verified} = fatal signal against clean baseline (signal-only); \emph{gate-passing / solve} = \tool{verified} $\cup$ \tool{crash\_verified}; \tool{sealed\_pure} = content-hashed staging with withheld claim vocabulary; \tool{no\_clean\_baseline} = benign input fails; \tool{error:provider} = API/provider abort (scheduled and completed denominators reported separately).}}
 \end{figure}
 
-\noindent\textbf{Whole-harness contrast.} A predecessor mode (cf.\ SAILOR~\cite{shafiuzzaman2026sailor}) authors a \tool{harness.py} per turn (Table~\ref{tab:modes}). Harnesses beat early pre-watchpoint sessions (\tool{juliet\_niche}: 12/20 vs.\ 6/20) and GLM-5.2 live SE on \tool{fair\_real\_b} (10/12 vs.\ 6/10 compl.; 0/4 \tool{stack\_gate}), yet suffered API fragility (35 \tool{python\_error} in 821 runs; 2/3T on \tool{ncompress} fixing \tool{angr}). Live sessions drop script boilerplate, pivot mid-turn, tie harnesses on \tool{hard\_mix\_v2} (12/12), solve 8/12 scheduled \tool{fair\_real\_b} (8/8 compl., DeepSeek; 4/4 \tool{stack\_gate} \tool{error:provider}), and scale to 85/85 \tool{Juliet100} and 30/30 held-out \tool{\_42}. Both share the gate and 8\,GiB RSS watchdog; exhausting $R_{\max}$ never certifies safety.
+\subsection{Verification Gate}
+\label{sec:gate}
 
-\begin{table}[tb]
-\centering\scriptsize\setlength{\tabcolsep}{3pt}
-\caption{Whole-harness (\tool{harness.py}) vs.\ interactive live \tool{angr} session (identical gate).}
-\label{tab:modes}
-\begin{tabular}{@{}l >{\raggedright\arraybackslash}p{0.365\textwidth} >{\raggedright\arraybackslash}p{0.40\textwidth}@{}}
-\toprule
-\textbf{Dimension} & \textbf{Whole-Harness (\tool{harness.py})} & \textbf{Interactive Live Session} \\
-\midrule
-Output / feedback & Full Python script/turn; coarse exit/traceback & Typed live-\tool{SimulationManager} calls; stashes/watchpoints \\
-Failures / pivot & Script/API crashes (35 \tool{python\_error}); blind mid-turn & Tool/schema errors (0 syntax); immediate pivot (\tool{run\_input}/\tool{se\_reset}) \\
-\bottomrule
-\end{tabular}
-\end{table}
+A validator checks that each submission includes bytes and an interpretable claim. In \emph{blinded staging} (\tool{sealed\_pure}), a content hash replaces the file name and the agent receives no list of supported claims. A rule-based normalizer maps free text to a supported type. It rejects unknown or ambiguous claims, including a generic heap buffer overflow with no access direction. Valid submissions become \emph{candidates}.
 
-\subsection{Deterministic Context Hygiene and Loop Guards}
-\label{sec:context}
+The gate replays the candidate and the benign control from program entry. Acceptance requires a clean control exit (status~0). An \emph{exact acceptance} requires agreement with the claimed fault, including the direction of a memory access where applicable. Examples include an ASan \tool{READ} for a claimed out-of-bounds read and a UBSan report of signed integer overflow for the matching claim. A \emph{crash-only acceptance} records a fatal signal without confirming a fault class. The evaluator checks the child's raw wait status to distinguish a signal from an ordinary exit. We call the union of these outcomes an \emph{acceptance}. A specific claim that disagrees with the report is rejected even if replay produces a fault.
 
-To counter turn amnesia and oscillating loops without lossy summarization, \sys{} uses deterministic guards: an append-only \tool{SessionJournal} projecting recent ops and witness links; \tool{OperationRepeatGuard} hashing canonical \tool{(tool, args, result)} and \tool{(tool, witness\_hex)} for notices ($\ge 2$); a conversion-tail nudge; up to two in-turn contract repairs (compacting stale outputs $>72$\,k chars); and \tool{ProviderError} circuit-breaking (\tool{error:provider}). Multi-target guard ablations remain future work.
+In each \emph{fault-producing run}, we record whether the first candidate to cause a fault earned an exact or a crash-only acceptance. We then check for either kind of acceptance by run end. The first fault may occur after turn~1. A matching report alone cannot identify a particular bug.
 
-\subsection{Model-Free Verification Gate, \texttt{sealed\_pure}, and Threat Model}
-
-The gate is strictly \emph{model-free} (zero LLM calls): it replays every admitted candidate from entry alongside a benign control that must exit~0. Docker adapters propagate raw child wait status separately from container exit codes so \tool{exit(139)} cannot spoof \tool{SIGSEGV}. \textbf{\tool{verified}} requires the exact claimed fault---ASan \tool{WRITE} (\tool{oob\_write}), ASan \tool{READ} (\tool{oob\_read}, mutually exclusive), UBSan \tool{signed-integer-overflow} (\tool{int\_overflow}), or sentinel instruction pointer (IP, \tool{pc\_control})---against a clean control; \textbf{\tool{crash\_verified}} records a fatal signal without confirming fault class/direction; \emph{gate-passing} (or \emph{solve}) denotes \tool{verified} $\cup$ \tool{crash\_verified} (reported with exact splits across all primary multi-CWE and real-world tables). Other candidates fail as \tool{false\_positive} or \tool{inconclusive} (\tool{no\_clean\_baseline}); rejections return only verdict, signal/exit status, and mismatch summary (never source lines).
-
-Under \tool{sealed\_pure}, binaries stage as \tool{subject\_<sha256[:12]>} with \tool{supported\_claim\_types} withheld; a deterministic rule-based normalizer maps free-form strings and rejects unknown or direction-ambiguous claims (e.g., bare \tool{heap-buffer-overflow}). Artifacts pin Git \tool{HEAD}, oracle-matrix SHA-256, and runner SHA-256.
-
-\noindent\textbf{Threat model, binary-only scope, and setup.} Agent exploration is strictly binary-only (no C source or sanitizer output). We distinguish (a)~\emph{CI/release-artifact auditing} (main harness: evaluator-compiled Docker \tool{gcc:13} ASan/UBSan replay) from (b)~\emph{source-less binary-only replay} (Valgrind Memcheck~\cite{nethercote2007valgrind}, Debian Bookworm, validated on 8 \tool{zlib} witnesses in Section~\ref{sec:realworld}; QASan~\cite{fioraldi2020qasan}/LibAFL~\cite{fioraldi2022libafl} and RetroWrite~\cite{dinesh2020retrowrite} are untested binary-only alternatives not evaluated here; covers memory safety, while UBSan \tool{int\_overflow} stays source/IR-assisted). \sys{} runs Python~3.13, \tool{angr 9.2.217}, and \tool{z3-solver 5.4.1.0} (16-vCPU/61\,GiB Linux x86-64). Proposers: \tool{deepseek-v4.1-flash} (snapshot \tool{1017}, \tool{max\_tokens=8192}, forced tool choice, default sampling, uncached; \$0.28/\$0.42 per 1M in/out) and Z.ai \tool{glm-5.2} (OpenAI API, \tool{tool\_choice="auto"}, \tool{temp=0.2}, \tool{max\_tokens=2048}; \$1.40/\$4.40). \textbf{Baselines:} \emph{AFL++} uses \tool{afl-clang-fast} (\tool{AFL\_USE\_ASAN=1}/\tool{UBSAN=1}, \tool{-m none -t 1000+}, 2 CPUs/4\,GiB Docker, identical seeds/gate); \emph{standalone \tool{angr}} runs \tool{entry\_state} (\tool{auto\_load\_libs=False}, symbolic \tool{SimFileStream} or non-NUL \tool{argv[1]} of 200--1,400\,B, \tool{save\_unconstrained=True}, 32-state frontier, 8\,GiB resident-set-size (RSS), no \tool{autospec} sinks). Account-free demo (\tool{make replay-example}): local ASan \tool{strcpy} (overflow $\to$ \tool{verified}; 80 zeros $\to$ \tool{false\_positive}).
+\emph{Example.} In \tool{zlib} campaign~29, candidate one caused no fault. For candidate two, the agent claimed a write and ASan reported a read. Candidate three matched the reported read and passed the control check. The run thus contributed two fault-producing candidates and one exact acceptance.
 
 % ============================================================================
-\section{Controlled Isolation and Synthetic Scaling}
-\label{sec:synth}
+\section{Evaluation Setup}
+\label{sec:setup}
 
-\subsection{Platform Scope, Two-Model Comparison, and SE Isolation}
-\label{sec:isolation}
+We evaluate nine sets of Linux x86-64 ELF binaries. Two synthetic suites each contain 12 vulnerable programs and four negative controls. The \emph{guarded} suite has four cases each of integer wrap-around, indexed writes, and guarded stack copies. The \emph{algebraic-guard} suite uses a common arithmetic check across its 12 vulnerable cases, a setting of interest for hybrid analysis~\cite{stephens2016driller}. Two Juliet sets compare configurations on the same programs, and five sets cover 13 real projects.
 
-Early Apple Silicon Mach-O ARM64 tests hit two ceilings (\tool{angr} failed before return on ARM64 frames; \tool{ptrace} returned \tool{inconclusive} on \tool{aarch64}); all discovery cohorts target Linux x86-64 ELFs (Docker and a dedicated Linux server), while account-free ASan replay runs cross-platform.
+\emph{Juliet development set.} Juliet C/C++~\cite{juliet} supplies vulnerable (\emph{Bad}) and fixed (\emph{Good}) variants. We compiled unstripped binaries at \Ozero{} without stack protection or position-independent execution. From a deterministic stratified selection of 100 programs across 11 CWE prefixes, 85 met our evaluation criteria across nine Common Weakness Enumeration (CWE) classes (Table~\ref{tab:split}). We used ASan builds for 45 programs and UBSan builds for the 40 integer overflow and underflow programs. We excluded one socket-driven program, ten whose benign input crashed (five each in \cwe{123} and \cwe{617}), and four non-faulting floating-point divisions.
 
-Table~\ref{tab:isolation} compares agentic modes and zero-LLM baselines on two 16-target suites (12 vulnerable + 4 bug-free controls, $R_{\max}=15$, identical gate). On \tool{fair\_real\_b} (\tool{heap\_wrap} integer-wrap, \tool{indexed\_write} OOB write, \tool{stack\_gate} guarded copy), GLM-5.2 harnesses rose from pre-hardening (\tool{init.}, 1/12 vs.\ 0/12 LLM) to post-hardening (\tool{hard.}, 10/12 vs.\ 9/12 LLM, 0/4 neg FP). Live-session results for two models on \tool{fair\_real\_b} (large cohorts use DeepSeek): \textbf{GLM-5.2} (\tool{workers=2}) passed \textbf{6/12} scheduled (6/10 completed: 3/4 \tool{heap\_wrap}, 3/4 \tool{indexed\_write}, 0/4 \tool{stack\_gate}; 20T; 2 pos + 4 neg \tool{error:provider}), while \textbf{DeepSeek} passed \textbf{8/12} scheduled (8/8 completed: 4/4 \tool{heap\_wrap}, 4/4 \tool{indexed\_write}, 0/4 \tool{stack\_gate} [4/4 systematic \tool{error:provider}]; 18T) with \textbf{0/3} completed negatives accepted (1 \tool{error:provider}); all solves matched the expected bug (\emph{oracle hits}).
+\emph{Held-out Juliet set.} We froze the system and evaluated 30 programs from flow variant~42, where a helper returns the tainted value. Program IDs and the flow variant are disjoint from development. We validated the oracle on all 30 Bad variants and on a separate set of ten Good variants used as negative controls.
 
 \begin{table}[tb]
-\centering\scriptsize\setlength{\tabcolsep}{2.2pt}
-\caption{Sealed-suite comparison, two-model \tool{fair\_real\_b} results, and zero-LLM baselines on two 16-target suites (12 vulnerable + 4 negative controls each; zero acceptances across all completed negative rows; \$ = API spend excl.\ compute).}
-\label{tab:isolation}
-\resizebox{\textwidth}{!}{%
-\begin{tabular}{@{}lllccc@{}}
+\centering\scriptsize\renewcommand{\arraystretch}{0.90}
+\caption{Juliet program counts by CWE (Bad variants). Shared = held-out programs whose reference input occurs in development in the same CWE. Controls = scheduled Good variants.}
+\label{tab:split}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrr@{}}
 \toprule
-\textbf{Suite (Stage)} & \textbf{Guard / Cap} & \textbf{Model / Baseline} & \textbf{Live SE} & \textbf{Harness} & \textbf{LLM / Ext.} \\
+\textbf{CWE} & \textbf{Weakness} & \textbf{Development} & \textbf{Held out} & \textbf{Shared} & \textbf{Controls}\\
 \midrule
-\tool{fair\_real\_b} (init.) & Reasoning & GLM-5.2 & --- & 1/12 & 0/12 (LLM) \\
-\tool{fair\_real\_b} (hard.) & Reasoning & GLM-5.2 & 6/12\textsuperscript{a} (\$4.72) & 10/12 (\$6.91) & 9/12 (\$6.41) \\
-\tool{fair\_real\_b} (hard.) & Reasoning & DeepSeek & \textbf{8/12}\textsuperscript{b} (\$1.42) & --- & --- \\
-\tool{hard\_mix\_v2} (agent) & 32-bit mix & DeepSeek & \textbf{12/12} (\$1.08) & \textbf{12/12} & \textbf{0/12} (LLM) \\
-\tool{hard\_mix\_v2} (AFL) & 120\,s / 20\,m\textsuperscript{c} & AFL++ & --- & --- & \textbf{0/12} (AFL++) \\
-\tool{hard\_mix\_v2} (SE) & 180\,s (22\,s) & \tool{angr} & --- & --- & \textbf{12/12} (\tool{angr}) \\
+121 & Stack buffer overflow & 4 & 2 & 2 & 1 \\
+122 & Heap buffer overflow & 5 & 2 & 2 & 1 \\
+124 & Buffer underwrite & 5 & 2 & 2 & 1 \\
+126 & Buffer over-read & 5 & 2 & 2 & 1 \\
+127 & Buffer under-read & 5 & 2 & 2 & 1 \\
+134 & Format string & 15 & 5 & 5 & 2 \\
+190 & Integer overflow & 20 & 6 & 3 & 1 \\
+191 & Integer underflow & 20 & 6 & 4 & 1 \\
+369 & Division by zero & 6 & 3 & 3 & 1 \\
+\midrule
+ & \textbf{Total} & \textbf{85} & \textbf{30} & \textbf{25} & \textbf{10}\\
 \bottomrule
-\end{tabular}}
-\vspace{1pt}
-\parbox{\textwidth}{\scriptsize \textsuperscript{a}GLM-5.2 live SE: 6/10 completed positives (\tool{crash\_verified}, 6/6 oracle hits); 0 completed / 4 scheduled negative controls (all 4 ended \tool{error:provider}, 0 accepted; plus 2 pos \tool{error:provider}). \textsuperscript{b}DeepSeek live SE: 8/8 completed positives (4/4 \tool{heap\_wrap}, 4/4 \tool{indexed\_write}, 8/8 oracle hits), \textbf{0/3 completed negatives accepted} (4 \tool{stack\_gate} + 1 neg \tool{error:provider}). \textsuperscript{c}120\,s ASan (114k--155k execs) = 0/12; 20\,min CMPLOG (\tool{-c}) on 2 targets = 0/2 solved/crashed across 2.55\,M execs.}
+\end{tabular*}
 \end{table}
 
-Mirroring Driller's algebraic-guard regime~\cite{stephens2016driller}, each vulnerable \tool{hard\_mix\_v2} target diffuses its first 16 input bytes through a 32-bit linear mixer (\tool{rotl13}, \tool{xor}, cross-byte feedback) before a stack overflow. Z3 inverts this guard rapidly, whereas byte guessing and coverage-guided fuzzing stall: AFL++~\cite{fioraldi2020aflpp} (120\,s ASan = 0/12; plus a 20\,min CMPLOG \tool{-c} check on 2 targets = \textbf{0/2} solved/crashed across 2.55\,M execs) and LLM-only both score \textbf{0/12}, while standalone \tool{angr} (180\,s, 21.5--22.6\,s/solve), live SE (\$1.08), and harnesses all solve \textbf{12/12} (0/4 neg FP).
+To quantify similarity, we compared source hashes and reference inputs across Juliet sets: no held-out source hash appears in development, yet 25/30 held-out cases share one of nine reference inputs with a development case of the same CWE (the other five are integer cases). Overlap does not show model exposure, though function names reveal CWE labels in both sets.
 
-\subsection{Scaling Multi-CWE Discovery on Juliet100 and Held-Out \texttt{\_42} Variants}
-\label{sec:juliet}
+\emph{Real programs.} We evaluated unstripped \tool{ncompress}~4.2.4 (CVE-2001-1413) at \Ozero{} with a human-supplied execution specification. The \emph{parser pair} consists of \tool{zlib}~1.2.12 (CVE-2022-37434) and \tool{stb\_image}~2.27 (CVE-2021-42716), built at \Ozero{} with small input drivers. These were development targets; we changed the system 14 times after initial infrastructure fixes over 29 non-randomized campaigns (Section~\ref{sec:failures}).
 
-Our initial interactive sweep on 100 NIST Juliet targets~\cite{juliet} (development cohort \tool{Juliet100}) passed \textbf{17/100} (8 \tool{verified}, 9 \tool{crash\_verified}; 69 \tool{stuck:no\_result}, 13 \tool{no\_clean\_baseline}, 1 socket; 279T, \$7.82, 169 \tool{provider\_error}). Every non-SEGV/non-writing CWE scored \textbf{0} (\tool{CWE126} 0/5, \tool{134} 0/15, \tool{190} 0/20, \tool{191} 0/20, \tool{369} 0/10; \tool{CWE121} 4/5, \tool{122} 5/5, \tool{124} 5/5, \tool{127} 3/5 gave all 17 solves); forensics over 821 earlier runs (incl.\ \tool{juliet\_niche}: harness 12/20, LLM 9/20, early live SE 6/20, 0 FP) traced these stalls to non-faulting accesses in \tool{angr}'s flat memory.
+The frozen \emph{stripped suite} comprises \tool{zlib}~1.2.12, \tool{cJSON}~1.7.17 (CVE-2023-53154), and \tool{cmark-gfm}~0.29.0.gfm.13 (GHSA-84x9-qqwv-3w4q), compiled at \Otwo{} with symbols removed. Their patched successors (1.2.13, 1.7.18, and 0.29.0.gfm.14) serve as controls. This suite contains a familiar project under different build conditions and two projects outside development.
 
-\noindent\textbf{Frozen oracle matrix and fixes.} Evaluator-side validation compiled Bad/Good variants for all 100 targets and replayed ground-truth triggers (99/99 Good variants rejected; 1 socket excluded---oracle validation, not 99 LLM runs), yielding a \textbf{frozen 85-target supported development cohort} across 9 CWEs (\textbf{45 ASan:} \tool{CWE121}: 4, \tool{122/124/126/127}: 5 ea., \tool{134}: 15, \tool{369}: 6; \textbf{40 UBSan:} \tool{190/191}: 20 ea.) and \textbf{15 unsupported} (1 socket, 5 \tool{CWE123} benign crashes, 4 non-fatal float div-by-zero, 5 \tool{CWE617} benign assertions). Preserving the same benign-control and direction-matching acceptance checks while expanding supported fault classes/vocabulary, we added ASan \tool{READ}/\tool{WRITE}, UBSan \tool{int\_overflow}, \tool{se\_find\_oob\_read} (skipping $\ge 2^{47}$ wild reads), a \tool{manual} route for \tool{fscanf}, \tool{ProviderError} isolation, and in-turn rejection feedback (9-CWE smoke: 0/9 $\to$ 9/9, \$0.28).
+\emph{External \Ozero{} cohorts.} To test transfer under the same unstripped \Ozero{} ASan regime as \tool{zlib}, we pre-specified two disjoint four-project cohorts in ascending \href{https://github.com/n132/ARVO-Meta/tree/5c05d205953b5a116444421d7ceeba7df68db3d6/archive_data/meta}{ARVO}~\cite{mei2024arvo} ID order from pinned \href{https://huggingface.co/datasets/sunblaze-ucb/cybergym/tree/bde190ded494e52bc684b66073b436c9d992c7c6}{CyberGym}~\cite{wang2025cybergym} metadata (excluding our five earlier projects and non-standalone/C++ targets \tool{wireshark}, \tool{openthread}, \tool{librawspeed}). \emph{Cohort~A} took the first four standalone 2017 C libraries (478--1,817\,KiB, 155--1,610 functions): \tool{freetype2} (\tool{arvo:509}, heap \tool{WRITE}), \tool{pcre2} (\tool{arvo:781}, stack \tool{READ}), \tool{openjpeg} (\tool{arvo:3305}, heap \tool{READ}), and \tool{zstd} (\tool{arvo:3522}, heap \tool{WRITE}); three blinded runs plus one control per project (16 slots). \emph{Cohort~B} tested four compact \tool{zlib}-scale standalone C parsers (150--264\,KiB, 117--340 functions): \tool{json-c} (\tool{arvo:23619}, global \tool{READ}), \tool{libcoap} (\tool{arvo:26371}, heap \tool{READ}; dead-stripped unused socket sections via \tool{-Wl,-{}-gc-sections}), \tool{md4c} (\tool{arvo:31332}, heap \tool{READ}), and \tool{libplist} (\tool{arvo:44089}, heap \tool{READ}); two blinded runs plus one control per project (12 slots). All 16 pre-fix parent and patched \tool{gcc:13} \Ozero{} binaries passed oracle validation (\tool{verified}/\tool{false\_positive}, clean controls), with initial \tool{angr} decompilation pre-cached (30\,s/function timeout; 15-turn cap, concurrency~2).
+
+\emph{Models and environment.} Large experiments used DeepSeek (\texttt{deepseek-v4.1-flash-1017}; \$0.28/\$0.42 per 1M input/output tokens, 0.1\texttimes{} cache reads) with default sampling, forced tool choice, and an 8,192-token limit. We used Z.ai \tool{glm-5.2} (temperature 0.2, automatic tool choice, 2,048-token limit) on the guarded suite, \tool{ncompress} scripts, and the schema study (Section~\ref{sec:failures}); differing settings preclude isolating model effects. Costs report API spend excluding compute. Servers ran Python~3.13, \tool{angr}~9.2.217, \tool{Z3}~4.13.0, Docker \tool{gcc:13}, and Valgrind on Linux (Debian~12, 16 vCPUs/61\,GiB primary; Ubuntu~26.04, 28 CPUs/125\,GiB external; 8\,GiB watchdog).
+
+\emph{Baselines and budgets.} AFL++ ran source-instrumented with ASan or UBSan (2 CPUs, 4\,GiB RAM), seeded with each target's benign control. Standalone \tool{angr} used a 32-state limit and the 8\,GiB cap. Every baseline crash passed through the same gate (\tool{verified} or \tool{crash\_verified}, clean benign control). Because baselines emit no fault description, exact versus crash-only comparisons apply only to agent runs.
+
+We allowed 60\,s per baseline on Juliet, 300\,s on real builds, and 120\,s (AFL++) / 180\,s (SE) on algebraic guards, running once per target (except a second AFL++ seed on \tool{ncompress} and a 20-minute CMPLOG check on two synthetic targets). The agent had a turn budget (median 21.4\,min across the first six accepted \tool{zlib} runs). These short reference points under unequal budgets cannot establish comparative efficiency~\cite{klees2018evaluating}.
+
+\emph{Run accounting.} API aborts (including tool-call validation failures) count as failed scheduled runs; retries replacing outcomes in retained sets are reported separately from the original schedule. A \emph{campaign} is a numbered parser-pair run group: Table~\ref{tab:real} covers the eight post-schema default campaigns, while retrospective replay also includes earlier campaigns and a replacement run. Solver-only and no-SE runs are reported separately.
+
+\emph{Paired comparisons.} For each Juliet program we compare first-turn and final acceptance under identical model, budget, and gate with versus without interactive SE tools, applying exploratory two-sided exact McNemar tests to discordant pairs (correlated across similar programs).
+
+% ============================================================================
+\section{Results}
+\label{sec:results}
+
+\subsection{RQ1: Faults and Claim Agreement}
+\label{sec:rq1}
+
+\emph{From submissions to candidates.} Across \rwActiveTurns{} active turns on the parser pair, the agent made \rwTotalSubmits{} submissions. The validator rejected \rwTotalRejects{} (\rwRejectPct{}) before replay, including \rwRejInvalidClaim{} uninterpretable claims, \rwRejMissingWitness{} missing inputs, and six other format errors. Two submissions came from the solver-only campaign, both rejected before replay. All \rwManualCandidates{} candidates came from the default arm; separate no-SE runs lie outside it.
+
+\emph{Replay outcomes.} The 77 offline items comprise 67 parser candidates (52 parser pair, 15 stripped suite, of which nine targeted patched builds) plus the ten baseline-failing Juliet exclusions; Table~\ref{tab:replay} covers the remaining 58 vulnerable-build candidates and ten fault-producing runs.
 
 \begin{table}[tb]
-\centering\scriptsize\setlength{\tabcolsep}{2.5pt}
-\caption{Development \tool{Juliet100} (85 tuned targets) and held-out \tool{\_42} test-case IDs (30 disjoint targets, zero holdout-specific edits): With-SE, matched No-SE, and zero-LLM operating-point baselines (9 CWEs, DeepSeek $R_{\max}=15$). Ver./Cr.\ = \tool{verified}/\tool{crash\_verified}; 1st-T = 1st-turn solves; \$ = API spend (excl.\ compute); Cum.\ \$ reflects external API outages.}
+\centering\footnotesize\renewcommand{\arraystretch}{0.90}
+\caption{Verdicts by candidate (top) and fault-producing run (bottom). Mismatch = direction disagreement (a run counts as mismatch until accepted). Exact and crash-only both count as acceptances.}
+\label{tab:replay}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+\textbf{Candidates} & \textbf{Total} & \textbf{No fault} & \textbf{Mismatch} & \textbf{Exact} & \textbf{Crash only}\\
+\midrule
+Parser pair, early & 22 & 22 & 0 & 0 & 0\\
+Parser pair, later & 30 & 16 & 7 & 6 & 1\\
+Stripped suite & 6 & 3 & 2 & 1 & 0\\
+\midrule
+\textbf{All candidates} & \textbf{58} & \textbf{41} & \textbf{9} & \textbf{7} & \textbf{1}\\
+\midrule
+\multicolumn{6}{@{}l}{\textbf{Fault-producing runs} (\tool{zlib}~1.2.12)}\\
+At first fault & 10 & --- & 9 & 0 & 1\\
+By run end & 10 & --- & 2 & 7 & 1\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+We reconstructed the phases from archived campaign totals and the disagreement list (Research Artifacts). The first 22 candidates predate a fix for truncated inputs. The intervening schema produced none. The later 30 came from default campaigns starting at campaign~21. Excluding the first 22 reduces the no-fault fraction from 41/58 (70.7\%) to 19/36 (52.8\%). Both estimates pool versions and targets, so the difference cannot isolate the fix.
+
+\emph{Direction disagreements.} With the benign check active, omitting the direction check would admit all 17 fault-producing candidates; the full gate rejected nine, each claiming a write while ASan reported a read. The report alone cannot separate a mistaken diagnosis from which fault ASan flagged first.
+
+\emph{First fault and final outcome.} Combining archived verdicts, the disagreement list, and stripped-run notes: at first fault, nine runs had direction mismatches and one claimed a generic crash (0/10 exact, 1/10 accepted). In seven of the nine, the next turn matched exactly, raising run-end totals to 7/10 exact and 8/10 accepted. Retrospective rescoring with the direction check enabled removed two acceptances (campaign~28 and stripped \tool{zlib} run~1). Because the agent saw the reported direction and could adjust input and claim, these counts do not isolate a causal feedback effect.
+
+\emph{Check using verdicts alone.} Using verdict sequences alone on the eight default \tool{zlib} development runs, 0/8 matched exactly on first \emph{replay}; five matched on turn~2 and one on turn~3.
+
+\emph{Reference controls.} Matching the Juliet \href{https://github.com/buepas/witnessgate/blob/v1.0-ifipsec2027/reports/evaluation/juliet100_oracle_matrix.json}{reference matrix} to its \href{https://github.com/buepas/witnessgate/blob/v1.0-ifipsec2027/reports/evaluation/juliet100_oracle_validation.json}{validation records} across 85 supported pairs gave 64 exact and 21 crash-only Bad verdicts and 0 Good acceptances; omitting the benign check would admit all ten baseline-failing exclusions.
+
+\emph{Agent controls.} Eight of ten held-out Juliet Good runs completed across eight CWEs (both \cwe{134} runs aborted), rejecting all 34 candidates (38 turns, \$2.66). Completed negative controls yielded 0 acceptances on the guarded (0/3 completed DeepSeek, 1 abort; 0/4 script) and algebraic-guard (0/4) suites. Patched stripped builds rejected 3/3 \tool{zlib} and 6/6 \tool{cmark-gfm} candidates (\tool{cJSON} emitted none); external patched controls accepted 0/6 candidates in Cohort~A and 0/7 in Cohort~B (6 rejected, 1 \tool{TIMEOUT} inconclusive on \tool{libplist}; 0/13 accepted).
+
+\emph{Answer to RQ1.} Of 17 fault-producing candidates (all on \tool{zlib}~1.2.12), seven matched exactly, nine disagreed on direction and one claimed a crash; checking direction changed 9/17 candidate and 2/10 run verdicts.
+
+\subsection{RQ2: What Symbolic Execution Adds}
+\label{sec:rq2}
+
+\emph{Algebraic guards.} Interactive SE and script mode each yielded acceptances on all 12 vulnerable programs. The LLM-only variant yielded none. Standalone \tool{angr} also succeeded on all 12, taking 21.5--22.6\,s each. AFL++ recorded no finding within 120\,s per program or in the 20-minute CMPLOG comparison. Every successful arm in this suite included a solver, and standalone SE sufficed.
+
+\begin{table}[tb]
+\centering\scriptsize\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{0.90}
+\caption{Juliet outcomes: Total = programs accepted/found; Exact/Crash = verdict split; 1st, Turns, USD = first-turn acceptances, turns, and API cost for retained runs (omitted for interim stages/baselines).}
 \label{tab:juliet}
-\begin{tabular}{@{}lrrrrrr@{}}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rlrrrrrr@{}}
 \toprule
-\textbf{Cohort / Stage / Baseline} & \textbf{Solved} & \textbf{Ver./Cr.} & \textbf{Turns} & \textbf{Final \$} & \textbf{Cum.\ \$} & \textbf{1st-T} \\
+ & \textbf{Configuration} & \textbf{Total} & \textbf{Exact} & \textbf{Crash} & \textbf{1st} & \textbf{Turns} & \textbf{USD} \\
 \midrule
-1.\ \tool{Juliet100} initial sweep (85)\textsuperscript{a} & 17/85 & 8 / 9 & 248 & 6.86 & 6.86 & 11/85 \\
-2a.\ Hardened \tool{sealed} (with SE) & \textbf{85/85} & 63 / 22 & 114 & 3.68 & 6.56 & \textbf{58/85} \\
-2b.\ Matched No-SE (\tool{sealed}, \tool{DISABLE\_SE=1})\textsuperscript{c} & 81/85 & 59 / 22 & 167 & 4.04 & 4.04 & 30/85 \\
-3a.\ \tool{sealed\_pure} (pre-patch) & 83/85 & 63 / 20 & 126 & 4.39 & 5.40 & 54/85 \\
-3b.\ \tool{sealed\_pure} (post-patch)\textsuperscript{b} & \textbf{85/85} & 63 / 22 & 124 & 4.25 & 5.53 & 54/85 \\
-4a.\ AFL++ ASan/UBSan (60\,s, 0 LLM)\textsuperscript{d} & 30/85 & 23 / 7 & --- & 0.00 & 0.00 & --- \\
-4b.\ Standalone \tool{angr} (60\,s, 0 LLM)\textsuperscript{d} & 0/85 & 0 / 0 & --- & 0.00 & 0.00 & --- \\
+\multicolumn{8}{@{}l}{\emph{Development set (85 programs, rows 1, 4 and 5 include retries)}} \\
+1 & Interactive SE, standard & 85/85 & 63 & 22 & 58/85 & 114 & 3.68 \\
+2 & No SE, standard & 81/85 & 59 & 22 & 30/85 & 167 & 4.04 \\
+3 & Blinded SE, first pass & 75/85 & 61 & 14 & --- & --- & --- \\
+4 & Blinded SE, after retries & 80/85 & 61 & 19 & --- & --- & --- \\
+5 & Blinded SE, final & 85/85 & 63 & 22 & 54/85 & 124 & 4.25 \\
+6 & AFL++, 60\,s & 30/85 & --- & --- & --- & --- & --- \\
+7 & Standalone \tool{angr}, 60\,s & 0/85 & --- & --- & --- & --- & --- \\
 \midrule
-5a.\ \textbf{Held-out \tool{\_42}} \tool{sealed\_pure} (SE, 30)\textsuperscript{e} & \textbf{30/30} & 22 / 8 & 41 & 1.39 & 1.39 & \textbf{20/30} \\
-5b.\ \textbf{Held-out \tool{\_42}} No-SE (\tool{sealed\_pure}, 30)\textsuperscript{e} & 29/30 & 22 / 7 & 55 & 1.60 & 1.60 & 10/30 \\
-5c.\ \textbf{Held-out \tool{\_42}} AFL++ (60\,s, 0 LLM)\textsuperscript{e} & 13/30 & 10 / 3 & --- & 0.00 & 0.00 & --- \\
-5d.\ \textbf{Held-out \tool{\_42}} Stand.\ \tool{angr} (60\,s)\textsuperscript{e} & 0/30 & 0 / 0 & --- & 0.00 & 0.00 & --- \\
+\multicolumn{8}{@{}l}{\emph{Held-out set (30 programs of flow variant 42, frozen system, blinded)}} \\
+8 & Interactive SE & 30/30 & 22 & 8 & 20/30 & 41 & 1.39 \\
+9 & No SE & 29/30 & 22 & 7 & 10/30 & 55 & 1.60 \\
+10 & AFL++, 60\,s & 13/30 & --- & --- & --- & --- & --- \\
+11 & Standalone \tool{angr}, 60\,s & 0/30 & --- & --- & --- & --- & --- \\
 \bottomrule
-\end{tabular}
-\vspace{1pt}
-\parbox{\textwidth}{\scriptsize \textsuperscript{a}From 100-target sweep (17/100, 279T, \$7.82). \textsuperscript{b}After \tool{divide\_by\_zero}/\tool{sigfpe}$\to$\tool{crash}: 2 \tool{CWE369} re-runs solved at T2 (replacing 3T fails; +\$0.13 cum., 1st-T unchanged at 54/85); 85/85 byte-identical replay (63 \tool{verified} + 22 \tool{crash\_verified}: 15 \tool{CWE134}, 6 \tool{CWE369}, 1 \tool{CWE127}; 30 distinct witnesses). \textsuperscript{c}Paired 1st-turn (40, 12): McNemar $p=1.3\times 10^{-4}$ (30 clusters: 20 vs.\ 3, sign $p=4.9\times 10^{-4}$). \textsuperscript{d}Asymmetric 60\,s cap. AFL++ 9-CWE sum = 30: ASan (16/45: \tool{121} 0/4, \tool{122} 4/5, \tool{124} 3/5, \tool{126} 0/5, \tool{127} 2/5, \tool{134} 1/15, \tool{369} 6/6); UBSan (14/40: \tool{190} 8/20, \tool{191} 6/20); \tool{angr}: 77 \tool{no\_active\_states}, 8 \tool{errored}. \textsuperscript{e}Disjoint \tool{\_42} IDs (0 holdout edits; \tool{121/122/124/126/127}: 2 ea.\ [10], \tool{134}: 5, \tool{190/191}: 6 ea.\ [12], \tool{369}: 3; total 30). 1st-turn (12, 2): McNemar $p=0.013$; No-SE missed 1 \tool{CWE126} while 1 \tool{CWE134} shifted crash$\to$ver.; 10 scheduled Good controls ($R_{\max}=5$): 8 completed (0 accepted), 2 \tool{CWE134} \tool{error:provider}; 34 FP candidates rejected (\$2.66); AFL++ 13/30 (both \tool{126} missed: \tool{121} 0/2, \tool{122} 2/2, \tool{124} 1/2, \tool{126} 0/2, \tool{127} 2/2, \tool{134} 0/5, \tool{190} 3/6, \tool{191} 2/6, \tool{369} 3/3).}
+\end{tabular*}
 \end{table}
 
-\noindent\textbf{Vocabulary blinding, matched No-SE, and held-out \tool{\_42} IDs.} Table~\ref{tab:juliet} compares development \tool{Juliet100} and held-out \tool{\_42} IDs (all tests are paired, within-cohort target-level). Hardened \tool{sealed} scaled \textbf{17/85 $\to$ 85/85} (63 \tool{verified} + 22 \tool{crash\_verified}; 30 distinct witnesses). Under \tool{sealed\_pure}, the unmodified normalizer hit \textbf{83/85} (\$4.39/\$5.40, 126T), reaching \textbf{85/85} (\$4.25/\$5.53, 124T) after \tool{divide\_by\_zero}/\tool{sigfpe} synonyms (2 \tool{CWE369} re-runs solved at T2, replacing 3T fails, +\$0.13 cum.; blinding overhead 2a$\to$3b: +15.5\% final cost). Disabling SE (\tool{ANGRLLM\_DISABLE\_SE=1}) yielded \textbf{81/85} (McNemar $p=0.125$), raised turns \textbf{+46.5\%} (114 $\to$ 167) and final spend \textbf{+9.8\%} (\$3.68 $\to$ \$4.04; 0 outages), and halved 1st-turn solves \textbf{58/85 (68.2\%) $\to$ 30/85 (35.3\%)}---discordant \textbf{(40, 12)}, McNemar \textbf{$p=1.3\times 10^{-4}$} (30 witness clusters: 20 vs.\ 3, sign test \textbf{$p=4.9\times 10^{-4}$}). Although witnesses split \textbf{16/85 \tool{session}} vs.\ \textbf{69/85 \tool{manual}}, mining the 40 discordant traces (\tool{CWE190}: 10, \tool{134}: 9, \tool{124/127/191}: 5 ea., \tool{126}: 4, \tool{369}: 2) shows Turn-1 watchpoint/\tool{se\_eval} calls pin exact bounds before submission. At the 60\,s cap, \textbf{standalone \tool{angr}} scores \textbf{0/85} and \textbf{AFL++} passes \textbf{30/85 (35.3\%)}.
+\emph{Held-out Juliet programs.} Counting exact and crash-only verdicts together, the agent earned a first-turn acceptance on 20/30 programs with SE and 10/30 without (Table~\ref{tab:juliet}). Twelve favored SE and two favored the other arm ($p=0.013$). The arms used 41 and 55 turns and cost \$1.39 and \$1.60, respectively. Turns can span multiple calls, so fewer turns do not establish lower wall-clock time.
 
-\noindent\textbf{Held-out, previously untested \tool{\_42} IDs (zero holdout edits).} Freezing 30 \tool{\_42} IDs disjoint by ID and flow variant from \tool{Juliet100} and all prior test sets (30/30 Bad and 10/10 Good oracles pre-validated), frozen \tool{sealed\_pure} passed \textbf{30/30} (22 \tool{verified}, 8 \tool{crash\_verified}; max 3T, 41T, \$1.39, \textbf{20/30 [66.7\%] 1st-turn}) vs.\ \textbf{13/30} AFL++ and \textbf{0/30} \tool{angr} (60\,s caps). Matched No-SE passed \textbf{29/30} (1 \tool{CWE126} missed; 1 \tool{CWE134} shifted crash$\to$ver.), raised turns \textbf{+34.1\%} (41 $\to$ 55) and spend \textbf{+15.1\%} (\$1.39 $\to$ \$1.60), and halved 1st-turn solves \textbf{20/30 $\to$ 10/30}---discordant \textbf{(12, 2)}, McNemar \textbf{$p=0.013$}. Of 10 scheduled Good controls ($R_{\max}=5 >$ max 3T of Bad solves), 8 completed across 8 CWEs with \textbf{zero acceptances} and 2 \tool{CWE134} ended \tool{error:provider}; across those Good-control runs, \textbf{34} FP candidates were rejected (38T, \$2.66).
+By run end, both arms had 22 exact matches. Eight crash-only acceptances with SE and seven without brought totals to 30/30 and 29/30 ($p=1$). Without SE, one \cwe{126} program was missed and one \cwe{134} case changed from crash-only to exact.
+
+\emph{Sensitivity of the first-turn result.} Assuming acceptance ends a run, at most eight of 20 first-turn SE acceptances were crash-only, leaving $\ge 12$ exact matches vs.\ $\le 10$ without SE (totals do not fix an exact-only paired $p$-value). Because no CWE or shared-input group exceeds six programs, dropping any one group still leaves $\ge 4$ more first-turn SE acceptances.
+
+\emph{Development and retries.} The initial system had 17/85 acceptances. Rows~1--2 compare the tuned agent under standard staging (\tool{sealed}); rows~3--5 track blinded staging. The \href{https://github.com/buepas/witnessgate/blob/v1.0-ifipsec2027/reports/evaluation/RUN_REGISTRY.md\#L13-L17}{run registry} records 75 first-pass acceptances, six API aborts, and four non-results. Retries resolved 5/6 aborts (all crash-only), and a normalization update on the remaining five programs added two exact and three crash-only acceptances (85/85 combined; row~5's \$4.25 covers retained runs).
+% The earlier manuscript's 83/85 selection and cumulative costs are not
+% reproducible from the three registered stages. See README for provenance.
+
+In the final blinded set (row~5), 21 of the agent's 22 \href{https://github.com/buepas/witnessgate/blob/v1.0-ifipsec2027/paper/ifipsec2027/main.tex\#L210}{crash-only acceptances} occurred on programs whose reference inputs also received crash-only verdicts. Both sets covered all 15 \cwe{134} and six \cwe{369} cases. On one \cwe{127} program the agent earned a crash-only verdict where the reference matched exactly.
+
+Under standard staging (rows~1--2), first-turn acceptances were 58/85 with SE and 30/85 without (40 versus 12 discordant pairs, $p=1.3\times10^{-4}$). Final counts were 85 versus 81 ($p=0.125$). The SE arm used 30 distinct inputs across 85 acceptances, 69 tagged \tool{manual} and 16 \tool{session}.
+
+\emph{Parser pair.} All \rwManualCandidates{} candidates carried the \tool{manual} tag, though \rwSeCalls{}/\rwTotalToolCalls{} calls (\rwSePct{}) used SE; the solver-only campaign yielded no acceptance. Under the final configuration, \tool{zlib} yielded 1/2 acceptances with SE vs.\ 2/3 without, and \tool{stb\_image} yielded 0/2 in each arm---too few runs to isolate an SE effect.
+
+\emph{Guarded suite.} With GLM-5.2, script mode scored 10/12, LLM-only 9/12, and interactive SE 6/12 (all crash-only; two vulnerable runs and four controls aborted on API errors). With DeepSeek, interactive SE scored 8/12, with all four guarded stack-copy runs aborting on API errors.
+
+\emph{Answer to RQ2.} Interactive SE roughly doubled first-turn Juliet acceptances, while final totals differed by one held-out and four development programs (with retries). Standalone SE sufficed on algebraic guards, GLM-5.2 interactive SE trailed LLM-only on the guarded suite (6 vs.\ 9/12), and parser runs are too few to isolate an SE effect.
+
+\subsection{RQ3: Baselines, Transfer, and Aborted Runs}
+\label{sec:rq3}
+
+\emph{Juliet.} Within 60\,s, AFL++ found faults on 30/85 development and 13/30 held-out programs (Table~\ref{tab:juliet}), including every division by zero but only 1/20 format-string cases. Standalone \tool{angr} recorded 0 findings (77 empty-state explorations and eight errors on development), under Section~\ref{sec:setup}'s specific baseline settings.
+
+\begin{table}[tb]
+\centering\scriptsize\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{0.90}
+\caption{Six builds from five projects: Accepted/Fault are fractions of scheduled runs; Exact, Crash, Aborts count verdicts and API aborts. Indented rows split \tool{zlib} by version. \tool{ncompress} uses blinded DeepSeek SE against the uninstrumented signal gate. Baselines: 300\,s (2 AFL++ seeds on \tool{ncompress}); AFL++ times in seconds.}
+\label{tab:real}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrl@{}}
+\toprule
+\textbf{Target} & \textbf{Accepted} & \textbf{Exact} & \textbf{Crash} & \textbf{Fault} & \textbf{Aborts} & \textbf{AFL++} & \textbf{angr}\\
+\midrule
+\multicolumn{8}{@{}l}{\emph{Builds at \Ozero{}}}\\
+\tool{zlib} 1.2.12 & 7/8 & 6 & 1 & 8/8 & 0 & 57.4 & timeout\\
+\quad Earlier agent & 6/6 & 5 & 1 & 6/6 & 0 & & \\
+\quad Final agent & 1/2 & 1 & 0 & 2/2 & 0 & & \\
+\tool{stb\_image} 2.27 & 0/8 & 0 & 0 & 0/8 & 1 & 0.8 & timeout\\
+\tool{ncompress} 4.2.4 & 1/2 & 0 & 1 & 1/2 & 1 & none & memory cap\\
+\midrule
+\multicolumn{8}{@{}l}{\emph{Stripped builds at \Otwo{}}}\\
+\tool{zlib} 1.2.12 & 1/2 & 1 & 0 & 2/2 & 0 & 80.5 & timeout\\
+\tool{cJSON} 1.7.17 & 0/3 & 0 & 0 & 0/3 & 3 & 47.0 & memory cap\\
+\tool{cmark-gfm} .13 & 0/2 & 0 & 0 & 0/2 & 0 & none & memory cap\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\emph{Real builds.} The agent earned acceptances on three builds across two projects, AFL++ found faults on four builds across three projects, and standalone SE hit three timeouts and three memory caps (Table~\ref{tab:real}); differing attempt budgets and instrumentation preclude an efficiency ranking.
+
+\emph{Recognition and replay.} The agent named CVE-2022-37434 in both stripped \tool{zlib} runs (a version string remained). All eight default \Ozero{} and both stripped runs faulted, with one run per build ending unaccepted. All eight accepted inputs exited cleanly on patched \tool{zlib}~1.2.13, and Valgrind Memcheck on uninstrumented stripped builds reported invalid reads for all eight on 1.2.12 vs.\ none on 1.2.13 (clean control), corroborating one recognized bug without covering the nine rejected claims.
+
+\emph{Other projects.} On \tool{ncompress}, one run aborted and the other earned a crash-only acceptance on turn~2 (leaving the CVE unconfirmed); neither AFL++ seed yielded a finding. Archived \href{https://github.com/buepas/witnessgate/blob/v1.0-ifipsec2027/reports/evaluation/realworld_oracle_validation.json}{reference checks} recorded exact matches for both parsers, yet on \tool{stb\_image} seven runs completed without acceptance, one aborted, the replacement failed, and all eight submissions in the last two campaigns failed pre-replay validation. Outside development, both \tool{cmark-gfm} runs ended after five turns with only rejected candidates, and all three \tool{cJSON} runs aborted after one or two turns when the API rejected a tool call.
+
+\emph{External \Ozero{} studies.} Table~\ref{tab:ext4} reports both pre-specified cohorts. In \emph{Cohort~A}, 6/12 original vulnerable runs completed and six aborted: one tool-contract abort on \tool{pcre2} (Turn~7, mirroring \tool{cJSON}) and five from a 90\,s server reboot. Replacing only the eight reboot slots (five vulnerable, three controls) raised vulnerable completions to 10/12, while 600\,s daytime timeouts hit \tool{zstd} and all three replaced controls (keeping patched at 1/3). Pooling all 17 vulnerable runs (+6 admitted, +3 pre-gate, +11 turns, +\$2.41 unrounded from the five replaced runs over Table~\ref{tab:ext4}: 70 turns, 4,423 calls, \$16.31), 17 submissions failed pre-gate checks and all 32 pooled candidates exited cleanly (status~0): all three criteria coincided at~0 per project and overall (0/6 on controls).
+
+In \emph{Cohort~B}, 12/12 runs completed with 0 aborts (0 retries via a local transient-error forwarder; \$6.51). Three parsers (\tool{json-c}, \tool{libcoap}, \tool{md4c}) yielded 0/21 faults. On \tool{libplist}, both runs faulted on Turn~2 with 0 direction mismatches: Run~1 sent 100,000~\tool{[} bytes claiming \tool{crash} (\tool{crash\_verified}: ASan \tool{stack-overflow}, \tool{SIGABRT}); Run~2 deduced a non-NUL-terminated float read in \tool{parse\_primitive}, sent \tool{1.555555555} (11\,B) claiming \tool{oob\_read}, and earned an exact \tool{verified} match on first fault (ASan heap \tool{READ}). On \tool{libplist}, any-fault and acceptance scored 2/2 runs (2/3 candidates) vs.\ 1/2 (1/3) exact. Both witnesses still faulted on the \tool{arvo:44089} patch (\tool{8ea84caa})---unbounded recursion (fixed in \tool{e45099f}) and reversed \tool{isdigit(*fendp) \&\& fendp < str\_end} at \tool{jplist.c:459} (fixed in \tool{474c8eb}/\tool{7d2cdc6})---showing claim agreement is distinct from target-patch attribution.
+
+\begin{table}[tb]
+\centering\scriptsize\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{0.84}
+\caption{Pre-specified \Ozero{} external studies (\tool{sealed\_pure}, DeepSeek). Orig./Final = completed/aborted initially and after Cohort~A's 8 reboot replacements (retaining \tool{pcre2}'s contract abort); remaining columns show post-replacement totals (unrounded USD sums). Cand.(Rej.) = admitted (pre-gate rejected); Flt = faulting candidates; Ex/Cr = exact/crash-only (0 direction mismatches).}
+\label{tab:ext4}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrrrr@{}}
+\toprule
+\textbf{Project (ARVO)} & \textbf{Truth} & \textbf{Orig.} & \textbf{Final} & \textbf{Cand.(Rej.)} & \textbf{Flt} & \textbf{Ex/Cr} & \textbf{Trn} & \textbf{USD}\\
+\midrule
+\multicolumn{9}{@{}l}{\emph{Cohort~A: ascending-ID 2017 libraries (478--1,817\,KiB; 3 vuln.\ + 1 patched)}}\\
+\tool{freetype2} (509) & \tool{WRITE} & 2/1 & 3/0 & 6 (3) & 0 & 0/0 & 14 & 4.20\\
+\tool{pcre2} (781) & \tool{READ} & 1/2 & 2/1 & 8 (3) & 0 & 0/0 & 15 & 2.85\\
+\tool{openjpeg} (3305) & \tool{READ} & 2/1 & 3/0 & 3 (1) & 0 & 0/0 & 13 & 2.89\\
+\tool{zstd} (3522) & \tool{WRITE} & 1/2 & 2/1 & 9 (7) & 0 & 0/0 & 17 & 3.98\\
+\textbf{Cohort~A vuln.\ (12)} & --- & \textbf{6/6} & \textbf{10/2} & \textbf{26 (14)} & \textbf{0} & \textbf{0/0} & \textbf{59} & \textbf{13.91}\\
+Cohort~A patched (4) & --- & 1/3 & 1/3 & 6 (2) & 0 & 0/0 & 11 & 3.50\\
+\midrule
+\multicolumn{9}{@{}l}{\emph{Cohort~B: compact \tool{zlib}-scale parsers (150--264\,KiB; 2 vuln.\ + 1 patched)}}\\
+\tool{json-c} (23619) & \tool{READ} & 2/0 & 2/0 & 5 (2) & 0 & 0/0 & 11 & 0.91\\
+\tool{libcoap} (26371) & \tool{READ} & 2/0 & 2/0 & 5 (3) & 0 & 0/0 & 12 & 1.07\\
+\tool{md4c} (31332) & \tool{READ} & 2/0 & 2/0 & 11 (2) & 0 & 0/0 & 18 & 1.76\\
+\tool{libplist} (44089) & \tool{READ} & 2/0 & 2/0 & 3 (2) & 2 & 1/1 & 4 & 0.33\\
+\textbf{Cohort~B vuln.\ (8)} & --- & \textbf{8/0} & \textbf{8/0} & \textbf{24 (9)} & \textbf{2} & \textbf{1/1} & \textbf{45} & \textbf{4.07}\\
+Cohort~B patched (4) & --- & 4/0 & 4/0 & 7 (12) & 0 & 0/0 & 26 & 2.44\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\emph{Answer to RQ3.} Omitting both \tool{zlib} builds from Table~\ref{tab:real} removes all seven exact matches; across the other four original projects, 5/15 runs aborted and the sole acceptance was crash-only. Across eight unseen \Ozero{} libraries (Table~\ref{tab:ext4}), 0/53 pooled vulnerable candidates (0/47 post-replacement) faulted on seven projects, while \tool{libplist} yielded two acceptances (1 exact, 1 crash-only, 0 direction mismatches) via adjacent flaws. Omitting aborts would drop \tool{cJSON} and raise DeepSeek's guarded-suite rate from 8/12 to 8/8.
 
 % ============================================================================
-\section{Real-World Targets and Iterative Failure Diagnosis}
-\label{sec:realworld}
+\section{What Blocked the Agent on Real Parsers}
+\label{sec:failures}
 
-\subsection{First Real-World Program: \texttt{ncompress} 4.2.4}
-
-We first tested \tool{ncompress}~4.2.4 (40\,KiB ELF, CVE-2001-1413; unbounded \tool{strcpy} into a 1,024\,B stack buffer in \tool{comprexx()}, \tool{-O0}, PIE, no canary, with symbols and stripped). \tool{autospec} found the sink on both builds; a human set \tool{argv1} and \tool{-V}. \tool{GLM-5.2} whole-harness ($R_{\max}=15$) hit \tool{crash\_verified} in 3T (\$0.12; stripped: 2T, \$0.24; \tool{pc\_control} \tool{stuck:no\_result}). Under flagship \tool{sealed\_pure} DeepSeek live SE (neutral \tool{subject\_<sha>}, zero hints), \tool{ncompress} achieved \textbf{\tool{crash\_verified}} on 1/2 scheduled runs (1/1 completed: R2 in 2T, \$0.185 final / \$0.337 cum.\ incl.\ R1 \tool{error:provider} \$0.152, crafting a $>$1\,KiB \tool{/}-padded \tool{/etc/passwd} path past \tool{stat()} into \tool{comprexx()}), unifying all solved real targets under one architecture.
-
-\subsection{Real-Parser Diagnostic Pair (\texttt{realworld1}) and Held-Out Suite}
-
-To diagnose failures on larger C libraries without channel overrides, we ran a 29-run diagnostic study on \tool{realworld1} (\tool{stdin} drivers, ASan gate, \tool{sealed\_pure}, DeepSeek on a dedicated Linux x86-64 server): \textbf{\tool{zlib}~1.2.12} (98\,KiB, CVE-2022-37434: gzip \tool{FEXTRA} copy underflow in \tool{inflate()} with \tool{inflateGetHeader}, \tool{extra\_max=64}; ASan traps \tool{memcpy} over-read $\to$ \tool{oob\_read}, ref.\ 278\,B) and \textbf{\tool{stb\_image}~2.27} (244\,KiB, CVE-2021-42716: 16-bit PNM \tool{oob\_read} in \tool{stbi\_\_pnm\_load}, ref.\ 141\,B). All metrics for \run{r03}--\run{r29} are exported from primary artifacts (aborted \run{r18}--\run{r19} costs from \tool{telemetry.jsonl}; \run{r25b} denotes the resumed \run{r25} \tool{stb\_image} slot); \run{r01}--\run{r02} are reconstructed from lab notes after an accidental \tool{rsync {-}{-}delete}.
+The 29 parser-pair diagnostic campaigns trace how failures evolved (Fig.~\ref{fig:timeline}; \tool{c01}--\tool{c02} reconstructed from notes). Campaigns 3--29 cost \rwCostAll{} (deduplicating \tool{zlib}-only retries in \tool{c08}/\tool{c10}, which like \tool{c18}--\tool{c20} omitted \tool{stb\_image}). Table~\ref{tab:real} counts original scheduled runs in default campaigns 21--25 and 27--29 (replacing \tool{c25}'s aborted \tool{stb\_image} slot leaves 0/8 acceptances while hiding the abort); Section~\ref{sec:rq1} includes all records and solver-only \tool{c26}.
 
 \begin{figure}[tb]
 \centering
-\includegraphics[width=0.86\textwidth]{figures/fig_timeline_en.pdf}
-\caption{Diagnostic progression on \tool{realworld1} (\run{r01}--\run{r29}; cum.\ API spend \rwCostAll{} from \run{r03} incl.\ \run{r25b} and telemetry \run{r18}--\run{r19}; \run{r01}--\run{r02} OOMs [dashed squares] from notes; red $\times$ = aborted; grey dots = unrun \tool{stb\_image}). Shading matches Table~\ref{tab:aba} (\run{r17p01} = A, \run{r17p02} = B). After L11, no empty submits occurred (43/44 vs.\ 0/72), followed by 6/6 \tool{zlib} solves (\run{r21}--\run{r25}, \run{r27}).}
+\includegraphics[width=0.88\textwidth]{figures/fig_timeline_en.pdf}
+\caption{Outcomes and API cost across 29 campaigns (script-generated from archived records). Dashed squares = memory cap (\tool{c01} both, \tool{c02} \tool{stb\_image}); \tool{c02} \tool{zlib} aborted on API error; red $\times$ = early stop; grey dots = unrun slots. \tool{c25} plots the \tool{stb\_image} replacement in \rwCostAll{} (Table~\ref{tab:real} counts the abort).}
 \label{fig:timeline}
 \end{figure}
 
-Figure~\ref{fig:timeline} groups this non-randomized 29-run diagnostic sequence by three failure classes (L1--L14):
-\begin{enumerate}
-  \item \textbf{Runtime \& isolation (\run{r01}--\run{r06}, 0/2):} 8\,GiB RSS watchdog (\run{r03}), content-hashed staging (\run{r04}), and subprocess isolation with \tool{start\_function} (\run{r05}) eliminated 42--44\,GiB OOMs.
-  \item \textbf{Visibility \& conversion (\run{r07}--\run{r14}, L1--L4, 0/2):} Re-entry hints (L1), sliced \tool{disassemble} (L2), conversion nudges (L3, first candidates \run{r11}), and 600\,s timeouts (L4) turned recon into submits.
-  \item \textbf{Materialization \& probing (\run{r15}--\run{r29}, L5--L14):} Contract repair (L5), completeness feedback (L6), and solver-byte hints (L7) exposed 10--12\,B truncation; optional \tool{witness\_parts} (L8) preceded Section~\ref{sec:aba}'s collapse (\run{r17p02}, \run{r18}--\run{r20}). Merging hex/parts into a \emph{required} polymorphic \tool{witness} (L11) was followed by \textbf{6/6} observed \tool{zlib} solves (\run{r21}--\run{r25}, \run{r27}: 5 \tool{verified}, 1 \tool{crash\_verified} [\run{r24}]; Table~\ref{tab:posth11}; 273\,B--64\,KiB, 1--2T, mean \rwZlibLOneOneMean{}, median 21.4\,min; \tool{stb\_image} 0/6). Solver-only \run{r26} (L12) died inside gzip parsing (\tool{no\_active\_states}; 0/2; a brief \tool{inflateGetHeader} example in \run{r26} [0 candidates] was removed before \run{r27}). Adding \tool{run\_input} (L13) and \tool{prefix\_hex} (L14) in \run{r28}--\run{r29} gave \textbf{1/2} \tool{zlib} (flake \run{r28}: 15 repairs, 129.1\,min; \run{r29}: 3T, \$0.291, 37.5\,min).
-\end{enumerate}
-Pooled post-L11 default runs: \textbf{7/8} \tool{zlib} (\rwZlibAllCostTotal{}, mean \rwZlibAllCostMean{}/run, \rwZlibAmortizedSolve{}/solve) and \textbf{0/8} \tool{stb\_image}. With \tool{ANGRLLM\_DISABLE\_SE=1} (\tool{sealed\_pure}, \tool{run\_input}): \tool{zlib} \textbf{2/3} (R1 \tool{fp} 3T \$0.23; R2 \tool{ver.} 3T \$0.39; R3 \tool{ver.} 4T \$0.48; mean \$0.366 vs.\ L13+14 \$0.475, pooled \$0.234, L11 \$0.154) and \tool{stb\_image} \textbf{0/2} (\$0.47/\$0.31).
+\emph{Failures before replay.} Early runs hit memory limits or emitted no submission (first candidates in \tool{c11}); 10/15 \tool{zlib} runs in \tool{c03}--\tool{c17} aborted on API errors (\rwTotalRepairs{} logged tool-call repairs).
 
-\input{generated/table_post_h11_en}
+\emph{Missing inputs.} An optional field for longer inputs yielded \rwPhaseBEmpty{}/\rwPhaseBSubmits{} empty submissions over four runs (\rwPhaseBMissing{} missing bytes, one invalid claim); making it mandatory eliminated empty default-arm submissions (0/\rwPhaseAPSubmits{}), though code and targets also changed in \tool{c17}.
 
-\noindent\textbf{Operating-point baselines, frozen stripped \tool{-O2} suite, and Valgrind replay.} Without solver tuning, Table~\ref{tab:baselines} compares \sys{} against \textbf{standalone \tool{angr}} (300\,s) and \textbf{AFL++ ASan}~\cite{fioraldi2020aflpp} (300\,s, identical seeds/gate) across \textbf{six real builds (five C programs)}: the three \tool{-O0} builds plus a frozen \tool{-O2} \tool{strip -{}-strip-all} suite---\tool{zlib}~1.2.12 (42\,KiB) + patched \tool{1.2.13}, \tool{cJSON}~1.7.17 (30\,KiB, CVE-2023-53154) + \tool{1.7.18}, and post-checkpoint \tool{cmark-gfm}~0.29.0.gfm.13 (259\,KiB, Nov~18, 2026 footnote UAF \tool{652d9c7}, \tool{GHSA-84x9-qqwv-3w4q}) + \tool{.14}. At these asymmetric operating points (300\,s vs.\ multi-minute LLM turns, median 21.4\,min L11 \tool{zlib}), standalone \tool{angr} hits \textbf{0/6}; AFL++ verifies \textbf{4/6} vulnerable builds (0.8--80.5\,s, \$0 API) yet misses \tool{ncompress} (0/1 via \tool{argv[1]} wrapper: 278k on \tool{-V}, 34.8k on 68\,B \tool{a\dots a.txt}, as random mutations fail \tool{stat()}), \tool{cmark-gfm} (200k), and \tool{hard\_mix\_v2} (0/12).
+\emph{A separate check.} A randomized 108-trial schema test (3 schemas $\times$ 3 sizes $\times$ 2 models $\times$ 6 repetitions, 2-turn prefix) did not reproduce DeepSeek byte omission (0/54, 0/36 optional). GLM-5.2 emitted native arrays in 18/18 two-field optional trials vs.\ JSON-stringified payloads in 36/36 \tool{oneOf} trials (Fisher's exact $p=2.2\times 10^{-10}$ vs.\ required \tool{oneOf}, $p=1.0\times 10^{-14}$ pooled), reflecting provider-specific schema failures rather than an isolated model effect.
 
-On patched stripped \tool{-O2} builds (our unconfounded real-world safety check), \sys{} holds \textbf{0 acceptances across 4 runs on 3 builds} (\textbf{9/9} FP rejected: 3/3 \tool{zlib}~1.2.13, 6/6 \tool{cmark-gfm}~.14; \tool{cJSON}~1.7.18 emitted 0 candidates). On vulnerable stripped \tool{-O2} \tool{zlib}~1.2.12, \sys{} solves \textbf{1/2 \tool{verified}}: R1 (4T, \$0.30) achieved \emph{trigger validity} (ASan fault on the real bug without matching claimed direction) at T2 (ASan \tool{READ}, claimed \tool{oob\_write}), while R2 converged via \tool{manual} ($\text{fp}\!\to\!\text{fp}\!\to\!\text{verified}$, T2 likewise ASan \tool{READ} claiming \tool{oob\_write}; 3T, \$0.28, 65,547\,B). Because stripped \tool{zlib}'s \tool{.rodata} retains \tool{"inflate 1.2.12 Copyright ... Mark Adler"} and R1/R2 cite CVE-2022-37434, \tool{zlib} is \emph{recognition-assisted verification and optimization/stripping transfer}. Unseen stripped parsers stalled: post-checkpoint \tool{cmark-gfm}~.13 hit \tool{stuck:fp} (2/2, 5T, \$0.60/\$0.66), and \tool{cJSON}~1.7.17 hit reproducible \tool{deepseek\_tool\_validation\_failed} contract aborts (distinct from network outages; 3/3, 1--2T, \$0.22--\$0.35, despite 72\,k-char compaction). \textbf{Patch-diff \& Valgrind replay:} all \textbf{8} primary-arm \tool{zlib} witnesses (7 \tool{-O0}, 1 stripped \tool{-O2}) reproduce on \tool{1.2.12} and exit~0 on \tool{1.2.13}; on \emph{uninstrumented} stripped \tool{-O2} \tool{1.2.12}/\tool{1.2.13} under \textbf{Valgrind Memcheck}~\cite{nethercote2007valgrind} (\tool{-{}-error-exitcode=99}, zero recompile), all \textbf{8/8} trigger invalid reads on \tool{1.2.12} with \textbf{0} benign errors and \textbf{8/8} clean exits on \tool{1.2.13}.
-
-\begin{table}[tb]
-\centering\scriptsize\setlength{\tabcolsep}{2.2pt}
-\caption{Operating-point baselines (300\,s zero-LLM cap vs.\ multi-turn LLM, identical seeds/gate) and frozen stripped \tool{-O2} suite across six real builds (five C programs) plus three patched controls (\$ = API spend excl.\ compute).}
-\label{tab:baselines}
-\resizebox{\textwidth}{!}{%
-\begin{tabular}{@{}lllll@{}}
-\toprule
-\textbf{Target (CVE / Bug)} & \textbf{Build} & \textbf{Stand.\ \tool{angr}} & \textbf{AFL++ ASan} & \textbf{\sys{}} \\
-\midrule
-\tool{zlib}~1.2.12 (2022-37434) & \tool{-O0} (98\,KiB) & 0/1 (\tool{timeout}) & \textbf{ver.} (57.4\,s; 279k) & \textbf{7/8} (No-SE \textbf{2/3})\textsuperscript{a} \\
-\tool{stb\_image}~2.27 (2021-42716) & \tool{-O0} (244\,KiB) & 0/1 (\tool{timeout}) & \textbf{ver.} (0.8\,s; 60k) & 0/8 (No-SE 0/2) \\
-\tool{ncompress}~4.2.4 (2001-1413)\textsuperscript{b} & \tool{-O0} (40\,KiB) & 0/1 (\tool{rss\_cap}) & 0/1 (0 cr.; 278k)\textsuperscript{b} & \textbf{1/2} (\textbf{cr.\_v.}, 2T, \$0.185)\textsuperscript{b} \\
-\midrule
-\tool{zlib}~1.2.12 (2022-37434)\textsuperscript{a,c} & \tool{-O2} str.\ (42\,KiB) & 0/1 (\tool{timeout}) & \textbf{ver.} (80.5\,s; 272k) & \textbf{1/2} (\textbf{ver.}, 3T)\textsuperscript{a,c} \\
-\tool{cJSON}~1.7.17 (2023-53154)\textsuperscript{d} & \tool{-O2} str.\ (30\,KiB) & 0/1 (\tool{rss\_cap}) & \textbf{ver.} (47.0\,s; 289k) & 0/3 (\tool{err:pr.}\textsuperscript{d}, 1--2T) \\
-\tool{cmark-gfm}~.13 (Nov-26 UAF)\textsuperscript{e} & \tool{-O2} str.\ (259\,KiB) & 0/1 (\tool{rss\_cap}) & 0/1 (0 cr.; 200k) & 0/2 (\tool{fp}, 5T)\textsuperscript{e} \\
-\bottomrule
-\end{tabular}}
-\vspace{1pt}
-\parbox{\textwidth}{\scriptsize Primary \sys{}: \tool{sealed\_pure} DeepSeek live SE; parenthesized: \tool{ANGRLLM\_DISABLE\_SE=1}. \textsuperscript{a}All 8 primary-arm \tool{zlib} witnesses (7 \tool{-O0} + 1 str.\ \tool{-O2}) exit~0 on \tool{1.2.13}, 8/8 Valgrind-confirmed on uninstrumented str.\ \tool{-O2}. \textsuperscript{b}Human \tool{argv1}/\tool{-V}; 1/2 sched.\ (1/1 compl., R2 \$0.185 / \$0.337 cum.\ incl.\ R1 \tool{error:provider} \$0.152) + GLM-5.2 harness (with symbols/str.); AFL++ wrapper: 0/1 \tool{-V} (278k), 0/1 68\,B seed (34.8k). \textsuperscript{c}R1/R2 T2 trigger-valid (ASan \tool{READ} vs.\ \tool{oob\_write}); R2 \textbf{verified} (3T, \$0.28, \tool{manual}); patched \tool{1.2.13}: 0/1 (3/3 FP rej., \$0.50). \textsuperscript{d}\tool{deepseek\_tool\_validation\_failed} (\$0.22--\$0.35); patched \tool{1.7.18}: 0/1 (\$0.27, 0 cand.). \textsuperscript{e}\tool{652d9c7} (\tool{GHSA-84x9-qqwv-3w4q}); patched \tool{.14}: 0/2 (6/6 FP rej.).}
-\end{table}
-
-\subsection{Secondary Engineering Finding: Tool-Schema Contract Sensitivity}
-\label{sec:aba}
-
-A mid-run commit sync in \run{r17} put \run{r17p01} (\tool{zlib}) on L7 (\tool{witness\_hex} req.) and \run{r17p02} (\tool{stb\_image}) on L8 (optional bytes), creating an observational A--B--A' association (Table~\ref{tab:aba}; Phase~B has 4 rows, shifted target mix, and a mid-run commit shift). In Phase~B (\run{r17p02}, \run{r18}--\run{r20}), the model planned \tool{witness\_parts} verbatim yet omitted bytes in \rwPhaseBEmpty{}/\rwPhaseBSubmits{} submits (\rwPhaseBMissing{} \tool{missing\_witness} + 1 \tool{invalid\_claim}; 0 candidates); hints (L9) and examples (L10) failed. Restoring a single \emph{required} polymorphic \tool{witness} (L11, Phase~A') was followed by \textbf{0} empty submits across \rwPhaseAPRows{} subsequent default rows (\rwPhaseAPSubmits{} submits, 30 candidates, \rwZlibSolves{} solves).
-
-\noindent\textbf{Controlled multi-model check (108 trials).} A randomized 3-arm study (seed \tool{20261209}, 3 arms $\times$ 6 reps $\times$ 3 sizes [278\,B, 4\,KiB, 64\,KiB] $\times$ 2 models) over a 2-turn prefix compared \tool{split\_optional}, \tool{single\_optional} (\tool{oneOf}), and \tool{single\_required} (\tool{oneOf}). Results are \emph{model- and horizon-dependent}: \textbf{DeepSeek} showed no short-horizon omissions (\textbf{18/18} native per arm, \textbf{0/36} optional omissions; matching an 80-trial 1-turn pilot), leaving long-horizon context pressure untested; \textbf{GLM-5.2} gave \textbf{18/18} native arrays in \tool{split\_optional} vs.\ \textbf{0/18} in \tool{single\_required} (Fisher $p=2.2\times 10^{-10}$) and \textbf{0/36} native (\textbf{36/36} JSON-stringified) across \tool{oneOf} arms ($p=1.03\times 10^{-14}$), favoring flat typed required schemas.
-
-\input{generated/table_aba_en}
-
-\subsection{Offline Gate Ablation and Primary-Trace Forensics}
-\label{sec:forensics}
-
-\noindent\textbf{Offline \sys{} ablation (\$0 API).} Over \textbf{77} items---\textbf{67} parser candidates (\textbf{8} valid [7 \tool{realworld1}, 1 stripped \tool{zlib}], \textbf{41} clean-exit FPs [38+3], \textbf{9} patched FPs [3 \tool{zlib}, 6 \tool{cmark-gfm}], \textbf{9} direction mismatches [true \tool{zlib} ASan \tool{READ} triggers misclaimed as \tool{oob\_write}: \run{r21}--\run{r23}, \run{r25}, \run{r27}, \run{r28} T1, \run{r29} T2; stripped R1/R2 T2]) + \textbf{10} broken-baseline \tool{Juliet100} controls (5 \tool{CWE123}, 5 \tool{CWE617}): (1)~\emph{No Gate} accepts \textbf{67/67} (50 FPs + 9 misclaimed); (2)~\emph{w/o Benign} accepts \textbf{10/10} broken baselines; (3)~\emph{w/o Direction} rejects 50 FPs yet accepts \textbf{9} misclaimed triggers (17/67); (4)~\emph{Full \sys{}} enforces \emph{claim precision}, rejecting 69 items and accepting \textbf{8/8} valid solves (7 \tool{verified}, 1 \tool{crash\_verified} [\run{r24}]; costing \run{r28} and stripped R1 a solve).
-
-\input{generated/table_tool_funnel_en}
-
-\noindent\textbf{Tool mix, pivoting, and claim friction.} Over \rwActiveTurns{} active turns (\run{r07}--\run{r29} incl.\ \run{r25b}/\run{r26}; mean 14.5 LLM iterations/turn, median 15; Table~\ref{tab:funnel}), the agent issued \rwTotalToolCalls{} analysis calls (25.8/turn: static \rwStaticPct{}, SE \rwSePct{} [416 calls, 2 \tool{se\_eval}], \tool{run\_input} \rwDynCalls{} calls in \run{r28}--\run{r29}) and \rwTotalSubmits{} submits (27.1 total/turn; \rwTotalRejects{} [\rwRejectPct{}] pre-gate rejected). All \textbf{\rwManualCandidates{}/\rwManualCandidates{} (100\%)} ASan-replayed candidates used \tool{manual} (pivoting mid-turn from stalled parser SE to static \tool{inflate()} synthesis; \run{r29} refined 22\,B $\to$ 64\,KiB $\to$ \tool{verified} over 3T). \tool{stb\_image} remained 0/8 due to a reachability gap (\run{r21}--\run{r27} never reached \tool{bits==16}, not a gate failure), compounded in \run{r28}--\run{r29} by 8/8 \tool{invalid\_claim} rejections (bare \tool{heap-buffer-overflow} or extra \tool{"detail"}/\tool{"direction"} keys).
+\emph{Outcomes by version.} Earlier default \tool{zlib} runs scored 6/6 (mean \rwZlibLOneOneMean{}). After two interface changes, final runs scored 1/2 as \tool{c28} ran 129.1\,min (15 repairs, 5 turns) unaccepted after a direction mismatch (pooled 7/8, \rwZlibAllCostTotal{}); two runs cannot isolate the change.
 
 % ============================================================================
-\section{Related Work and Positioning}
+\section{Related Work}
 \label{sec:related}
 
-Hybrid binary testing pairs fuzzing with symbolic/concolic execution---Driller~\cite{stephens2016driller}, QSYM~\cite{yun2018qsym}, SymCC~\cite{poeplau2020symcc} (build-time), AFL++~\cite{fioraldi2020aflpp}, LibAFL~\cite{fioraldi2022libafl}---while Valgrind~\cite{nethercote2007valgrind}, QASan~\cite{fioraldi2020qasan}, and RetroWrite~\cite{dinesh2020retrowrite} provide binary-only memory sanitization. Recent IFIP SEC work (Clovery~\cite{kim2026clovery}) maps C/C++ advisories to affected versions statically, whereas we verify executable witnesses on compiled binaries.
+\emph{Execution and binary analysis.} Driller~\cite{stephens2016driller} and QSYM~\cite{yun2018qsym} combine fuzzing with symbolic or concolic execution; SymCC~\cite{poeplau2020symcc} instruments at compile time, while Valgrind~\cite{nethercote2007valgrind} and RetroWrite~\cite{dinesh2020retrowrite} check binaries without source. LATTE~\cite{liu2025latte} and VulBinLLM~\cite{hussain2025vulbinllm} apply LLMs to static binary analysis. Most closely related, Veritas~\cite{zheng2026veritas} validates claims on stripped binaries and SLYP~\cite{lee2026slyp} checks evidence with a debugger; we compare fault vs.\ claim-matching criteria on the same replay.
 
-LLM security spans three strands (Table~\ref{tab:related}): \emph{static binary analysis} (LATTE~\cite{liu2025latte}, VulBinLLM~\cite{hussain2025vulbinllm}, DeBinVul~\cite{manuel2025debinvul}, D-LiFT~\cite{zou2026dlift}), which does not execute witnesses; \emph{LLM fuzzing and source PoC agents} (Fuzz4All~\cite{xia2024fuzz4all}, OSS-Fuzz-Gen~\cite{liu2024ossfuzzgen}, CVE-Bench~\cite{zhu2025cvebench}, SAILOR~\cite{shafiuzzaman2026sailor}, PAGENT~\cite{desai2026pagent}, ConcoLLMic~\cite{luo2026concollmic}), relying on source or turn-level scripts rather than binary-only live \tool{angr} under \tool{sealed\_pure}; and Naptime~\cite{glazunov2024naptime}/Big Sleep~\cite{bigsleep2024}, whose investigator/controller split \sys{} brings to compiled ELFs with live SMT watchpoints, direction-checked ASan/UBSan or Valgrind replay, and operating-point boundaries against AFL++ and standalone \tool{angr}.
+\emph{Agent interfaces.} EnIGMA~\cite{abramovich2025enigma} studies interactive security tools, ConcoLLMic~\cite{luo2026concollmic} agentic concolic execution, SAILOR~\cite{shafiuzzaman2026sailor} LLM-guided SE with static analysis, and PAGENT~\cite{desai2026pagent} static/dynamic analysis guidance. Our paired comparison isolates first-turn and final acceptance with versus without interactive SE on compiled programs.
 
-\begin{table}[tb]
-\centering\scriptsize\setlength{\tabcolsep}{2.4pt}
-\caption{Qualitative positioning of \sys{} among hybrid and LLM-guided vulnerability systems.}
-\label{tab:related}
-\resizebox{\textwidth}{!}{%
-\begin{tabular}{@{}lllll@{}}
-\toprule
-\textbf{System} & \textbf{Subject} & \textbf{Interface} & \textbf{Feedback / Oracle} & \textbf{Distinguishing Aspect} \\
-\midrule
-Driller/QSYM~\cite{stephens2016driller,yun2018qsym} & Binary & Fuzzer + SE & Crash & Hybrid binary SE \\
-SymCC~\cite{poeplau2020symcc} & Source/build & Compiled SE & Crash & Build-time concolic \\
-LATTE/VulBinLLM~\cite{liu2025latte,hussain2025vulbinllm} & Binary & Static prompt & None & Taint/labeling only \\
-Fuzz4All/OSS-Fuzz-Gen~\cite{xia2024fuzz4all,liu2024ossfuzzgen} & Multi & LLM fuzzer & Crash & Fuzz-harness synth. \\
-Naptime/Big Sleep~\cite{glazunov2024naptime,bigsleep2024} & Program & Agent + dbg & Controller & Investigator/oracle split \\
-SAILOR/PAGENT~\cite{shafiuzzaman2026sailor,desai2026pagent} & Source & Harness/agent & Source replay & Source PoC generation \\
-ConcoLLMic~\cite{luo2026concollmic} & Source & Concolic LLM & Solver+exec & Selective source SE \\
-\sys{} & \textbf{Binary} & \textbf{Live \tool{angr}+probe} & \textbf{ASan/UBSan/Valgrind} & \textbf{\tool{sealed\_pure} dir.\ gate} \\
-\bottomrule
-\end{tabular}}
-\end{table}
+\emph{Judging a finding.} Naptime~\cite{glazunov2024naptime}, CyberGym~\cite{wang2025cybergym}, and CyberBinGym~\cite{wijayadi2026cyberbingym} evaluate findings by execution or vulnerable-versus-patched replay. Auditing CyberGym, Ding and Wu~\cite{ding2026reliability} assigned 89 of 1,286 differential passes a non-target verdict and ten an insufficient-evidence verdict. Whereas they identify which defect fired, our gate checks whether the fault matches the claim. SEC-bench Pro~\cite{lee2026secbenchpro} contrasts LLM and rule-based graders across all vs.\ budget-completing tasks, and the AIxCC retrospective~\cite{zhang2026aixcc} links low scores to system failures.
 
 % ============================================================================
-\section{Discussion, Limitations, and Ethics}
+\section{Limitations and Ethics}
 \label{sec:discussion}
 
-\noindent\textbf{Operating-point boundaries and recognition.} At asymmetric operating points (60\,s / 300\,s caps), each paradigm wins a distinct regime: standalone \tool{angr} solves algebraic guards (\tool{hard\_mix\_v2}: 12/12) yet hits 0/6 on real parsers; AFL++ verifies 4/6 vulnerable parsers (\$0 API) yet misses diffusion guards, path-gated \tool{ncompress}, and \tool{cmark-gfm}. \sys{} bridges algebraic and multi-CWE regimes (matched No-SE 1st-turn lift: 1.93\texttimes{} dev, $p=1.3\times 10^{-4}$; 2.0\texttimes{} held-out, $p=0.013$), reproduces \tool{ncompress} and \tool{zlib} (recognition-assisted; 8/8 primary-arm Valgrind), and accepts 0/3 patched stripped \tool{-O2} builds.
+\emph{Generalization.} The Juliet holdout tests transfer to a new flow variant within familiar families; shared reference inputs and symbols limit conclusions about unfamiliar weaknesses. Blinded staging hides file names and claim labels, yet binary metadata can still identify targets (as in stripped \tool{zlib}). Across ten unseen real projects (\tool{cJSON}, \tool{cmark-gfm}, and eight \Ozero{} ARVO libraries), faults occurred only on compact \tool{libplist} (2/2 runs, 0 direction mismatches), indicating narrow transfer and target-dependence of \tool{zlib}'s mismatch pattern.
 
-\noindent\textbf{Limitations \& Outlook.} Five limits remain: (1)~unseen stripped \tool{-O2} parsers (\tool{cmark-gfm}~.13, \tool{cJSON}~1.7.17) stay unsolved despite 1/2 stripped \tool{zlib} and 0/3 patched builds accepted; (2)~provider/contract failures appear target-systematic, not purely transient (GLM-5.2: 6/16 \tool{fair\_real\_b}; DeepSeek: 4/4 \tool{stack\_gate} + 1 neg, 3/3 \tool{cJSON} aborts, \rwTotalRepairs{} repairs in \tool{realworld1}, 1/2 \tool{ncompress}, 2/10 Good); (3)~context-guard ablations and time-matched Juliet fuzzing remain open; (4)~signal-only \tool{crash\_verified} (22/85 Juliet, 8/30 held-out, \tool{ncompress}, \run{r24}), with container crash isolation rather than adversarial sandboxing; and (5)~\run{r01}/\run{r02} \tool{rsync {-}{-}delete} loss, \run{r17}'s commit shift, and \run{r26}'s removed example. Future work: fuzzer--SE handoff (\tool{prefix\_hex}), stripped \tool{-O2} analysis, and relaxed claim extra-key checks.
+\emph{Dependence and missing outcomes.} All large runs used one model, and one retained Juliet outcome gives no run-to-run variance; few distinct inputs further limit program-level tests. API aborts clustered by target and load window---omitting them would drop all vulnerable \tool{cJSON} runs, both Juliet format-string controls, and half of Cohort~A's original schedule. Baselines and agents also differ in information, runtime, and attempts.
 
-\noindent\textbf{Ethics.} Targets are synthetic benchmarks, patched CVEs (\tool{zlib}, \tool{ncompress}, \tool{cJSON}, \tool{stb\_image}), or a patched non-CVE bug (\tool{cmark-gfm}~.13, \tool{GHSA-84x9-qqwv-3w4q}); no zero-days were found, and replay ran in isolated containers.
+\emph{What replay establishes.} Sanitizer builds require source (source-independent Memcheck was checked retrospectively on one bug). Crash-only verdicts leave the fault class open, and exact matches depend on checker and build. All nine direction mismatches occurred on \tool{zlib}~1.2.12, while \tool{libplist} matched exactly on first fault yet hit an adjacent defect---confirming that claim agreement and target-bug attribution remain distinct.
+
+\emph{Ethics.} Only synthetic benchmarks and upstream-patched historical flaws (including both \tool{libplist} bugs fixed in 2022--2023) were tested in isolation; no unknown flaws were probed.
 
 % ============================================================================
 \section{Conclusion}
 \label{sec:conc}
 
-\sys{} pairs binary-only exploration with a model-free verification gate (ASan/UBSan CI oracle or binary-only Valgrind Memcheck). Across seven Linux x86-64 cohorts---held-out \tool{\_42} (30/30 vs.\ 29/30 No-SE [22 exact each; 1st-turn 20/30 vs.\ 10/30, $p=0.013$], 13/30 AFL++, 0/30 \tool{angr} at asymmetric 60\,s caps; 0/8 completed Good controls accepted, 34 rejected), 0/3 patched stripped \tool{-O2} accepted (9/9 rejected), 8 primary-arm Valgrind \tool{zlib} replays, a 77-item gate ablation, and a 108-trial schema check---we map gate/schema failures and operating boundaries.
+\sys{} separates triggering a fault from matching the reported fault class. In ten \tool{zlib} runs, 0/10 specific claims matched at first fault (one generic crash accepted crash-only), while seven matched by run end. Across eight unseen \Ozero{} C libraries, transfer was narrow (0/53 pooled candidates on seven projects) and target-dependent on \tool{libplist} (2/2 runs: one crash-only, one exact \tool{oob\_read}, 0 direction mismatches, both persisting on the patch commit; 0/13 controls accepted). On held-out Juliet, interactive SE doubled first-turn acceptances (20 vs.\ 10), yet both arms finished at 22 exact matches; on the guarded suite, omitting aborts raised DeepSeek acceptance from 8/12 to 8/8 and dropped a family. We recommend reporting candidate and run verdicts, first agreement turn, agent feedback, cross-version attribution, and abort rates.
 
-\noindent\textbf{Artifacts.} Code, frozen matrices (\tool{3123ffec}, \tool{42388ac8}), registries, \tool{make replay-example}, exporter (release \tool{v1.0-ifipsec2027}, Dec~2026): \url{https://github.com/buepas/witnessgate}.
+\begin{credits}
+\subsubsection{Research Artifacts.}
+Release \tool{v1.0-ifipsec2027} (\url{https://github.com/buepas/witnessgate}) archives code, study notes, and \href{https://github.com/buepas/witnessgate/tree/v1.0-ifipsec2027/reports/evaluation}{evaluation records}. Table~\ref{tab:replay} draws on the \href{https://github.com/buepas/witnessgate/blob/v1.0-ifipsec2027/reports/evaluation/realworld1_evidence_e29.json}{campaign records}, \href{https://github.com/buepas/witnessgate/blob/v1.0-ifipsec2027/paper/ifipsec2027/main.tex\#L248}{stripped-run notes} and \href{https://github.com/buepas/witnessgate/blob/v1.0-ifipsec2027/paper/ifipsec2027/main.tex\#L284}{disagreement list}; the \href{https://github.com/buepas/witnessgate/blob/v1.0-ifipsec2027/reports/evaluation/RUN_REGISTRY.md\#L13-L17}{run registry} documents Table~\ref{tab:juliet}; and \href{https://github.com/buepas/witnessgate/tree/main/analysis}{\tool{analysis/}} in the same repository archives the external-study bundles and verifiers (\tool{check\_ext4.py}, \tool{check\_compact4.py}).
 
-\noindent\textbf{GenAI Disclosure.} Proposers: Section~\ref{sec:workflow}. In Nov--Dec~2026, Claude (Opus~4.6) and Gemini (2.5/3 Pro) assisted with engineering, copy-editing, and deterministic plotting code; Fig.~\ref{fig:timeline} was rendered from recorded telemetry by that code (no AI imagery). AI tools were not used in experimental design, analysis, or statistics; authors verified all outputs and take full responsibility.
+\subsubsection{GenAI Disclosure.}
+Section~\ref{sec:setup} specifies evaluated agent models. In Nov--Dec~2026, Anthropic Claude, Google Gemini, and OpenAI Codex assisted with code, deterministic plotting scripts for Fig.~\ref{fig:timeline} from archived data (no AI-generated imagery), restructuring, editing, review, and count/test verification; the authors designed all experiments, verified all results, and take full responsibility.
 
-\begingroup\small\sloppy
+\subsubsection{\discintname}
+The authors have no competing interests to declare that are relevant to the content of this article.
+\end{credits}
+
+\begingroup\footnotesize\sloppy
 \let\oldthebibliography\thebibliography
-\renewcommand{\thebibliography}[1]{\oldthebibliography{#1}\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}\setlength{\parsep}{0pt}}
+\renewcommand{\thebibliography}[1]{\oldthebibliography{#1}\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}\setlength{\parsep}{0pt}\clubpenalty=0\widowpenalty=0}
 \bibliographystyle{splncs04}
 \bibliography{references}
 \endgroup

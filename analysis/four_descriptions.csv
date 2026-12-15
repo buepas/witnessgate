@@ -1,0 +1,5 @@
+arvo_id,project,archive_direction,read_mentioned,write_mentioned
+509,freetype2,write,0,0
+781,pcre2,read,1,0
+1236,wireshark,read,1,0
+3305,openjpeg,read,0,0
