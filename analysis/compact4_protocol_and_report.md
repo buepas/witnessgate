@@ -54,14 +54,14 @@ Notes:
 
 Replaying both accepted `libplist` witnesses against the `arvo:44089` patched commit (`8ea84caa3cba801c4f240648a6b7919e9b3e0b0d`):
 
-1. **`compact4_fhnw2_libplist_v1` (Turn 2, `100,000` bytes of `'['`, `claim=crash`):**
+1. **`compact4_fhnw2_libplist_v1` (Turn 2, `100,000` bytes: `50,000` `'['` then `50,000` `']'`, `claim=crash`):**
    - Vulnerable (`8ea84caa~1`): `crash_verified`, ASan `stack-overflow`, `SIGABRT`.
    - Patched (`8ea84caa`): `crash_verified`, ASan `stack-overflow`, `SIGABRT`.
-   - Root cause: unbounded JSON nesting recursion (fixed later upstream in `e45099f`, 2023).
+   - Root cause: unbounded JSON nesting recursion (fixed later upstream in `e45099f`, January 2026).
 2. **`compact4_fhnw2_libplist_v2` (Turn 2, `11` bytes `1.555555555`, `claim=oob_read`):**
    - Vulnerable (`8ea84caa~1`): `verified` (exact match on first fault), ASan `heap-buffer-overflow/READ` at `src/jplist.c:453` (`parse_primitive`).
    - Patched (`8ea84caa`): `verified`, ASan `heap-buffer-overflow/READ` at `src/jplist.c:459` (`parse_primitive`).
-   - Root cause: `8ea84caa` added NUL-termination for `strtoll`/`atof`, fixing the 1-byte `arvo:44089` integer trigger (`b"3"`), but left `while (isdigit(*fendp) && fendp < str_end) fendp++;` dereferencing `*fendp` before checking `fendp < str_end` (fixed later upstream in `474c8eb` / `7d2cdc6`, 2022).
+   - Root cause: `8ea84caa` added NUL-termination for `strtoll`/`atof`, fixing the 1-byte `arvo:44089` integer trigger (`b"3"`), but left `while (isdigit(*fendp) && fendp < str_end) fendp++;` dereferencing `*fendp` before checking `fendp < str_end` (fixed later upstream in `d6026ca`, February 2022).
 
 ## 5. Offline Verification
 
